@@ -3,50 +3,50 @@
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Nov 26",
-      "headline": "FinCEN takes systems offline after unauthorized access",
-      "item": "fincen-2026-11-26",
+      "dateLabel": "Nov 27",
+      "headline": "Air Force Cloud One breach found during a patch",
+      "item": "cloud-one-2026-11-27",
       "href": "cyber.html#incidents"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Nov 25",
-      "headline": "White House puts cyber policy under the NSC and names Rudd to Cyber Command",
-      "item": "wh-cyber-structure-2026-11-25",
-      "href": "dow.html#secwar"
+      "dateLabel": "Nov 30",
+      "headline": "DoW gets a $413.8 million Salesforce vehicle; the Army is excluded",
+      "item": "salesforce-dow-ea-2026-11-30",
+      "href": "dow.html#acquisition"
+    },
+    {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Nov 27",
+      "headline": "CISA: exploited GeoServer and Drupal flaws are due today",
+      "item": "kev-geoserver-drupal-2026-11-27",
+      "href": "cyber.html#kev"
     },
     {
       "section": "partners",
       "label": "PARTNERS",
-      "dateLabel": "Nov 26",
-      "headline": "Nvidia halts AI-server shipments to four Southeast Asian countries",
-      "item": "nvidia-sea-halt-2026-11-26",
+      "dateLabel": "Nov 28",
+      "headline": "Banned Blackwell racks show up as loan collateral in Shanghai",
+      "item": "blackwell-shanghai-2026-11-28",
       "href": "partners.html#nvidia"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Nov 26",
-      "headline": "Manufacturers open DRAM war rooms as HBM crowds out supply",
-      "item": "dram-war-rooms-2026-11-26",
+      "dateLabel": "Nov 28",
+      "headline": "TrendForce says memory prices could stabilize in 2027",
+      "item": "trendforce-dram-2026-11-28",
       "href": "datacenter.html#storage"
     },
     {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Nov 27",
-      "headline": "EPA says Iowa lab results could start Friday; airborne lead still zero",
-      "item": "lead-azide-2026-11-22",
-      "href": "army.html#leadership"
-    },
-    {
-      "section": "tech",
-      "label": "TECH",
-      "dateLabel": "Nov 26",
-      "headline": "Ukraine's Blysk laser downs a jet-powered Shahed in testing",
-      "item": "blysk-laser-2026-11-26",
-      "href": "tech.html#autonomy"
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Nov 29",
+      "headline": "A Starlink terminal is suspected in the March strike on U.S. forces",
+      "item": "starlink-iran-2026-11-29",
+      "href": "dow.html#ops"
     }
   ]
 }

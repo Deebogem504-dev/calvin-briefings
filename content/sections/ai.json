@@ -3,12 +3,12 @@
   "file": "ai.html",
   "nav": "AI",
   "kicker": "AI",
-  "cadence": "Daily · weekdays",
+  "cadence": "Daily \u00b7 weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-11-27",
-  "covers": "Nov 17–27, 2026",
-  "readFirst": "Covers Nov. 17–27. No new Anthropic, OpenAI, or Google DeepMind product announcement dated Nov. 26–27 was opened. Tom's Hardware on those days led with export controls, a DRAM shortage, and a Ukrainian laser, which are on the partners, data-center, and tech pages. An EIN military-desk item dated Nov. 26 restated OpenAI's July limits on military use and was not added. The Open and Local Models subsection is empty. Commerce's Nov. 25 Entity List rule remains on the partners page.",
+  "compiled": "2026-11-30",
+  "covers": "Nov 23\u201330, 2026",
+  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 29 that North Korea displayed a chatbot called Fountain of Wisdom at an information-technology exhibition in October. No new Anthropic, OpenAI, or Google DeepMind product announcement dated Nov. 27\u201330 was opened. The Open and Local Models and Nvidia subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -55,74 +55,6 @@
       ]
     },
     {
-      "id": "claude-computer-use-2026-11-20",
-      "subsection": "anthropic",
-      "date": "2026-11-20",
-      "dateLabel": "Nov 20",
-      "headline": "Anthropic opens Claude computer use in beta for Team and Enterprise plans",
-      "summary": "Anthropic's Nov. 20 release notes say computer use is available in beta on Team and Enterprise plans and is rolling out gradually. Anthropic's admin guide says the control is off by default, that Claude can see a user's screen and work in the desktop apps the user allows, and that there is no sandbox between Claude and those applications. The guide says computer use is not limited to folders a user has connected, that marking a folder read-only does not apply, and that organizations with a HIPAA-ready configuration, zero data retention for Claude Code, customer-managed encryption keys, or FERPA or K-12 settings cannot turn it on. Anthropic says screenshots used to navigate the screen are saved with the chat and can include confidential information.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/12138966-release-notes"
-        },
-        {
-          "name": "Anthropic Help Center",
-          "url": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-ipo-2026-11-18",
-      "subsection": "anthropic",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 18–19",
-      "headline": "Anthropic shares closed their first day at $97.17, up from an $83 IPO price",
-      "summary": "Anthropic said Nov. 18 that it priced its initial public offering at $83.00 per share and that the shares were expected to begin trading on Nasdaq on Nov. 19 under the symbol ANT. CNBC reported that the shares opened at $111.50 and closed the first session at $97.17, and that more than 846 million shares changed hands. CNBC said Anthropic raised $81.3 billion in the offering and that the fully diluted market capitalization at the close was roughly $1.8 trillion. Anthropic said the offering is expected to close Nov. 20, subject to customary conditions, and that the company is selling 956,351,354 of the 980,000,000 shares.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html"
-        }
-      ]
-    },
-    {
-      "id": "openai-amd-chip-2026-11-20",
-      "subsection": "openai",
-      "date": "2026-11-20",
-      "dateLabel": "Nov 18–20",
-      "headline": "OpenAI says its models improved AMD's flagship GPU design by up to 14 percent",
-      "summary": "OpenAI said Nov. 18 that its models produced up to a 14 percent improvement in power, performance, and area against heavily optimized baselines on AMD's flagship GPU intellectual property by rewriting SystemVerilog. OpenAI said that was about a year of progress in less than five months, that AMD included some changes in a design sent for manufacturing, and that AMD verified single-digit percentage gains on key blocks of its next flagship CPU. OpenAI said it is partnering with Synopsys to train a model, GPT-Synopsys, on Synopsys design tools. Tom's Hardware reported those findings on Nov. 20.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus"
-        }
-      ]
-    },
-    {
-      "id": "openai-medchem-2026-11-20",
-      "subsection": "openai",
-      "date": "2026-11-20",
-      "dateLabel": "Nov 20",
-      "headline": "OpenAI's MedChemBench scores GPT-6.2 Astra at 84.5 percent",
-      "summary": "OpenAI said Nov. 20 that MedChemBench tests whether models can connect a molecule's structure with experimental evidence, using 99 problems drawn from 117 papers and patents and 761 distinct structures. OpenAI said that at the xhigh reasoning setting GPT-6.2 Astra earned 84.5 percent of the available credit, compared with 83.3 percent for GPT-6 Astra, 82.0 percent for GPT-6.1 Sol, and 58.2 percent for GPT-5.6 Sol. OpenAI said GPT-6 Astra was strongest at reconstructing structures and explaining evidence, and that selecting compounds and predicting numerical properties earned only about half the credit for Astra at that setting. OpenAI said the results do not show that models can discover drugs, that prior exposure to the published sources cannot be ruled out, and that each response was a single attempt without tools or new experiments.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-medchembench/"
-        }
-      ]
-    },
-    {
       "id": "mass-spec-2026-11-25",
       "subsection": "google",
       "date": "2026-11-25",
@@ -133,20 +65,6 @@
         {
           "name": "Google DeepMind",
           "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-        }
-      ]
-    },
-    {
-      "id": "gemini-neon-2026-11-18",
-      "subsection": "google",
-      "date": "2026-11-18",
-      "dateLabel": "Nov 18",
-      "headline": "Google releases Gemini 4 Neon, with a cyber track for the Fairwind Program",
-      "summary": "Google said Nov. 18 that Gemini 4 Neon is rolling out in the Gemini API, Google AI Studio, Gemini for business, Google Antigravity for paid Google AI Pro and Ultra subscribers, and the Gemini app for Pro and Ultra subscribers. Google said the price is $3 per million input tokens, $0.15 per million cached input tokens, and $15 per million output tokens, with a 1 million-token context window. Google said Neon scores 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level, and that at the default high thinking level it costs 32 percent less per task than Gemini 4 Carbon on that index. Google said Neon for cyber is state of the art on SEC-bench Pro at 90.5 percent and on WebExploitBench v1.2 at 51.26 percent, and that eligible Fairwind Program members will begin receiving access over the next few days.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
         }
       ]
     },
@@ -165,38 +83,10 @@
       ]
     },
     {
-      "id": "nvidia-hugging-face-2026-11-17",
-      "subsection": "nvidia",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "Nvidia says it has agreed to acquire Hugging Face as Vera Rubin ships",
-      "summary": "NVIDIA said Nov. 17, in its fiscal 2027 third-quarter release, that it has agreed to acquire Hugging Face to scale that platform. The same release said Vera Rubin NVL72 has begun shipping, which NVIDIA called the fastest product ramp in its history, with racks running at CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure, and Nebius, and coming online soon at SpaceXSI. NVIDIA said it expanded Anthropic's access to Grace Blackwell and Vera Rubin capacity through cloud providers.",
-      "sources": [
-        {
-          "name": "NVIDIA",
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
-        }
-      ]
-    },
-    {
-      "id": "china-gpu-countermeasures-2026-11-18",
-      "subsection": "policy",
-      "date": "2026-11-18",
-      "dateLabel": "Nov 18",
-      "headline": "Tom's Hardware: China says it will answer the new AI-chip rental controls",
-      "summary": "Tom's Hardware reported Nov. 18 that China's Ministry of Commerce said China will take countermeasures to safeguard national sovereignty, security, and development interests after the United States extended export controls on high-end AI accelerator chips. Tom's Hardware said the updated regulation requires licenses to rent those chips in large quantities to Country Group D:5, the list of nations embargoed from arms sales. Tom's Hardware said President Trump is in China for the APEC summit in Shenzhen and is scheduled to meet President Xi Jinping on Nov. 19.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/gpus/china-threatens-countermeasures-on-the-face-of-new-ai-gpu-rental-and-export-restrictions-beijing-threatens-retaliation-ahead-of-thursdays-xi-jinping-meeting-sino-american-trade-war-may-be-renewed-for-a-new-season"
-        }
-      ]
-    },
-    {
       "id": "osint-unclassified-2026-11-24",
       "subsection": "defense-ai",
       "date": "2026-11-24",
-      "dateLabel": "Nov 19–24",
+      "dateLabel": "Nov 19\u201324",
       "headline": "Pentagon AI chief says open-source data can get answers off constrained networks",
       "summary": "Federal News Network reported Nov. 24 on a Nov. 19 AFCEA DC luncheon where Cameron Stanley, the Defense Department's chief digital and artificial intelligence officer, said open-source data can help commanders get answers while reducing reliance on constrained government networks. Jason Barrett, the intelligence community's open-source executive at the Office of the Director of National Intelligence, said the IC Data Consortium launched in May and other contract vehicles have largely handled access to commercial data, and that the community is working on a significant expansion of unclassified capability. Diane Staheli of MIT Lincoln Laboratory told the event that research from Anthropic, the UK AI Security Institute, and the Alan Turing Institute shows as few as 250 malicious documents can create a backdoor in a large language model. Melisa Stivaletti of the Defense Intelligence Agency said there are not enough people to turn raw public data into decisions without AI models.",
       "sources": [
@@ -207,16 +97,16 @@
       ]
     },
     {
-      "id": "openai-nato-daybreak-2026-11-17",
-      "subsection": "defense-ai",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "OpenAI says NATO is using Daybreak models to defend allied networks",
-      "summary": "OpenAI said Nov. 17 that it works with NATO's Communications and Information Agency to give NATO's core institutions access to advanced cybersecurity models, and that NATO has used up to 300 billion raw input and output tokens per month in that work. OpenAI said it supported the 2026 Crossed Swords exercise, run by the NATO Cooperative Cyber Defence Centre of Excellence, where participants built and evaluated AI agents for cyber operations using Daybreak, with an emphasis on human oversight. OpenAI said it has also provided the models to ENISA and to national cyber agencies in France, Germany, and Poland, and that Ukraine's Ministry of Digital Transformation is using Daybreak on civilian infrastructure. NCIA General Manager Dylan Browne said the tools accelerate vulnerability discovery and that NATO will study token consumption and cost as adoption scales.",
+      "id": "nk-fountain-2026-11-29",
+      "subsection": "policy",
+      "date": "2026-11-29",
+      "dateLabel": "Nov 29",
+      "headline": "Tom's Hardware: North Korea showed a science-only chatbot called Fountain of Wisdom",
+      "summary": "Tom's Hardware reported Nov. 29, citing the U.S.-based think tank 38 North, that North Korea displayed a chatbot called AI Service System 1.0, Fountain of Wisdom, at the National Exhibition of IT Successes in Pyongyang, held from Oct. 19 to 30. Tom's Hardware said 38 North reported that the model was developed by the AI Technology Research Institute at Kim Il Sung University with Phurunhanul Trading Co. A disclaimer on the screen, as described by Tom's Hardware, says only science and technology questions may be asked, bars socio-political or uncultured questions, and says the user alone is fully responsible for malicious use. Tom's Hardware said it is unclear whether North Korea trained its own model, fine-tuned an open model, or wrapped an existing one.",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences"
         }
       ]
     }

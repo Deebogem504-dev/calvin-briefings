@@ -3,12 +3,12 @@
   "file": "partners.html",
   "nav": "PARTNERS",
   "kicker": "PARTNERS",
-  "cadence": "Weekly · Mondays",
+  "cadence": "Weekly \u00b7 Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-11-27",
-  "covers": "Nov 16–27, 2026",
-  "readFirst": "Covers Nov. 16–27. New: Tom's Hardware reported Nov. 26 that Nvidia has told Dell, Supermicro, and other server makers to stop shipping AI servers to Singapore, Thailand, Malaysia, and Indonesia. The Nov. 17 earnings item was dropped so the Nvidia subsection stayed at four. No new Cisco, Dell, HPE, NetApp, Microsoft, AWS, or Google Cloud announcement dated Nov. 26–27 was opened. F5 and VMware product news were quiet. No new Red Hat press release or Army or Department of War deal dated Nov. 26–27 was found. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-11-30",
+  "covers": "Nov 23\u201330, 2026",
+  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 28 that Bloomberg found export-controlled Nvidia Blackwell racks used as loan collateral in Shanghai, and AWS said Nov. 29 that VPC SSE connect is generally available, with Cisco and Palo Alto Networks among the launch partners. No new Cisco, Dell, HPE, NetApp, Microsoft, or Google Cloud announcement dated Nov. 27\u201330 was opened. F5, Intel, and VMware were quiet. No new Red Hat press release or Army or Department of War deal dated Nov. 27\u201330 was found. Red Hat's posts in the window were a telco agent platform, industrial virtual control, and a sovereignty survey, none of them an Army or Department of War agreement. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -48,7 +48,7 @@
     },
     {
       "id": "quiet",
-      "title": "F5 · Intel · VMware"
+      "title": "F5 \u00b7 Intel \u00b7 VMware"
     },
     {
       "id": "other",
@@ -56,6 +56,20 @@
     }
   ],
   "items": [
+    {
+      "id": "blackwell-shanghai-2026-11-28",
+      "subsection": "nvidia",
+      "date": "2026-11-28",
+      "dateLabel": "Nov 28",
+      "headline": "Tom's Hardware: Bloomberg finds banned Blackwell racks posted as collateral in Shanghai",
+      "summary": "Tom's Hardware reported Nov. 28, citing Bloomberg, that two Chinese companies installed export-controlled Nvidia Blackwell systems, including a GB300 NVL72 rack used as collateral for a 96 million yuan, or $14 million, loan from Shanghai Innovation Bank. Tom's Hardware said Shanghai Kezhan installed a GB200 server uncovered in documents for a 90 million yuan loan in late 2025 from a finance-leasing firm wholly owned by a local Shanghai government agency. Tom's Hardware said the data center is linked to Alice Huang, a former Megaspeed employee, and that it is unconfirmed whether she or Megaspeed brought the hardware into China. Tom's Hardware said Blackwell chips have not been available to China without a U.S. license.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+        }
+      ]
+    },
     {
       "id": "nvidia-sea-halt-2026-11-26",
       "subsection": "nvidia",
@@ -74,7 +88,7 @@
       "id": "megaspeed-entity-2026-11-25",
       "subsection": "nvidia",
       "date": "2026-11-25",
-      "dateLabel": "Nov 23–25",
+      "dateLabel": "Nov 23\u201325",
       "headline": "Commerce adds Megaspeed and six other firms to the Entity List",
       "summary": "The Federal Register published Nov. 25 a Bureau of Industry and Security final rule, effective Nov. 23, that adds seven entities in Malaysia, Singapore, and Thailand to the Entity List. The entities include Megaspeed International Pte. Ltd. and Megaspeed (Thailand) Co., Ltd., plus MSFusion, PT Megaspeed International, Speedmatrix, Apex Enterprise Solutions, and Swiftdata. BIS said the End-User Review Committee added them because of the significant risk they will be involved in diverting advanced computing commodities to unauthorized end uses or end users. The rule requires a license for all items subject to the Export Administration Regulations, says licenses will be reviewed under a presumption of denial, and lets shipments already en route on Nov. 23 proceed if they are completed by Dec. 23.",
       "sources": [
@@ -99,100 +113,16 @@
       ]
     },
     {
-      "id": "nvidia-huang-return-2026-11-23",
-      "subsection": "nvidia",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 23",
-      "headline": "Nvidia's board reinstates Jensen Huang as president and chief executive",
-      "summary": "NVIDIA said Nov. 23 that its board unanimously reinstated Jensen Huang as president, chief executive, and a board member, effective immediately, after discussions with him and input from senior levels of the U.S. government. The board said that input left it confident the reinstatement poses no national security risk, and that Harvey C. Jones remains chair. NVIDIA said Colette Kress continues as chief financial officer after serving as interim chief executive. The board said an independent-director investigation into reporting that Huang was the target of a foreign intelligence effort will continue, and that NVIDIA is searching for a chief compliance officer.",
-      "sources": [
-        {
-          "name": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-        }
-      ]
-    },
-    {
-      "id": "cisco-ansible-cvd-2026-11-16",
-      "subsection": "cisco",
-      "date": "2026-11-16",
-      "dateLabel": "Nov 16",
-      "headline": "Cisco and Red Hat describe Ansible automation for validated data-center designs",
-      "summary": "Cisco said Nov. 16 that a DevNet discussion with Stephen Fulmer of Red Hat and Archana Sharma of Cisco covered validated designs that ship with Red Hat Ansible automation. Fulmer said the Cisco Intersight Ansible collection has grown to 137 modules and that customers run millions of jobs with it each month. Cisco said that for the Intersight content, Red Hat takes the first support call and triages with Cisco. The post said an AI Pod validated design, using Cisco UCS X-Series and Nexus with Everpure, formerly Pure Storage, and focused on inference, is expected in about a month.",
-      "sources": [
-        {
-          "name": "Cisco",
-          "url": "https://blogs.cisco.com/cisco-devnet/cisco-cvds-red-hat-ansible-data-center-automation"
-        }
-      ]
-    },
-    {
-      "id": "aws-tgw-context-2026-11-17",
+      "id": "aws-sse-connect-2026-11-29",
       "subsection": "aws",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "AWS Transit Gateway can pass resource context to attached firewalls",
-      "summary": "AWS said Nov. 17 that Transit Gateway can share resource context with attached firewalls, so policies can use VPCs, subnets, security groups, and transit gateway attachments alongside IP addresses. AWS said the gateway embeds that context in the traffic it sends, which lets a firewall apply policy from the first packet without waiting for a tag-to-IP sync. AWS said AWS Network Firewall and Palo Alto Networks software firewalls support the policies. AWS said the feature is available in the commercial regions where Transit Gateway is available, except Bahrain and the UAE, and in AWS GovCloud US-East and US-West.",
+      "date": "2026-11-29",
+      "dateLabel": "Nov 29",
+      "headline": "AWS puts security-service-edge access on Transit Gateway and Cloud WAN",
+      "summary": "AWS said Nov. 29 that Amazon VPC SSE connect is generally available, starting with networks built on Transit Gateway and Cloud WAN. AWS said the feature places a security service edge provider inside that network so user traffic does not have to go out to the provider's cloud and back, and so customers do not deploy a connector appliance in each VPC. AWS said launch partners are Cisco, Fortinet in preview, Netskope, Palo Alto Networks in preview, and Versa Networks, and that customers can subscribe to those services through AWS Marketplace. AWS said SSE connect is available in 29 AWS Regions.",
       "sources": [
         {
           "name": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transit-gateway-firewall-context-sharing/"
-        }
-      ]
-    },
-    {
-      "id": "palo-si-consortium-2026-11-17",
-      "subsection": "paloalto",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "Palo Alto Networks says Commerce approved its Secure SI export consortium",
-      "summary": "Palo Alto Networks said Nov. 17 that the U.S. government approved the Secure SI by Design Consortium, which it leads with NVIDIA, IBM, OpenAI, Snowflake, Cognizant, Reflection, Factory, and ServiceNow. The company said the consortium sits under the Commerce Department's American SI Exports Program, part of an SI Action Plan formed in July 2025. Palo Alto Networks said the designation includes government-to-government advocacy, priority export-control licensing reviews, and financing through the Export-Import Bank and the U.S. International Development Finance Corporation.",
-      "sources": [
-        {
-          "name": "Palo Alto Networks",
-          "url": "https://www.paloaltonetworks.com/blog/2026/11/secure-si-by-design-consortium-officially-approved-by-u-s-government/"
-        }
-      ]
-    },
-    {
-      "id": "intel-it-layoffs-2026-11-19",
-      "subsection": "quiet",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 16–19",
-      "headline": "Tom's Hardware: Intel has started another round of layoffs in its IT organization",
-      "summary": "Tom's Hardware reported Nov. 19, citing Business Insider, that Intel began another round of layoffs in its global IT organization on Nov. 16. Tom's Hardware said Intel has not disclosed how many employees will lose their jobs and has not identified the teams, and that some employees claim the cuts could affect a double-digit share of an IT staff of about 2,607. Tom's Hardware said Intel told Business Insider that it regularly reviews its workforce so people and spending match its priorities. Tom's Hardware said Intel reported 81,100 employees as of Sept. 27, 2026, including subsidiaries, compared with 108,900 a year earlier.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan"
-        }
-      ]
-    },
-    {
-      "id": "redhat-azure-virt-2026-11-18",
-      "subsection": "other",
-      "date": "2026-11-18",
-      "dateLabel": "Nov 18",
-      "headline": "Red Hat and Microsoft extend OpenShift virtualization onto Azure's hypervisor",
-      "summary": "Red Hat said Nov. 18 that it is expanding joint engineering with Microsoft so Linux-based and cloud-native platforms on Azure virtual machines can use Microsoft direct virtualization, the same virtualization and hardware access available to Azure-native services. Red Hat said Microsoft Azure Red Hat OpenShift will be one of the first commercial platforms to offer that capability, including Red Hat OpenShift Virtualization as a path off legacy hypervisors. Red Hat said the companies are co-developing support in KubeVirt, Libvirt, QEMU, and the Linux kernel, and that Microsoft is one of the first vendors to extend KubeVirt beyond a KVM hypervisor. Chris Wright, Red Hat's chief technology officer, said the work is meant to let customers modernize virtual machines and run AI workloads on one platform.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/red-hat-deepens-collaboration-microsoft-power-future-enterprise-virtualization"
-        }
-      ]
-    },
-    {
-      "id": "aro-il5-jwcc-2026-11-16",
-      "subsection": "other",
-      "date": "2026-11-16",
-      "dateLabel": "Nov 16",
-      "headline": "Red Hat says Azure Red Hat OpenShift IL5 is available on the JWCC contract",
-      "summary": "Red Hat said Nov. 16 that Microsoft Azure Red Hat OpenShift on Microsoft Azure Government, which it said has achieved Impact Level 5 certification, is now available on the Joint Warfighting Cloud Capability contract for Department of War procurement. Red Hat said the certification follows Impact Level 4 in July 2024, and that the service is jointly operated, engineered, and supported by Red Hat and Microsoft, including continuous patching and vulnerability remediation. Red Hat said OpenShift aligns with the DoD Enterprise DevSecOps Reference Design and uses FIPS 140-2 and FIPS 140-3 validated cryptography. The post describes availability on an existing contract vehicle, not a new Army enterprise agreement.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/unlocking-mission-critical-innovation-microsoft-azure-red-hat-openshift-il5-now-available-jwcc"
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/"
         }
       ]
     }

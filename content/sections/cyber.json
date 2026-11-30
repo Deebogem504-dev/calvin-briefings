@@ -3,12 +3,12 @@
   "file": "cyber.html",
   "nav": "CYBER",
   "kicker": "CYBER",
-  "cadence": "Daily · weekdays",
+  "cadence": "Daily \u00b7 weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-11-27",
-  "covers": "Nov 17–27, 2026",
-  "readFirst": "Covers Nov. 17–27. New: Federal News Network reported Nov. 26 that FinCEN is investigating unauthorized access to a limited subset of its systems and that Treasury has taken some systems offline. The Nov. 23 MONAI Label and MailAssure items were removed after their Nov. 26 due date passed. The Nov. 24 Drupal, AntiCsrf, and Optimizely items are due Nov. 27. The Nov. 25 Juniper, MiCollab, Danfoss, and Xen Orchestra items are due Nov. 28, except two due Dec. 9. No CISA KEV alert dated Nov. 26 or Nov. 27 was posted. Puppet Enterprise CVE-2026-115731 remains due Dec. 1.",
+  "compiled": "2026-11-30",
+  "covers": "Nov 23\u201330, 2026",
+  "readFirst": "Covers Nov. 23\u201330. New: Federal News Network reported Nov. 27 that the Air Force and Cloud One contractors found a breach earlier this year while patching the platform, and CISA added three exploited GeoServer and Drupal flaws on Nov. 27 with a due date of Nov. 30. Tom's Hardware reported Nov. 27 that Berlin researchers showed how to speed BitLocker PIN guessing on some AMD PCs and Winbond flash chips when the attacker has the machine. No CISA Known Exploited Vulnerabilities alert dated Nov. 28, Nov. 29, or Nov. 30 was posted. The Nov. 24 and Nov. 25 catalog items were removed after their main due dates passed.",
   "subsections": [
     {
       "id": "kev",
@@ -25,56 +25,34 @@
   ],
   "items": [
     {
-      "id": "kev-juniper-micollab-2026-11-25",
+      "id": "kev-geoserver-drupal-2026-11-27",
       "subsection": "kev",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "CISA adds 10 exploited Juniper, MiCollab, Danfoss, and Xen Orchestra flaws",
-      "summary": "CISA said Nov. 25 that it added 10 vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog includes an HPE Juniper Session Smart Conductor and Router flaw, CVE-2026-103406, that could let a remote attacker run commands as root through a crafted salt minion ID, and five Mitel MiCollab flaws, including CVE-2026-133323, which could let an unauthenticated attacker execute system commands. It also lists three Danfoss AK-SM 800A flaws and a Vates Xen Orchestra flaw, CVE-2026-133469, that could let an unauthenticated attacker bypass authentication with a token containing an empty JSON object. The catalog sets a due date of Nov. 28, 2026, for eight entries and Dec. 9, 2026, for CVE-2025-41450 and CVE-2026-133311, points agencies to BOD 26-04 and CISA's forensics triage requirements, and lists ransomware use as unknown for each.",
+      "date": "2026-11-27",
+      "dateLabel": "Nov 27",
+      "headline": "CISA adds exploited GeoServer and Drupal flaws, due Nov. 30",
+      "summary": "CISA said Nov. 27 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-120705 and CVE-2026-129243 in OSGeo GeoServer, and CVE-2026-136716 in Drupal Core. The catalog says an unauthenticated attacker can use the GeoServer flaws to read local files or fetch attacker-chosen URLs and to bypass service-level role checks, and that each can be chained with other GeoServer bugs to run code. It says the Drupal flaw can let an unauthenticated attacker take over a site through the installer when the site is in an affected unusual or incomplete installation state. The catalog sets a due date of Nov. 30, 2026, for all three, requires forensic triage only for the Drupal entry, and lists ransomware use as unknown for each.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
-      "id": "kev-drupal-optimizely-2026-11-24",
-      "subsection": "kev",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "CISA adds exploited Drupal, AntiCsrf, and Optimizely flaws, due Nov. 27",
-      "summary": "CISA said Nov. 24 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-132165 in Drupal Core, CVE-2026-131914 in Idunno AntiCsrf, and CVE-2026-132224 in Optimizely Web Experimentation. The catalog says an unauthenticated attacker can, under specific conditions, use Drupal's install.php to take over a site or execute code; that AntiCsrf lets an unauthenticated remote attacker execute code through object injection and may be end of life; and that Optimizely's signup flow can let an attacker impersonate a customer user and change Project JavaScript that then runs in browsers visiting that customer's sites. The catalog sets a due date of Nov. 27, 2026, for all three, requires forensic triage for each, and lists ransomware use as unknown.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv"
-        }
-      ]
-    },
-    {
-      "id": "kev-puppet-2026-11-17",
-      "subsection": "kev",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "CISA adds an exploited Puppet Enterprise flaw, due Dec. 1",
-      "summary": "CISA said Nov. 17 that it added CVE-2026-115731, a Perforce Puppet Enterprise deserialization flaw, to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog says a client with any certificate-authority-signed agent certificate can execute code on the Puppet Server as the service user by submitting a crafted report, and that if the authority autosigns certificates, an unauthenticated attacker can obtain one. CISA lists a due date of Dec. 1, 2026, says ransomware use is unknown, and does not require forensic triage. The catalog entry links Perforce's advisory.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         },
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "id": "cloud-one-2026-11-27",
+      "subsection": "incidents",
+      "date": "2026-11-27",
+      "dateLabel": "Nov 27",
+      "headline": "Air Force Cloud One breach found while a vulnerability was being patched",
+      "summary": "Federal News Network reported Nov. 27 that a person familiar with the incident said the Air Force and Cloud One contractors discovered a breach earlier this year while patching a vulnerability in the cloud-hosting environment, and that remediation disrupted some functions, including those that require administrative access. The report said it is unclear how long the intrusion lasted, who was responsible, or how the intruders got in, and that an Air Force spokesperson declined to say what information was accessed or whether personnel or operations were affected. Federal News Network said Reuters reported the breach first on Friday and that its source confirmed some of those details. The report said Cloud One, launched in 2017, lets users run mission applications on Amazon Web Services, Microsoft Azure, Google Cloud, or Oracle Cloud, is now available across the Defense Department, and that a presentation says the program continuously supports 750,000 warfighters.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/"
         }
       ]
     },
@@ -96,7 +74,7 @@
       "id": "outages-2026-11-23",
       "subsection": "incidents",
       "date": "2026-11-23",
-      "dateLabel": "Nov 20–23",
+      "dateLabel": "Nov 20\u201323",
       "headline": "Cairncross and Clayton say recent outages are not a coordinated cyberattack",
       "summary": "Federal News Network reported Nov. 20 that recent technology outages have not been linked to a cyberattack, and that work to patch AI-enabled software vulnerabilities has been connected to outages at the National Security Agency and several U.S. banks. Sean Cairncross told Semafor, in remarks Federal News Network quoted, that this is not a coordinated cyberattack and that he expects more disruptions from updating legacy systems. Axios reported Nov. 23 that administration officials say there is no evidence the outages were coordinated cyberattacks, and that Director of National Intelligence Jay Clayton told lawmakers the outages appeared to stem from unrelated technical problems and system upgrades. Axios said Clayton, on ABC, declined to discuss reported cyberattacks on the FBI and the Department of Agriculture.",
       "sources": [
@@ -107,6 +85,20 @@
         {
           "name": "Axios",
           "url": "https://www.axios.com/2026/11/23/jay-clayton-acting-national-cyber-director"
+        }
+      ]
+    },
+    {
+      "id": "bitlocker-ftpm-2026-11-27",
+      "subsection": "trends",
+      "date": "2026-11-27",
+      "dateLabel": "Nov 27",
+      "headline": "Tom's Hardware: Berlin researchers speed BitLocker PIN guessing on AMD PCs and Winbond flash",
+      "summary": "Tom's Hardware reported Nov. 27 that researchers at Technische Universit\u00e4t Berlin showed attacks that require physical access and reset or ignore the failed-attempt counter that is supposed to slow BitLocker PIN guessing. Tom's Hardware said a normal six-digit numeric PIN would take about 19 years once the machine forces a 10-minute wait after 32 tries, and its headline said the attacks cut that to 20 days. On Winbond flash with rollback protection, Tom's Hardware said a voltage glitch revealed the key that signs commands between the TPM and the chip, that there is no fix other than replacing the chip, and that Winbond has about a 25 percent share of SPI flash. On AMD, Tom's Hardware said the team checked machines from Zen 2 through an AI 5 330 laptop and that one bug lets an attacker ignore the counter-increase command, which Tom's Hardware said should be fixable with an AGESA firmware update that still depends on PC makers shipping new BIOS files.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days"
         }
       ]
     },
@@ -135,38 +127,6 @@
         {
           "name": "OpenAI",
           "url": "https://openai.com/index/introducing-shirudo/"
-        }
-      ]
-    },
-    {
-      "id": "java4shell-2026-11-17",
-      "subsection": "trends",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 17–19",
-      "headline": "CISA and Tom's Hardware: Java4Shell is an OpenJDK Base64 bug on newer server CPUs",
-      "summary": "CISA said Nov. 17 that organizations should immediately patch Oracle Java CVE-2026-114938, which it calls Java4Shell, a memory-corruption bug in the Base64 decoder of the x86-64 HotSpot Java virtual machine. CISA said specially crafted Base64 input could crash the JVM and allow unauthenticated remote code execution, and told defenders to find JDKs and Java runtimes, including copies bundled in applications, containers, and appliances, and to patch internet-facing systems first. The alert does not say the flaw is in the Known Exploited Vulnerabilities catalog. Tom's Hardware reported Nov. 19 that Calif Research, which found the bug, rates it 9.2 on CVSS 4.0, and that the flaw is in an OpenJDK Base64-decoding optimization that requires an x86-64 CPU with AVX-512 and VBMI, which Tom's Hardware said means Intel Ice Lake and AMD Zen 4 server chips.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/critical-java-vulnerability-puts-millions-of-sites-services-and-devices-at-risk-of-remote-code-execution-triggers-with-64-as-and-an-sign-openjdk-optimization-bug-lets-an-attacker-trigger-it-just-by-inputting-repeated-text"
-        }
-      ]
-    },
-    {
-      "id": "fastunlock-2026-11-19",
-      "subsection": "trends",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 19",
-      "headline": "ThreatLocker reproduces a Windows 11 lock-screen bypass that needs physical access",
-      "summary": "ThreatLocker said Nov. 19 that its threat-intelligence team reproduced a Windows lock-screen bypass called FastUnlock, disclosed by a researcher known as Nightmare Eclipse. ThreatLocker said someone with physical access can open Microsoft Narrator during the Microsoft-account recovery flow and reach Windows settings without signing in, landing in the WSIAccount, which is not an administrator. ThreatLocker said the test required a Microsoft account available through account recovery and Narrator navigation, and that a BitLocker pre-boot PIN protects a machine that is powered off or hibernating because the PIN is required before Windows starts. ThreatLocker said it used an external drive in the proof of concept.",
-      "sources": [
-        {
-          "name": "ThreatLocker",
-          "url": "https://www.threatlocker.com/blog/proof-of-concept-for-fastunlock-windows-lock-screen-bypass-from-nightmare-eclipse"
         }
       ]
     }

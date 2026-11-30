@@ -3,12 +3,12 @@
   "file": "dow.html",
   "nav": "DOW",
   "kicker": "DOW",
-  "cadence": "Daily · weekdays",
+  "cadence": "Daily \u00b7 weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-11-27",
-  "covers": "Nov 19–27, 2026",
-  "readFirst": "Covers Nov. 19–27. New: the White House said Nov. 25 that the Office of the National Cyber Director will sit inside a reorganized White House structure, that cyber policy and operations teams will move under the National Security Council and the Homeland Security Council, and that Gen. Joshua M. Rudd will lead the NSA and U.S. Cyber Command. The FinCEN intrusion Federal News Network reported Nov. 26 is on the cyber page. No new Golden Dome program release dated Nov. 26–27 was opened on war.gov. No new Department of War enterprise software agreement in that window was found. No Nov. 26 or Nov. 27 contract list was found on war.gov.",
+  "compiled": "2026-11-30",
+  "covers": "Nov 23\u201330, 2026",
+  "readFirst": "Covers Nov. 23\u201330. New: GovConWire reported Nov. 30 that Naval Information Warfare Command awarded Carahsoft a $413.8 million Salesforce vehicle for Department of War components other than the Army, and Tom's Hardware reported Nov. 29 that a Starlink terminal is suspected in the March drone strike that killed U.S. service members in Kuwait. No new Golden Dome program release dated Nov. 28\u201330 was opened on war.gov. No new Army enterprise agreement was found. The Nov. 27 contract list was not opened as a war.gov page; the Salesforce award is cited from GovConWire.",
   "subsections": [
     {
       "id": "secwar",
@@ -74,7 +74,7 @@
       "id": "davies-oncd-2026-11-23",
       "subsection": "secwar",
       "date": "2026-11-23",
-      "dateLabel": "Nov 20–23",
+      "dateLabel": "Nov 20\u201323",
       "headline": "Clayton will act as national cyber director while Davies awaits confirmation",
       "summary": "Axios reported Nov. 23 that Director of National Intelligence Jay Clayton will serve as acting national cyber director while Kirsten Davies, the Pentagon's chief information officer, awaits Senate confirmation, and that a White House official said President Trump nominated her to lead the office permanently rather than leave her in an acting role. Axios said Davies will assist Clayton as a senior adviser until she is confirmed, and that Trump announced Thursday he was tapping her to replace Sean Cairncross. The White House said Nov. 20 that Trump had named Davies the day before. Federal News Network reported Nov. 20 that Davies became department CIO last December and that the department had not yet said who will replace her.",
       "sources": [
@@ -93,6 +93,20 @@
       ]
     },
     {
+      "id": "salesforce-dow-ea-2026-11-30",
+      "subsection": "acquisition",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 25\u201330",
+      "headline": "Navy awards a $413.8 million Salesforce vehicle for every DoW component except the Army",
+      "summary": "GovConWire reported Nov. 30 that the Department of War said Friday that Naval Information Warfare Command awarded Carahsoft Technology a potential five-year, $413.8 million contract on Wednesday, Nov. 25, for Salesforce commercial products and services. GovConWire said the single-award, firm-fixed-price, indefinite-delivery/indefinite-quantity contract has a five-year base ordering period and no options, uses one master end-user license agreement, sets minimum discounts off Salesforce federal price lists, and caps year-over-year increases on software and renewal costs. The Department of War will mandate the vehicle under Defense Federal Acquisition Regulation Supplement Subpart 208.74. GovConWire said every Department of War component may order except the Army, which awarded its own Salesforce contract on Jan. 26, and that the command received two offers after soliciting other than full and open competition.",
+      "sources": [
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/carahsoft-414m-navy-salesforce-dow-enterprise-idiq-award"
+        }
+      ]
+    },
+    {
       "id": "kc46-lot13-2026-11-25",
       "subsection": "acquisition",
       "date": "2026-11-25",
@@ -107,108 +121,16 @@
       ]
     },
     {
-      "id": "disa-icam-ota-2026-11-19",
-      "subsection": "acquisition",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 9–19",
-      "headline": "DISA asks industry for a cloud identity service at IL5 and IL6",
-      "summary": "Federal News Network reported Nov. 19 that the Defense Information Systems Agency posted an other-transaction agreement on SAM.gov on Nov. 9 for a modular, cloud-hosted commercial identity service operating at Impact Levels 5 and 6. The notice says the prototype must cover a federated identity provider, automated account provisioning, a master entitlement record, and a federation hub, and Federal News Network said white papers are due Nov. 30. Brian Hermann, director of the portfolio acquisition executive for cyber at DISA, told Federal News Network he wants a demonstration in about six months and then a fast cutover off the legacy system, which he said relies on more than 300 on-premise authentication servers. Hermann said a later agreement would cover regional and tactical disconnected identity, which he described as a different problem from the enterprise service.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/11/disas-ota-calls-on-industry-to-offer-new-approach-to-icam/"
-        }
-      ]
-    },
-    {
-      "id": "avo-orchestrator-2026-11-19",
-      "subsection": "acquisition",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 19",
-      "headline": "War Department advances software to command mixed unmanned fleets",
-      "summary": "The Department of War said Nov. 19 that it advanced the Autonomous Vehicle Orchestrator, software meant to let one operator command a mixed fleet of unmanned vehicles across domains. The department said the AVO Challenge, launched Jan. 13, 2026, evaluated scalable, vehicle-agnostic tools and included live testing, and that results will be made public when the challenge is finished. Senior Chief Petty Officer Max Strasiser, a Navy SEAL serving as chief operating officer for Project Agincourt and the direct reporting program manager for unmanned systems, said Maj. Zach Laser and his team are leading the move from standalone platforms to a coordinated force. The department said the effort supports fielding low-cost, consumable drones and that vehicles alone do not provide that advantage.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4655108/department-of-war-advances-orchestration-for-unmanned-vehicle-fleets/"
-        }
-      ]
-    },
-    {
-      "id": "golden-dome-cr-2026-11-19",
-      "subsection": "goldendome",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 16–19",
-      "headline": "Golden Dome deputy says the continuing resolution is not slowing execution",
-      "summary": "DefenseScoop reported Nov. 19 that Marcia Holmes, deputy director for Golden Dome for America, said at the Evercore National Defense Forum that the program is not concerned about the continuing resolution because Congress provided a lot of fiscal 2026 money and the program is on contract and executing. DefenseScoop said that funding is nearly $25 billion from last year's reconciliation law, which Holmes called colorless money the department can spend over multiple years, and that Holmes said 100 percent of the program's funding is obligated. A Pentagon official told DefenseScoop the goal is initial operational capability by the summer of 2028, with the layered system finished in 2035. DefenseScoop said the department requested $398 million in discretionary funds and $17.1 billion in one-time mandatory spending this year, and that Senate appropriators would add another $9.4 billion in fiscal 2027 on top of the near-$400 million base appropriation.",
-      "sources": [
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/11/19/cr-not-slowing-golden-dome-progress-deputy-director-argues/"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-canada-2026-11-21",
+      "id": "starlink-iran-2026-11-29",
       "subsection": "ops",
-      "date": "2026-11-21",
-      "dateLabel": "Nov 21–22",
-      "headline": "Hegseth memo would limit some Canada defense contacts; Ottawa sees no operational change",
-      "summary": "CBC News reported Nov. 21 that the Washington Post said Secretary Pete Hegseth circulated a classified memo last week restricting U.S.-Canada military cooperation, and that Canadian defence officials said Saturday they had seen no change at the operational level. Sen. Mike Rounds told CBC the memo limits general and flag officer meetings to those that advance Department of War objectives and requires permission before officials attend social events or think-tank conferences, and that the measures were drafted months ago and signed recently. Pentagon spokesman Sean Parnell told CBC the guidance does not affect defense intelligence cooperation, NORAD, or NATO. Defence Minister David McGuinty told CBC he first heard of the directive the day before and that the countries continue to work together on Caribbean drug interdiction and integrated air and missile defence.",
+      "date": "2026-11-29",
+      "dateLabel": "Nov 29",
+      "headline": "Tom's Hardware: a Starlink terminal is suspected in the March strike on U.S. forces in Kuwait",
+      "summary": "Tom's Hardware reported Nov. 29, citing The Washington Post, that six U.S. service members were killed in an Iranian drone strike at a military outpost in Port Shuaiba, Kuwait, on March 1, 2026, and that a Starlink terminal is suspected of enabling command and control after U.S. strikes degraded Iran's conventional systems. Tom's Hardware said U.S. forces also used Starshield, the militarized Starlink service, on the Low-Cost Uncrewed Combat Attack System while the Pentagon was paying for a land-based subscription rather than an aviation plan, and that SpaceX raised the monthly Starshield fee for those drones from $5,000 to $25,000. After the Iran use came to light, Tom's Hardware said SpaceX required identity checks for Starlink on aircraft flying at 100 mph or more, including a passport or driver's license number, aircraft tail number, transponder code, and home airport. Tom's Hardware said sources told The Washington Post that some military personnel felt held hostage during the negotiations.",
       "sources": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/politics/canada-us-pentagon-restrictions-hegseth-9.7431302"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-latam-2026-11-20",
-      "subsection": "ops",
-      "date": "2026-11-20",
-      "dateLabel": "Nov 20",
-      "headline": "Hegseth delivers a C-130 to Colombia and $13.5 million in equipment to Honduras",
-      "summary": "The Department of War reported Nov. 20 that after his Nov. 18 visit to Venezuela, Secretary Pete Hegseth traveled to Colombia, Ecuador, and Honduras. In Bogota he delivered a C-130 Hercules to Colombia's air force. In Quito he met President Daniel Noboa and told personnel at the U.S. embassy that Ecuador is a founding member of the Americas Counter Cartel Coalition, which the department said was established in March and has 19 countries. In Comayagua he visited Joint Task Force Bravo and delivered a $13.5 million down payment in military combat equipment. The department said this was his third trip to Central and South America since he was sworn in.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4656132/hegseth-wraps-central-south-american-trip-by-delivering-anti-cartel-message/"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-venezuela-2026-11-19",
-      "subsection": "ops",
-      "date": "2026-11-19",
-      "dateLabel": "Nov 18–19",
-      "headline": "Hegseth announces a U.S.-Venezuela military cooperation agreement in Caracas",
-      "summary": "The Spokesman-Review, carrying a Reuters report, said Nov. 18 that Secretary Pete Hegseth announced a military cooperation agreement with Venezuela in Caracas covering joint training, intelligence sharing, and other cooperation, his first visit since U.S. forces deposed President Nicolas Maduro in a January raid. The Department of War reported Nov. 19 that Hegseth, speaking outside the U.S. Embassy on Nov. 18, said he was the first secretary of war to visit in more than a century and that the department will work with Venezuela through the Americas Counter Cartel Coalition. Al Jazeera reported Nov. 19 that the agreement also covers military equipment and border security, that Hegseth met Defence Minister Gustavo Gonzalez Lopez, and that the full terms have not been made public.",
-      "sources": [
-        {
-          "name": "The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/nov/18/hegseth-in-caracas-announces-new-us-venezuela-mili/"
-        },
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4654839/during-milestone-visit-hegseth-champions-us-venezuelan-partnership/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/19/why-is-pete-hegseth-strengthening-us-military-ties-with-venezuela"
-        }
-      ]
-    },
-    {
-      "id": "colby-udcg-2026-11-17",
-      "subsection": "ops",
-      "date": "2026-11-17",
-      "dateLabel": "Nov 17",
-      "headline": "Colby tells allies to fund Ukraine's front line, not deep strikes on cities",
-      "summary": "The Department of War published Nov. 17 remarks by Under Secretary for Policy Elbridge Colby to the Ukraine Defense Contact Group. Colby said that in October, for the second consecutive month, Ukraine gained more territory than Russia, and that Russian forces suffered their highest monthly casualty toll of the war. He said support should focus on the front line and mid-range strikes, and that deep strikes on civilian infrastructure such as Wildberries have probably hardened Russian resolve. He said Ukraine will need continued funding for the PURL initiative, that this responsibility will rest primarily on Europe, and that the United States will keep facilitating high-end procurement through JUMPSTART, including what he called the first partner-funded procurement of Patriot interceptors for Ukraine.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Speeches/Speech/Article/4650433/remarks-by-under-secretary-of-war-for-policy-elbridge-colby-at-the-ukraine-defe/"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use"
         }
       ]
     }
