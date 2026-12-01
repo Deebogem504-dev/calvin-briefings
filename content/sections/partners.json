@@ -6,9 +6,9 @@
   "cadence": "Weekly \u00b7 Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 28 that Bloomberg found export-controlled Nvidia Blackwell racks used as loan collateral in Shanghai, and AWS said Nov. 29 that VPC SSE connect is generally available, with Cisco and Palo Alto Networks among the launch partners. No new Cisco, Dell, HPE, NetApp, Microsoft, or Google Cloud announcement dated Nov. 27\u201330 was opened. F5, Intel, and VMware were quiet. No new Red Hat press release or Army or Department of War deal dated Nov. 27\u201330 was found. Red Hat's posts in the window were a telco agent platform, industrial virtual control, and a sovereignty survey, none of them an Army or Department of War agreement. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: Nvidia said Nov. 30 it will require Fleet Intelligence for non-U.S. neocloud providers, Red Hat said the same day that Enterprise Linux and OpenShift support Nvidia Vera Rubin at general availability, and MeriTalk reported an Army manpower office running routine IT on OpenShift. No new Cisco, Dell, HPE, NetApp, Microsoft, or Google Cloud product announcement dated Nov. 30\u2013Dec. 1 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The scheduled Dec. 1 House interview of Jensen Huang had no transcript posted this morning, and that earlier item was dropped to keep the Nvidia subsection at four.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "nvidia-fleet-2026-11-30",
+      "subsection": "nvidia",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Nvidia will require Fleet Intelligence for neoclouds outside the United States",
+      "summary": "Nvidia said Nov. 30 that it will require non-U.S. neocloud providers to use Fleet Intelligence, a tool it said lets customers verify the identity and location of products for Bureau of Industry and Security audits. Nvidia said Fleet Intelligence, introduced in 2025, covers more than 100,000 data-center GPUs, and that the company will keep doing post-shipment checks at customer sites. Nvidia said it is implementing the Commerce Department's new remote-access rules worldwide. Nvidia also said it has created a chief compliance officer, who will report to the chief executive and the board and for whom it is evaluating external candidates, a chief security officer who will report to the chief executive, and a vice president for global intelligence and national security who will also report to the chief executive.",
+      "sources": [
+        {
+          "name": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        }
+      ]
+    },
+    {
       "id": "blackwell-shanghai-2026-11-28",
       "subsection": "nvidia",
       "date": "2026-11-28",
@@ -99,20 +113,6 @@
       ]
     },
     {
-      "id": "nvidia-huang-testimony-2026-11-24",
-      "subsection": "nvidia",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "House chairs say Huang will still testify on Nvidia chip smuggling",
-      "summary": "Tom's Hardware reported Nov. 24 that the chairmen of the House Select Committee on China, the House Intelligence Committee, and the House Foreign Affairs Committee said Jensen Huang and Nvidia general counsel Tim Teter confirmed transcribed interviews on Dec. 1 and Dec. 2. Their statement, quoted by Tom's Hardware, said the board's investigation and Huang's reinstatement do not erase questions about smuggling of Nvidia products, diversion for Chinese military purposes, and China's AI capabilities. Tom's Hardware said Bloomberg reported that Huang will testify publicly before the Senate Banking Committee on Dec. 3, and that Chairman Tim Scott said Huang will testify at a hearing on export controls for advanced AI hardware.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls"
-        }
-      ]
-    },
-    {
       "id": "aws-sse-connect-2026-11-29",
       "subsection": "aws",
       "date": "2026-11-29",
@@ -123,6 +123,34 @@
         {
           "name": "AWS",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/"
+        }
+      ]
+    },
+    {
+      "id": "redhat-vera-rubin-2026-11-30",
+      "subsection": "other",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Red Hat says Enterprise Linux and OpenShift support Vera Rubin on day zero",
+      "summary": "Red Hat said Nov. 30 that, with the general availability of Nvidia's software stack for the Vera and Vera Rubin platforms, Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat AI support those platforms on day zero. Red Hat said RHEL for Nvidia adds initial support for the Vera CPU architecture, Nvidia networking, and Rubin GPU passthrough for virtualized workloads, and that OpenShift for Nvidia supports whole-device GPU passthrough of up to four physical GPUs per virtual machine on Vera Rubin systems. Red Hat said Rubin delivers up to 19.2 TB/s of HBM4 bandwidth, which it called a 2.4-times uplift over Blackwell, and that third-party benchmarks show a Vera Rubin NVL72 system raises inference performance per watt by up to 10 times versus the Blackwell generation. Red Hat said it is working with Cisco, Dell Technologies, HPE, Lenovo, and Supermicro on supported systems for the Red Hat Ecosystem Catalog.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform"
+        }
+      ]
+    },
+    {
+      "id": "oema-openshift-2026-11-30",
+      "subsection": "other",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Army manpower office says OpenShift automated 90 percent of routine IT work",
+      "summary": "MeriTalk reported Nov. 30 that Luke Gallagher, technical director of the Army Office of Economic and Manpower Analysis, said Oct. 28 at the Red Hat Government Symposium that the office automated 90 percent of its routine IT operations after moving virtual machines onto Red Hat OpenShift. Gallagher said the team kept its existing virtual machines while adding a path for containerized, cloud-native applications, and that an automated workflow could produce a Security Technical Implementation Guide-compliant virtual machine in about an hour. He said the team had no prior OpenShift or Kubernetes experience and that Red Hat Learning Subscription gave engineers a shared baseline. Gallagher said the team adapted AutoShift configuration files and cut the time to deploy GitLab, Vault, and Keycloak from nine months to three.",
+      "sources": [
+        {
+          "name": "MeriTalk",
+          "url": "https://www.meritalk.com/articles/army-workforce-analysis-office-automates-90-of-routine-it-operations/"
         }
       ]
     }

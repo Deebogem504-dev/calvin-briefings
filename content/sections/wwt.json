@@ -6,9 +6,9 @@
   "cadence": "Weekly \u00b7 Mondays",
   "title": "WWT \u2194 U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. No new WWT article or press release dated Nov. 27\u201330 was found. The Nov. 24 blog on Dell PowerStoreOS 5.1 remains the latest. AWS re:Invent runs Nov. 30 through Dec. 4; WWT's preview post is dated Nov. 12 and falls outside this week's window. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: WWT published a Nov. 30 essay arguing that shared technology dependence is an economic risk boards should price. No WWT recap of AWS re:Invent, which runs Nov. 30\u2013Dec. 4, was posted; the preview post is dated Nov. 12 and falls outside this week's window. No new press release dated Dec. 1 was found. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-resilience-2026-11-30",
+      "subsection": "content",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "WWT says boards should price an hour of failure across their critical providers",
+      "summary": "WWT published a Nov. 30 essay arguing that cybersecurity is becoming an economic consideration in how organizations protect capital, and that shared dependence on a small set of technology foundations can take down firms that did not cause a failure. WWT said disruptions this fall in payments, travel, and cloud services included configuration errors and software faults as well as attacks. WWT pointed to an FBI November advisory on malicious use of the ARTEX framework as a sign that automated offensive tools can cut the time, resources, and expertise a sophisticated attack requires, and said Bridgewater Associates has begun treating AI-enabled cyber threats as macroeconomic risk. WWT said boards should know what share of revenue runs through their five most critical technology providers, what an hour of disruption costs, and how long recovery takes when it is tested rather than assumed.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/cyber-resilience-is-becoming-an-economic-imperative"
+        }
+      ]
+    },
     {
       "id": "wwt-powerstore-2026-11-24",
       "subsection": "content",

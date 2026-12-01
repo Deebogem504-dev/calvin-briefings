@@ -6,9 +6,9 @@
   "cadence": "Weekly \u00b7 Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. No new appropriations text or National Defense Authorization Act text dated Nov. 27\u201330 was opened. The White House request for a $5 billion Golden Dome anomaly in a December continuing resolution, reported Nov. 24, remains the latest stopgap development ahead of the Dec. 11 deadline. The National Defense Authorization Act and reconciliation subsections are empty after items published before Nov. 23 were removed.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. No new appropriations text or National Defense Authorization Act text dated Nov. 30\u2013Dec. 1 was opened. The Dec. 11 continuing-resolution deadline and the Nov. 24 Golden Dome anomaly request remain the latest stopgap development. The National Defense Authorization Act and reconciliation subsections are empty.",
   "subsections": [
     {
       "id": "approps",

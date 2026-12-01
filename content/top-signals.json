@@ -3,50 +3,50 @@
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Nov 27",
-      "headline": "Air Force Cloud One breach found during a patch",
-      "item": "cloud-one-2026-11-27",
-      "href": "cyber.html#incidents"
-    },
-    {
-      "section": "dow",
-      "label": "DOW",
       "dateLabel": "Nov 30",
-      "headline": "DoW gets a $413.8 million Salesforce vehicle; the Army is excluded",
-      "item": "salesforce-dow-ea-2026-11-30",
-      "href": "dow.html#acquisition"
+      "headline": "CISA adds exploited Rejetto file-server and TYPO3 flaws",
+      "item": "kev-hfs-typo3-2026-11-30",
+      "href": "cyber.html#kev"
     },
     {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Nov 27",
-      "headline": "CISA: exploited GeoServer and Drupal flaws are due today",
-      "item": "kev-geoserver-drupal-2026-11-27",
-      "href": "cyber.html#kev"
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Nov 30",
+      "headline": "CECOM software center briefs low-code and an IL5 Appian cloud",
+      "item": "cecom-asic-appian-2026-11-30",
+      "href": "army.html#network"
     },
     {
       "section": "partners",
       "label": "PARTNERS",
-      "dateLabel": "Nov 28",
-      "headline": "Banned Blackwell racks show up as loan collateral in Shanghai",
-      "item": "blackwell-shanghai-2026-11-28",
+      "dateLabel": "Nov 30",
+      "headline": "Nvidia will require Fleet Intelligence for non-U.S. neoclouds",
+      "item": "nvidia-fleet-2026-11-30",
       "href": "partners.html#nvidia"
+    },
+    {
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Nov 30",
+      "headline": "Red Hat says Linux and OpenShift support Vera Rubin on day zero",
+      "item": "redhat-vera-rubin-2026-11-30",
+      "href": "partners.html#other"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Nov 28",
-      "headline": "TrendForce says memory prices could stabilize in 2027",
-      "item": "trendforce-dram-2026-11-28",
+      "dateLabel": "Nov 30",
+      "headline": "AWS bills EBS for data stored, not the size you provision",
+      "item": "ebs-adaptive-2026-11-30",
       "href": "datacenter.html#storage"
     },
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Nov 29",
-      "headline": "A Starlink terminal is suspected in the March strike on U.S. forces",
-      "item": "starlink-iran-2026-11-29",
-      "href": "dow.html#ops"
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Nov 30",
+      "headline": "Anthropic delays its next model pretraining until January",
+      "item": "anthropic-pace-2026-11-30",
+      "href": "ai.html#anthropic"
     }
   ]
 }

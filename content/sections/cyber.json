@@ -6,9 +6,9 @@
   "cadence": "Daily \u00b7 weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. New: Federal News Network reported Nov. 27 that the Air Force and Cloud One contractors found a breach earlier this year while patching the platform, and CISA added three exploited GeoServer and Drupal flaws on Nov. 27 with a due date of Nov. 30. Tom's Hardware reported Nov. 27 that Berlin researchers showed how to speed BitLocker PIN guessing on some AMD PCs and Winbond flash chips when the attacker has the machine. No CISA Known Exploited Vulnerabilities alert dated Nov. 28, Nov. 29, or Nov. 30 was posted. The Nov. 24 and Nov. 25 catalog items were removed after their main due dates passed.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: CISA added exploited Rejetto HTTP File Server and TYPO3 flaws on Nov. 30, with due dates of Dec. 3 and Dec. 14. The Nov. 27 GeoServer and Drupal items were removed after their Nov. 30 due date. No CISA Known Exploited Vulnerabilities alert dated Dec. 1 was posted. No new incident report dated Nov. 30\u2013Dec. 1 was opened on Federal News Network or CISA.",
   "subsections": [
     {
       "id": "kev",
@@ -24,24 +24,6 @@
     }
   ],
   "items": [
-    {
-      "id": "kev-geoserver-drupal-2026-11-27",
-      "subsection": "kev",
-      "date": "2026-11-27",
-      "dateLabel": "Nov 27",
-      "headline": "CISA adds exploited GeoServer and Drupal flaws, due Nov. 30",
-      "summary": "CISA said Nov. 27 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-120705 and CVE-2026-129243 in OSGeo GeoServer, and CVE-2026-136716 in Drupal Core. The catalog says an unauthenticated attacker can use the GeoServer flaws to read local files or fetch attacker-chosen URLs and to bypass service-level role checks, and that each can be chained with other GeoServer bugs to run code. It says the Drupal flaw can let an unauthenticated attacker take over a site through the installer when the site is in an affected unusual or incomplete installation state. The catalog sets a due date of Nov. 30, 2026, for all three, requires forensic triage only for the Drupal entry, and lists ransomware use as unknown for each.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
     {
       "id": "cloud-one-2026-11-27",
       "subsection": "incidents",
@@ -127,6 +109,24 @@
         {
           "name": "OpenAI",
           "url": "https://openai.com/index/introducing-shirudo/"
+        }
+      ]
+    },
+    {
+      "id": "kev-hfs-typo3-2026-11-30",
+      "subsection": "kev",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "CISA adds exploited Rejetto file-server and TYPO3 flaws, due Dec. 3 and Dec. 14",
+      "summary": "CISA said Nov. 30 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-61500 in Rejetto HTTP File Server and CVE-2026-125160 in TYPO3 CMS. The catalog says the Rejetto flaw lets an unauthenticated remote attacker recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and run arbitrary code through the server_code configuration feature. It says the TYPO3 flaw can let an unauthenticated remote attacker disclose upload storage paths and the public URL of attacker-uploaded files, which can enable cross-site scripting under affected configurations. The catalog sets a due date of Dec. 3, 2026, for the Rejetto flaw and Dec. 14, 2026, for TYPO3, requires forensic triage only for the Rejetto entry, and lists ransomware use as unknown for both.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ]
     }

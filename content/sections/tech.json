@@ -6,9 +6,9 @@
   "cadence": "Weekly \u00b7 Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 27 that an 11th-grader in Poltava received a presidential award for a GPS-free drone autopilot and an optical stabilization system. The Nov. 26 Blysk laser item remains. No new post-quantum standard, Army autonomy award, or space award dated Nov. 28\u201330 was opened. The quantum, compute, and space subsections are empty.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. No new post-quantum standard, Army autonomy award, or space award dated Nov. 30\u2013Dec. 1 was opened. The Nov. 26 laser and Nov. 27 GPS-free autopilot items remain. The quantum, compute, and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",

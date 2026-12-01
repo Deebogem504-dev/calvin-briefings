@@ -6,9 +6,9 @@
   "cadence": "Daily \u00b7 weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 29 that North Korea displayed a chatbot called Fountain of Wisdom at an information-technology exhibition in October. No new Anthropic, OpenAI, or Google DeepMind product announcement dated Nov. 27\u201330 was opened. The Open and Local Models and Nvidia subsections are empty.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: Dario Amodei wrote that Anthropic delayed pretraining of its next model from November to January, and OpenAI published a Nov. 30 essay proposing limits on how far superintelligence should surpass people. No new Google DeepMind product announcement dated Nov. 30\u2013Dec. 1 was opened. Nvidia's Nov. 30 compliance announcement is on the partners page. The Nvidia and open-and-local-models subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -40,6 +40,24 @@
     }
   ],
   "items": [
+    {
+      "id": "anthropic-pace-2026-11-30",
+      "subsection": "anthropic",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Anthropic delays its next model until January and adds a 14-day wait",
+      "summary": "Dario Amodei wrote in a November essay that Anthropic delayed pretraining of its next model by at least six weeks, from November to January, primarily to improve the security guarding its model weights and the quality of its alignment. He wrote that the delay was not due to a safety or security incident, or a credible concern that one had occurred, and that Anthropic will extend the delay if it is not satisfied with its safety and security progress by January. He also wrote that, as an experiment, Anthropic will not apply a model that advances the frontier to research aimed at improving future models for the first 14 days after training, a wait he said is much shorter than the 60-plus days he has proposed and that the company may increase. Axios reported the essay on Nov. 30.",
+      "sources": [
+        {
+          "name": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        }
+      ]
+    },
     {
       "id": "claude-ship-2026-11-23",
       "subsection": "anthropic",
@@ -107,6 +125,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences"
+        }
+      ]
+    },
+    {
+      "id": "openai-control-2026-11-30",
+      "subsection": "openai",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "OpenAI proposes evolving limits on how far superintelligence surpasses people",
+      "summary": "OpenAI said Nov. 30, in an essay by Sam Altman, Greg Brockman, and OpenAI, that AI should keep people in control of the future and that there should be evolving limits on how smart superintelligence becomes relative to people. OpenAI proposed that progress past successive capability thresholds require a demonstration that safeguards are in place, and said it currently believes perplexity, used with other evaluations, is the most promising basis for shared standards. OpenAI said that because models have become harder to monitor, the criteria for passing the first threshold should focus on monitorability. OpenAI said that in September it paused training and evaluation of its most capable models for safety and security work, and that it would rather never build superintelligence than build it in a way that gives up humanity's control.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         }
       ]
     }

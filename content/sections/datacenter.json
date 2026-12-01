@@ -6,9 +6,9 @@
   "cadence": "Daily \u00b7 weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-11-30",
-  "covers": "Nov 23\u201330, 2026",
-  "readFirst": "Covers Nov. 23\u201330. New: Tom's Hardware reported Nov. 28 that TrendForce expects memory prices to stabilize in the second half of 2027 and fall in 2028, and Nov. 29 that developers are proposing multi-story data centers in San Jose, Los Angeles, and Chicago. The Nov. 26 procurement war-room item remains. No separate networking-product or power announcement dated Nov. 28\u201330 was opened. AWS SSE connect is on the partners page. The networking and power subsections are empty.",
+  "compiled": "2026-12-01",
+  "covers": "Nov 23\u2013Dec 1, 2026",
+  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: AWS said Nov. 30 that EBS Adaptive Volumes bill for stored data rather than provisioned size, and Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to halt Wallonia data-center construction over a refused cooling permit. No separate networking-product announcement dated Nov. 30\u2013Dec. 1 was opened. AWS security-service-edge connect remains on the partners page. The networking subsection is empty.",
   "subsections": [
     {
       "id": "networking",
@@ -57,6 +57,20 @@
       ]
     },
     {
+      "id": "ebs-adaptive-2026-11-30",
+      "subsection": "storage",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "AWS says new EBS volumes bill for data stored, not the size provisioned",
+      "summary": "AWS said Nov. 30 that Amazon EBS Adaptive Volumes charge for the data stored on a volume rather than the size provisioned, for both General Purpose and Provisioned IOPS types. AWS said gp3a volumes can cut storage cost by up to 50 percent versus gp3 for volumes over 250 GB, and that io2a volumes can cut cost by up to 25 percent versus io2, with the same performance and durability. AWS said gp3a does not include baseline IOPS and throughput, that storage is priced at the same per-gigabyte rates as gp3 and io2, and that a price up to 28 percent lower applies automatically once stored data passes 500 GB. AWS said customers can convert gp3 to gp3a and io2 to io2a with Elastic Volumes without downtime, and that Adaptive Volumes are available in most AWS regions.",
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/"
+        }
+      ]
+    },
+    {
       "id": "trendforce-dram-2026-11-28",
       "subsection": "storage",
       "date": "2026-11-28",
@@ -81,6 +95,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units"
+        }
+      ]
+    },
+    {
+      "id": "google-wallonia-2026-11-30",
+      "subsection": "power",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Tom's Hardware: Belgium orders Google to stop a data center built without a permit",
+      "summary": "Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to stop construction of its Wallonia data centers, saying work continued without a permit. Tom's Hardware said Google had applied to change the cooling system from air cooling to water cooling that would draw from the River Sambre, that the change was first approved, and that protests reversed the approval. It said Wallonia official Rapha\u00ebl Stokis told RTBF that inspectors found the structural work almost finished even though the permit had been refused, and that he verbally told 300 workers to stop. Tom's Hardware said Wallonia government spokesperson Nicolas Yernaux told AFP that Google is committing a major offence.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland"
         }
       ]
     }
