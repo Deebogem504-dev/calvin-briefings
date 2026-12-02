@@ -3,12 +3,12 @@
   "file": "partners.html",
   "nav": "PARTNERS",
   "kicker": "PARTNERS",
-  "cadence": "Weekly \u00b7 Mondays",
+  "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: Nvidia said Nov. 30 it will require Fleet Intelligence for non-U.S. neocloud providers, Red Hat said the same day that Enterprise Linux and OpenShift support Nvidia Vera Rubin at general availability, and MeriTalk reported an Army manpower office running routine IT on OpenShift. No new Cisco, Dell, HPE, NetApp, Microsoft, or Google Cloud product announcement dated Nov. 30\u2013Dec. 1 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The scheduled Dec. 1 House interview of Jensen Huang had no transcript posted this morning, and that earlier item was dropped to keep the Nvidia subsection at four.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: Red Hat and IBM put Lightwell Network on AWS Marketplace, Cisco said AI Defense finished a FedRAMP Class C assessment, HPE announced governed routing for its Nvidia AI factory, and Tom's Hardware reported Jensen Huang's Dec. 1 statement to the House Select Committee on China. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 1–2 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -48,7 +48,7 @@
     },
     {
       "id": "quiet",
-      "title": "F5 \u00b7 Intel \u00b7 VMware"
+      "title": "F5 · Intel · VMware"
     },
     {
       "id": "other",
@@ -56,6 +56,20 @@
     }
   ],
   "items": [
+    {
+      "id": "huang-statement-2026-12-01",
+      "subsection": "nvidia",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Huang tells Congress he did not know Alice Huang was a spy",
+      "summary": "Tom's Hardware reported Dec. 1 that Jensen Huang released a five-page statement for a private session with the House Select Committee on China. Huang said he did not believe Alice Huang was a Chinese intelligence asset or a spy, that he never received a defensive intelligence briefing about her, and that he does not believe he gave her sensitive or confidential information about Nvidia. He also said Nvidia has complied with export-control laws, has not sold restricted chips to a customer it believed would divert them to China, and that Megaspeed did not divert chips to China to the best of his knowledge. Tom's Hardware said a public Senate Banking Committee appearance is set for Dec. 3.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china"
+        }
+      ]
+    },
     {
       "id": "nvidia-fleet-2026-11-30",
       "subsection": "nvidia",
@@ -99,16 +113,30 @@
       ]
     },
     {
-      "id": "megaspeed-entity-2026-11-25",
-      "subsection": "nvidia",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 23\u201325",
-      "headline": "Commerce adds Megaspeed and six other firms to the Entity List",
-      "summary": "The Federal Register published Nov. 25 a Bureau of Industry and Security final rule, effective Nov. 23, that adds seven entities in Malaysia, Singapore, and Thailand to the Entity List. The entities include Megaspeed International Pte. Ltd. and Megaspeed (Thailand) Co., Ltd., plus MSFusion, PT Megaspeed International, Speedmatrix, Apex Enterprise Solutions, and Swiftdata. BIS said the End-User Review Committee added them because of the significant risk they will be involved in diverting advanced computing commodities to unauthorized end uses or end users. The rule requires a license for all items subject to the Export Administration Regulations, says licenses will be reviewed under a presumption of denial, and lets shipments already en route on Nov. 23 proceed if they are completed by Dec. 23.",
+      "id": "cisco-fedramp-2026-12-01",
+      "subsection": "cisco",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Cisco says AI Defense finished a FedRAMP Class C assessment",
+      "summary": "Cisco said Dec. 1 that Cisco AI Defense completed an independent FedRAMP Class C assessment and is in the final stages with the FedRAMP program office toward certification in February 2027. Cisco said Class C is the FedRAMP 20x level for services used across an agency or supporting important government services, and that FedRAMP considers it suitable for most Low and Moderate systems. Cisco said the software discovers models, agents, and Model Context Protocol servers, scans them for backdoors, red-teams them, and applies runtime guardrails. Cisco said it deploys on a Kubernetes cluster with an Nvidia GPU node and is validated on H100, L40S, and RTX 6000, and is upward-compatible with H200 and Blackwell B200.",
       "sources": [
         {
-          "name": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+          "name": "Cisco",
+          "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
+        }
+      ]
+    },
+    {
+      "id": "hpe-agentic-2026-12-01",
+      "subsection": "hpe",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "HPE adds governed model routing and token billing to its Nvidia AI factory",
+      "summary": "HPE said Dec. 1 at Nvidia GTC DC that HPE Private Cloud AI will route requests across local and frontier models with Nvidia NeMo Switchyard, applying access policies, budgets, and rate limits before a model is called. HPE said hybrid model routing is due in the first quarter of 2027, while chat-based agentic AIOps and token-based metering and billing are available now. HPE said the Alletra Storage MP X10000, using KIOXIA 245 TB drives, delivers nearly 100 petabytes of flash in two racks, and that X10000 enhancements are due in the first quarter of 2027. HPE said Principled Technologies testing it commissioned found one H200 GPU in Private Cloud AI delivered up to 14 times the tokens per dollar and up to 92 percent lower five-year inference cost than a leading public cloud.",
+      "sources": [
+        {
+          "name": "HPE",
+          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html"
         }
       ]
     },
@@ -123,6 +151,20 @@
         {
           "name": "AWS",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/"
+        }
+      ]
+    },
+    {
+      "id": "redhat-lightwell-2026-12-01",
+      "subsection": "other",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Red Hat offers Lightwell open-source fixes through AWS Marketplace",
+      "summary": "Red Hat said Dec. 1 that Lightwell Network, a joint initiative with IBM, is available to enterprise customers through private offers on AWS Marketplace. Red Hat said customers can buy backported security fixes for vulnerable open-source dependencies, delivered from secured repositories with signed artifacts, software bills of materials, and provenance tracking. Gunnar Hellekson, vice president and general manager of Lightwell at Red Hat, said the listing is meant to put those fixes inside environments customers already run without waiting on a full upstream update. Red Hat said eligible customers can draw down AWS spend commitments for the subscriptions, subject to their AWS agreement.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/about/press-releases/red-hat-accelerates-cloud-security-lightwell-network-aws-marketplace"
         }
       ]
     },

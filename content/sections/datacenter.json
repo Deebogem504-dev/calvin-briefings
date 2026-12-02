@@ -3,12 +3,12 @@
   "file": "datacenter.html",
   "nav": "DC/NET",
   "kicker": "DC/NET",
-  "cadence": "Daily \u00b7 weekdays",
+  "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: AWS said Nov. 30 that EBS Adaptive Volumes bill for stored data rather than provisioned size, and Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to halt Wallonia data-center construction over a refused cooling permit. No separate networking-product announcement dated Nov. 30\u2013Dec. 1 was opened. AWS security-service-edge connect remains on the partners page. The networking subsection is empty.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, a per-device Wi-Fi subscription with a new rackmount switch. HPE's Alletra storage updates are on the partners page. No separate Army or Department of War data-center award dated Dec. 1–2 was opened. AWS re:Invent model launches are on the AI page.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "eero-enterprise-2026-12-01",
+      "subsection": "networking",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Amazon offers Eero Enterprise as a per-device Wi-Fi subscription",
+      "summary": "Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, combining existing Eero hardware, cloud management, and AI network tools under a per-device subscription that includes 24/7 support and a limited lifetime warranty. Tom's Hardware said the service covers the Eero PoE 7, Outdoor 7, Signal, and PoE Gateway, plus a new Layer 3 Eero Switch in 24- or 48-port models, with or without Power over Ethernet, and a new Eero Directional 7. The switch has 2.5 GbE access ports, two 10 GbE ports, and two SFP28 ports. Tom's Hardware said Amazon has been using the service at about a dozen fulfillment centers and roughly 1,000 access points, and that Whole Foods, Five Guys, and the Boston Celtics office and practice facility are also deployed.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks"
+        }
+      ]
+    },
     {
       "id": "vertical-datacenter-2026-11-29",
       "subsection": "capacity",
@@ -104,7 +118,7 @@
       "date": "2026-11-30",
       "dateLabel": "Nov 30",
       "headline": "Tom's Hardware: Belgium orders Google to stop a data center built without a permit",
-      "summary": "Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to stop construction of its Wallonia data centers, saying work continued without a permit. Tom's Hardware said Google had applied to change the cooling system from air cooling to water cooling that would draw from the River Sambre, that the change was first approved, and that protests reversed the approval. It said Wallonia official Rapha\u00ebl Stokis told RTBF that inspectors found the structural work almost finished even though the permit had been refused, and that he verbally told 300 workers to stop. Tom's Hardware said Wallonia government spokesperson Nicolas Yernaux told AFP that Google is committing a major offence.",
+      "summary": "Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to stop construction of its Wallonia data centers, saying work continued without a permit. Tom's Hardware said Google had applied to change the cooling system from air cooling to water cooling that would draw from the River Sambre, that the change was first approved, and that protests reversed the approval. It said Wallonia official Raphaël Stokis told RTBF that inspectors found the structural work almost finished even though the permit had been refused, and that he verbally told 300 workers to stop. Tom's Hardware said Wallonia government spokesperson Nicolas Yernaux told AFP that Google is committing a major offence.",
       "sources": [
         {
           "name": "Tom's Hardware",

@@ -3,12 +3,12 @@
   "file": "budget.html",
   "nav": "BUDGET",
   "kicker": "BUDGET",
-  "cadence": "Weekly \u00b7 Mondays",
+  "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. No new appropriations text or National Defense Authorization Act text dated Nov. 30\u2013Dec. 1 was opened. The Dec. 11 continuing-resolution deadline and the Nov. 24 Golden Dome anomaly request remain the latest stopgap development. The National Defense Authorization Act and reconciliation subsections are empty.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: Breaking Defense reported Dec. 1 that three Democratic senators proposed barring the next continuing resolution from funding offensive operations against Iran, and that Senate Armed Services leaders said the fiscal 2027 authorization text could be finished this week. The Nov. 24 Golden Dome anomaly request remains the latest White House stopgap exemption on file. No new appropriations bill text dated Dec. 1–2 was opened. The reconciliation subsection is empty.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "cr-iran-2026-12-01",
+      "subsection": "approps",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Three senators would bar Iran offensive spending in the next stopgap",
+      "summary": "Breaking Defense reported Dec. 1 that Sens. Tammy Duckworth, Tim Kaine, and Jeff Merkley unveiled an amendment that would prohibit a continuing resolution from funding the use of force in or against Iran until Congress authorizes it, with exemptions if U.S. personnel or facilities are attacked. The amendment would also require a Defense Department readiness report every 45 days for one year. Sen. Jack Reed called the language a great start, and Breaking Defense said Majority Leader John Thune told Politico that Republicans are looking at it. Sen. Roger Wicker said the language needs more work, and that he would support tying the fiscal 2027 defense authorization bill to the stopgap.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+        }
+      ]
+    },
     {
       "id": "cr-anomalies-2026-11-24",
       "subsection": "approps",

@@ -3,12 +3,12 @@
   "file": "wwt.html",
   "nav": "WWT",
   "kicker": "WWT",
-  "cadence": "Weekly \u00b7 Mondays",
-  "title": "WWT \u2194 U.S. Army Signal Mapping",
+  "cadence": "Weekly · Mondays",
+  "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: WWT published a Nov. 30 essay arguing that shared technology dependence is an economic risk boards should price. No WWT recap of AWS re:Invent, which runs Nov. 30\u2013Dec. 4, was posted; the preview post is dated Nov. 12 and falls outside this week's window. No new press release dated Dec. 1 was found. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: WWT published a Dec. 1 recap of Microsoft Ignite security announcements, including generally available Perception agents and Defender controls for local agents. A same-day WWT recap of Azure agent announcements was read and not filed separately. No new press release dated Dec. 2 was found. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-ignite-sec-2026-12-01",
+      "subsection": "content",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "WWT says Microsoft's Ignite security stack treats agents as insiders",
+      "summary": "WWT published a Dec. 1 recap of Microsoft Ignite security announcements. WWT said Microsoft Perception is generally available, with blue-team agents for alert triage, attack investigation, detection authoring, and threat intelligence generally available, while the Web App Pen Test Agent and the Risk Reduction Agent remain in preview. WWT said core Integrated Security Operations Center capabilities in Defender are generally available, and that existing Sentinel customers with Microsoft 365 E5, E7, or Defender Suite licenses could opt in starting Nov. 17. WWT said Defender's local-agent discovery and Windows runtime protection for agents such as Claude Code and Codex CLI are generally available, and that vulnerability shielding is in preview.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/key-takeaways-from-microsoft-ignite-2026-security-learns-to-work-at-agent-speed"
+        }
+      ]
+    },
     {
       "id": "wwt-resilience-2026-11-30",
       "subsection": "content",

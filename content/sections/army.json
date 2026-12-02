@@ -3,12 +3,12 @@
   "file": "army.html",
   "nav": "ARMY",
   "kicker": "ARMY",
-  "cadence": "Weekly \u00b7 Mondays",
+  "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: DVIDS reported Nov. 30 that CECOM's software center briefed low-code delivery and the Army Appian Defense Cloud at Appian Government 2026. No new Army.mil, NETCOM, or Army CIO release dated Dec. 1 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Nov. 30 Department of War contract list was not opened as a war.gov page. No new Iowa laboratory-result release was opened.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: Army.mil reported Dec. 1 that V Corps is integrating Project FlyTrap into the corps cyber-electromagnetic network, Breaking Defense reported that Next Generation Constructive is aimed at full operation in July on Enterprise Cloud Management Agency infrastructure, DVIDS reported $39.3 billion in fiscal 2026 foreign military sales, and DVIDS reported a first Domestic Shield counter-drone fielding at Joint Base Lewis-McChord. A Dec. 1 Army.mil story on Field Training Teams and the XM1776 was read and left off so modernization could stay at four items. No new NETCOM or Army CIO release dated Dec. 1–2 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "leadership",
@@ -33,10 +33,24 @@
   ],
   "items": [
     {
+      "id": "dci-jblm-2026-12-01",
+      "subsection": "leadership",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Army says JBLM fielded counter-drone gear as it published an infrastructure guide",
+      "summary": "DVIDS reported Dec. 1 that the Army and six federal agencies released the Defense Critical Infrastructure Community Coordination Guide on Nov. 19 at Joint Base Lewis-McChord. Acting Army Secretary Adam Telle said power projection relies on civilian-owned energy, transportation, telecommunications, fuel, and port systems. The article said Joint Interagency Task Force 401 conducted its first fielding of counter-unmanned aircraft equipment under the Domestic Shield program at the base, pairing the gear with trained operators and local law enforcement. Lt. Gen. Matthew McFarlane, I Corps commander, asked commanders and Puget Sound utility, port, and government partners to keep using the guide.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/580515"
+        }
+      ]
+    },
+    {
       "id": "lead-azide-2026-11-22",
       "subsection": "leadership",
       "date": "2026-11-27",
-      "dateLabel": "Nov 25\u201327",
+      "dateLabel": "Nov 25–27",
       "headline": "EPA says Iowa lab results could start Friday; airborne lead still reads zero",
       "summary": "The Associated Press reported Nov. 27 that the EPA expects laboratory results from sampling after the Army's controlled detonation of the nation's lead-azide stockpile to start coming in as early as Friday. The EPA said in a Thursday statement, as reported by the Associated Press, that personnel and contractors took more than 1,500 samples of air, water, soil, and dust before the detonation and hundreds afterward, including from homes, parks, and drinking water, and that airborne-lead monitors have continued to read zero since Wednesday. The White House said Nov. 25 that the Army that morning destroyed nearly five tons of degraded explosives at the Iowa Army Ammunition Plant and that initial indications showed no secondary explosions or infrastructure damage. In that release, Acting Army Secretary Adam Telle said the threat of an uncontrolled spontaneous detonation has been eliminated.",
       "sources": [
@@ -51,16 +65,16 @@
       ]
     },
     {
-      "id": "dci-guide-2026-11-23",
-      "subsection": "leadership",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 23",
-      "headline": "Army publishes a guide for defending installation infrastructure with local partners",
-      "summary": "Breaking Defense reported Nov. 23 that the Army published a Defense Critical Infrastructure Community Coordination Guide with CISA, the FBI, the EPA, the departments of Transportation and Energy, and FEMA. The guide is meant to help installations plan with the private companies and local governments that own the power, water, and communications systems Army units use to reach ports, rail, and airports. Lt. Gen. Matthew McFarlane, commander of I Corps, told reporters after a Joint Base Lewis-McChord summit that a disruption to a municipal power grid, a water system, or a fiber trunk is felt immediately by the mission. Brandon Pugh, principal cyber advisor to the Secretary of the Army, told reporters he hopes the guide will be scaled across the Army and the Department of War.",
+      "id": "ngc-sim-2026-12-01",
+      "subsection": "modernization",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Brown says the Army's cloud war-game environment will be fully operational in July",
+      "summary": "Breaking Defense reported Dec. 1 that Lt. Gen. Edmond Brown, the acting commander of Transformation and Training Command, said Monday at I/ITSEC that Next Generation Constructive will be ready to run at full scale during Warfighter Exercise 27-4 in July. Brown said current simulations cannot adjudicate uncrewed swarms, cyber attacks, and electronic warfare, and that the new environment can generate up to tens of thousands of those scenarios across entire theaters. Breaking Defense said it is hosted on Army Enterprise Cloud Management Agency infrastructure, uses Palantir Foundry as its data fabric, and uses Battle Road Digital's Atom Engine for the simulation. The Program Manager Executive for Simulation, Training and Instrumentation, under the Program Acquisition Executive for Command and Control and Counter C2, handles the effort.",
       "sources": [
         {
           "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/army-publishes-guidebook-for-defending-critical-infrastructure-at-local-installations/"
+          "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/"
         }
       ]
     },
@@ -107,10 +121,24 @@
       ]
     },
     {
+      "id": "usasac-fms-2026-12-01",
+      "subsection": "contracts",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Security Assistance Command closed fiscal 2026 with $39.3 billion in new sales",
+      "summary": "DVIDS reported Dec. 1 that Army Security Assistance Command closed fiscal 2026 with $39.3 billion in new foreign military sales and manages more than 6,000 cases worth about $333 billion for 133 countries and 11 agencies. The command said the June rollout of the Foreign Military Sales–Army Case Execution System replaced three legacy systems, connects more than 20 government data sources, and supports more than $200 billion in sales. On July 31 the Secretary of the Army assigned operational control of the command to the deputy assistant secretary for defense exports and cooperation for a one-year trial. New business was $15.9 billion in CENTCOM, $11.5 billion in EUCOM and AFRICOM, and $11.9 billion in PACOM, SOUTHCOM, and NORTHCOM.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/580468"
+        }
+      ]
+    },
+    {
       "id": "army-eul-datacenters-2026-11-24",
       "subsection": "contracts",
       "date": "2026-11-24",
-      "dateLabel": "Nov 20\u201324",
+      "dateLabel": "Nov 20–24",
       "headline": "Army seeks power and data-center leases at nine installations",
       "summary": "Holland & Knight said Nov. 23 that the Army issued a request for proposals, dated Nov. 19 and announced Nov. 20, for enhanced-use leases at nine installations to develop commercial power generation, with an option to add a data center. The firm said the Army prefers integrated projects, will not consider data-center-only proposals, and will not commit to buy power or data-center capacity from a project. Military.com reported Nov. 24 that the notice requires power within one hour of a grid outage for at least 14 continuous days, describes an initial 25-year lease, requires water use to be net-neutral or better, and sets proposals due Jan. 18, 2027. The nine sites are Joint Base Lewis-McChord, Fort Bragg, Fort Hood, Fort McCoy, Fort Rucker, Blue Grass Army Depot, Pine Bluff Arsenal, Tooele Army Depot, and Sierra Army Depot.",
       "sources": [
@@ -121,6 +149,20 @@
         {
           "name": "Military.com",
           "url": "https://www.military.com/army-offers-land-at-9-bases-for-data-centers-as-veterans-public-land-pause"
+        }
+      ]
+    },
+    {
+      "id": "flytrap-cema-2026-12-01",
+      "subsection": "network",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "V Corps is folding Project FlyTrap sensor data into the corps network",
+      "summary": "Army.mil reported Dec. 1 that V Corps and the Defense Innovation Unit-Kentucky have formed a partnership so the 2nd Cavalry Regiment can run the latest Project FlyTrap iteration along NATO's eastern flank. The article said FlyTrap integrates mobile counter-unmanned aerial systems, electronic warfare, and unmanned aircraft inside battalion formations, and that Col. Kirk Daniels, the corps cyber-electromagnetic activities director, is feeding frontline sensor data into the higher-echelon common operational picture. Col. Timothy Price, the regiment commander, said counter-drone systems cannot stay tied to static defense. The regiment is preparing Phase II and multinational validation during Exercise SWORD 2027.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297172/v_corps_2nd_cavalry_regiment_enable_maneuver_convergence_through_project_flytrap"
         }
       ]
     },

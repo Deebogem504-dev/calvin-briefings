@@ -3,12 +3,12 @@
   "file": "dow.html",
   "nav": "DOW",
   "kicker": "DOW",
-  "cadence": "Daily \u00b7 weekdays",
+  "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. No new Secretary-level, Golden Dome, or operations release dated Nov. 30\u2013Dec. 1 was opened on war.gov. The Nov. 30 contract list was not opened as a war.gov page, so no award from that list is cited. No new Army or Department of War enterprise software agreement was found. Federal News Network's Nov. 30 story on a governmentwide contractor executive order is not a Department of War action and is not filed here. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: the Super Intelligence Office posted a Dec. 1 account of a 17-nation autonomy assurance clinic, and DefenseScoop reported a General Atomics Collaborative Combat Aircraft live-fire. No new Secretary of War release dated Dec. 1–2 was opened on war.gov. The Dec. 1 war.gov contract list was opened; its Army entry was a janitorial contract at Fort Benning, and no enterprise software agreement was on the list. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. The Golden Dome subsection is empty.",
   "subsections": [
     {
       "id": "secwar",
@@ -74,7 +74,7 @@
       "id": "davies-oncd-2026-11-23",
       "subsection": "secwar",
       "date": "2026-11-23",
-      "dateLabel": "Nov 20\u201323",
+      "dateLabel": "Nov 20–23",
       "headline": "Clayton will act as national cyber director while Davies awaits confirmation",
       "summary": "Axios reported Nov. 23 that Director of National Intelligence Jay Clayton will serve as acting national cyber director while Kirsten Davies, the Pentagon's chief information officer, awaits Senate confirmation, and that a White House official said President Trump nominated her to lead the office permanently rather than leave her in an acting role. Axios said Davies will assist Clayton as a senior adviser until she is confirmed, and that Trump announced Thursday he was tapping her to replace Sean Cairncross. The White House said Nov. 20 that Trump had named Davies the day before. Federal News Network reported Nov. 20 that Davies became department CIO last December and that the department had not yet said who will replace her.",
       "sources": [
@@ -93,10 +93,24 @@
       ]
     },
     {
+      "id": "pfd-autonomy-2026-12-01",
+      "subsection": "acquisition",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Seventeen nations worked an autonomy assurance clinic with the Super Intelligence Office",
+      "summary": "The Department of War Super Intelligence Office said Dec. 1 that it co-hosted the 14th Artificial Intelligence Partnership for Defense with the United Kingdom's Ministry of Defence in London, with 17 allied and partner nations. The office said this meeting was a hands-on technical and assurance clinic on super-intelligence-driven autonomy and uncrewed systems, rather than the briefings used at earlier meetings. It said the session identified pathways for mutual recognition of test data, compatible assurance cases, and technical interoperability. Cameron Stanley, the department's chief super intelligence officer, said the shared work is meant to build confidence to employ the technology.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/580470"
+        }
+      ]
+    },
+    {
       "id": "salesforce-dow-ea-2026-11-30",
       "subsection": "acquisition",
       "date": "2026-11-30",
-      "dateLabel": "Nov 25\u201330",
+      "dateLabel": "Nov 25–30",
       "headline": "Navy awards a $413.8 million Salesforce vehicle for every DoW component except the Army",
       "summary": "GovConWire reported Nov. 30 that the Department of War said Friday that Naval Information Warfare Command awarded Carahsoft Technology a potential five-year, $413.8 million contract on Wednesday, Nov. 25, for Salesforce commercial products and services. GovConWire said the single-award, firm-fixed-price, indefinite-delivery/indefinite-quantity contract has a five-year base ordering period and no options, uses one master end-user license agreement, sets minimum discounts off Salesforce federal price lists, and caps year-over-year increases on software and renewal costs. The Department of War will mandate the vehicle under Defense Federal Acquisition Regulation Supplement Subpart 208.74. GovConWire said every Department of War component may order except the Army, which awarded its own Salesforce contract on Jan. 26, and that the command received two offers after soliciting other than full and open competition.",
       "sources": [
@@ -117,6 +131,20 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
+        }
+      ]
+    },
+    {
+      "id": "cca-vengeance-2026-12-01",
+      "subsection": "ops",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Air Force says a General Atomics combat drone fired an AIM-120 in November",
+      "summary": "DefenseScoop reported Dec. 1 that the Air Force said Monday a General Atomics YFQ-42A Vengeance Collaborative Combat Aircraft fired an AIM-120 from its internal weapons bay in November at Naval Air Weapons Station China Lake, at a digital target. DefenseScoop said the shot follows a July live-fire of Anduril's YFQ-44A Fury, which launched from under the wing. Air Force Chief of Staff Gen. Ken Wilsbach said each live fire moves the program closer to an operational capability. Both aircraft will join Emerald Flag this month, and DefenseScoop said the fiscal 2027 budget request includes $996.5 million for the program plus $150 million for advanced procurement.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/"
         }
       ]
     },

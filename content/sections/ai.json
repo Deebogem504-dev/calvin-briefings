@@ -3,12 +3,12 @@
   "file": "ai.html",
   "nav": "AI",
   "kicker": "AI",
-  "cadence": "Daily \u00b7 weekdays",
+  "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-01",
-  "covers": "Nov 23\u2013Dec 1, 2026",
-  "readFirst": "Covers Nov. 23\u2013Dec. 1. New: Dario Amodei wrote that Anthropic delayed pretraining of its next model from November to January, and OpenAI published a Nov. 30 essay proposing limits on how far superintelligence should surpass people. No new Google DeepMind product announcement dated Nov. 30\u2013Dec. 1 was opened. Nvidia's Nov. 30 compliance announcement is on the partners page. The Nvidia and open-and-local-models subsections are empty.",
+  "compiled": "2026-12-02",
+  "covers": "Nov 23–Dec 2, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 2. New: OpenAI said Dec. 1 that GPT-6 cyber models are on Amazon Bedrock, and Google DeepMind published CellGemma and Antigravity literature tools the same day. No new Anthropic product announcement dated Dec. 1–2 was opened. Nvidia's Dec. 1 congressional statement is on the partners page. The Nvidia and open-and-local-models subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -73,6 +73,62 @@
       ]
     },
     {
+      "id": "openai-bedrock-2026-12-01",
+      "subsection": "openai",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "OpenAI puts GPT-6 cyber models on Bedrock and offers $50,000 credits",
+      "summary": "OpenAI said Dec. 1 that eligible AWS customers can use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, on Amazon Bedrock to find exploitable flaws and test defenses. OpenAI said GPT-6.2 Cyber is coming soon to Bedrock, and that Amazon Bedrock Managed Agents for OpenAI is in public preview. OpenAI said it is offering up to $25 million in AWS credits, with $50,000 per eligible essential-services customer, expiring March 31, 2027. OpenAI also said it will connect AWS Continuum findings to Daybreak and Codex, and that AWS and OpenAI will jointly staff forward-deployed engineers inside a customer's own AWS environment.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ]
+    },
+    {
+      "id": "openai-control-2026-11-30",
+      "subsection": "openai",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "OpenAI proposes evolving limits on how far superintelligence surpasses people",
+      "summary": "OpenAI said Nov. 30, in an essay by Sam Altman, Greg Brockman, and OpenAI, that AI should keep people in control of the future and that there should be evolving limits on how smart superintelligence becomes relative to people. OpenAI proposed that progress past successive capability thresholds require a demonstration that safeguards are in place, and said it currently believes perplexity, used with other evaluations, is the most promising basis for shared standards. OpenAI said that because models have become harder to monitor, the criteria for passing the first threshold should focus on monitorability. OpenAI said that in September it paused training and evaluation of its most capable models for safety and security work, and that it would rather never build superintelligence than build it in a way that gives up humanity's control.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ]
+    },
+    {
+      "id": "cellgemma-2026-12-01",
+      "subsection": "google",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "DeepMind releases CellGemma, an open model that predicts how cells respond",
+      "summary": "Google DeepMind said Dec. 1 that CellGemma, built on the Gemma 4 E4B architecture, predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations, and treatments in patient tumor data. DeepMind said it was trained on more than 564 million cell states and can run on a single modern workstation GPU. In a lab test with academic partners, DeepMind said drugs prioritized by more than a million virtual simulations raised GPNMB on thyroid cancer cells that had little or none, and that pretreating those cells let human GPNMB CAR T cells eliminate them when CAR T cells alone could not. DeepMind released the weights under an Apache 2.0 license on Hugging Face.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ]
+    },
+    {
+      "id": "antigravity-lit-2026-12-01",
+      "subsection": "google",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "DeepMind adds literature tools that check citations and extract paper data",
+      "summary": "Google DeepMind said Dec. 1 that Antigravity's Scientific Literature plugin now includes a Dataset Curator and a Citation Checker. DeepMind said the curator extracts quantitative and qualitative data from PDFs, figures, and supplementary files and links each point back to the paper. DeepMind said the checker verifies bibliography entries against authoritative databases and whether the cited text supports each in-text claim. A Paper Finder skill retrieves open-access PDFs, XML, figures, and supplements while respecting rate limits.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ]
+    },
+    {
       "id": "mass-spec-2026-11-25",
       "subsection": "google",
       "date": "2026-11-25",
@@ -104,7 +160,7 @@
       "id": "osint-unclassified-2026-11-24",
       "subsection": "defense-ai",
       "date": "2026-11-24",
-      "dateLabel": "Nov 19\u201324",
+      "dateLabel": "Nov 19–24",
       "headline": "Pentagon AI chief says open-source data can get answers off constrained networks",
       "summary": "Federal News Network reported Nov. 24 on a Nov. 19 AFCEA DC luncheon where Cameron Stanley, the Defense Department's chief digital and artificial intelligence officer, said open-source data can help commanders get answers while reducing reliance on constrained government networks. Jason Barrett, the intelligence community's open-source executive at the Office of the Director of National Intelligence, said the IC Data Consortium launched in May and other contract vehicles have largely handled access to commercial data, and that the community is working on a significant expansion of unclassified capability. Diane Staheli of MIT Lincoln Laboratory told the event that research from Anthropic, the UK AI Security Institute, and the Alan Turing Institute shows as few as 250 malicious documents can create a backdoor in a large language model. Melisa Stivaletti of the Defense Intelligence Agency said there are not enough people to turn raw public data into decisions without AI models.",
       "sources": [
@@ -125,20 +181,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences"
-        }
-      ]
-    },
-    {
-      "id": "openai-control-2026-11-30",
-      "subsection": "openai",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "OpenAI proposes evolving limits on how far superintelligence surpasses people",
-      "summary": "OpenAI said Nov. 30, in an essay by Sam Altman, Greg Brockman, and OpenAI, that AI should keep people in control of the future and that there should be evolving limits on how smart superintelligence becomes relative to people. OpenAI proposed that progress past successive capability thresholds require a demonstration that safeguards are in place, and said it currently believes perplexity, used with other evaluations, is the most promising basis for shared standards. OpenAI said that because models have become harder to monitor, the criteria for passing the first threshold should focus on monitorability. OpenAI said that in September it paused training and evaluation of its most capable models for safety and security work, and that it would rather never build superintelligence than build it in a way that gives up humanity's control.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         }
       ]
     }
