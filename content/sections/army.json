@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: Army.mil reported Dec. 1 that V Corps is integrating Project FlyTrap into the corps cyber-electromagnetic network, Breaking Defense reported that Next Generation Constructive is aimed at full operation in July on Enterprise Cloud Management Agency infrastructure, DVIDS reported $39.3 billion in fiscal 2026 foreign military sales, and DVIDS reported a first Domestic Shield counter-drone fielding at Joint Base Lewis-McChord. A Dec. 1 Army.mil story on Field Training Teams and the XM1776 was read and left off so modernization could stay at four items. No new NETCOM or Army CIO release dated Dec. 1–2 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: Army.mil reported Dec. 2 that the Army Reserve hosted reserve leaders from eight allied nations and invited them to Operation Vigilant Eagle in summer 2027. No new NETCOM or Army CIO release dated Dec. 2–3 was opened. The Dec. 2 war.gov contract list's only Army entry was a $17.5 million aiming-circle IDIQ for Seiler Instrument, not an enterprise software agreement. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. Red Hat's Dec. 2–3 newsroom had no Army or Department of War deal.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,20 @@
     }
   ],
   "items": [
+    {
+      "id": "a2r2-vigilant-2026-12-02",
+      "subsection": "leadership",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "Army Reserve invites eight allies to train at Vigilant Eagle in 2027",
+      "summary": "Army.mil reported Dec. 2 that Lt. Gen. Robert D. Harter, chief of Army Reserve, hosted the Allied Army Reserve Roundtable on Oct. 14 at the Association of the United States Army annual meeting, with senior reserve leaders from Australia, Estonia, France, Germany, Japan, the Philippines, Poland, and the United Kingdom. Harter invited the allies to observe or take part in Operation Vigilant Eagle, an Army Reserve exercise scheduled for summer 2027 in California that the article said will prepare thousands of reserve soldiers for a simulated large-scale combat operation spanning hundreds of miles. Army Reserve leaders said only 20 to 25 percent of the U.S. population is physically eligible to serve. The article said the initial discussion covered training ranges, physical fitness, medical, signal, cyber, and combat sustainment support.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297199/no_army_stands_ready_alone"
+        }
+      ]
+    },
     {
       "id": "dci-jblm-2026-12-01",
       "subsection": "leadership",

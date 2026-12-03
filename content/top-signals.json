@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 1",
-      "headline": "V Corps is folding Project FlyTrap into the corps network",
-      "item": "flytrap-cema-2026-12-01",
-      "href": "army.html#network"
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 2",
+      "headline": "Huang tells Congress some Nvidia chips were diverted",
+      "item": "huang-hearing-2026-12-02",
+      "href": "partners.html#nvidia"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 2",
+      "headline": "Claude and OpenAI models can run in a customer's data center",
+      "item": "claude-aifactories-2026-12-02",
+      "href": "ai.html#anthropic"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 1",
-      "headline": "Seventeen nations worked an autonomy assurance clinic",
-      "item": "pfd-autonomy-2026-12-01",
+      "dateLabel": "Dec 2",
+      "headline": "Seven nations sign on to common military battery standards",
+      "item": "battery-standards-2026-12-02",
       "href": "dow.html#acquisition"
-    },
-    {
-      "section": "budget",
-      "label": "BUDGET",
-      "dateLabel": "Dec 1",
-      "headline": "Senators would bar Iran offensive funds in the next stopgap",
-      "item": "cr-iran-2026-12-01",
-      "href": "budget.html#approps"
     },
     {
       "section": "cyber",
       "label": "CYBER",
       "dateLabel": "Nov 30",
-      "headline": "CISA says agentic attack tools have hit federal networks",
-      "item": "aof-cisa-2026-11-30",
-      "href": "cyber.html#trends"
+      "headline": "Rejetto file-server flaw on the KEV list is due today",
+      "item": "kev-hfs-typo3-2026-11-30",
+      "href": "cyber.html#kev"
     },
     {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 1",
-      "headline": "OpenAI puts GPT-6 cyber models on Amazon Bedrock",
-      "item": "openai-bedrock-2026-12-01",
-      "href": "ai.html#openai"
+      "section": "tech",
+      "label": "TECH",
+      "dateLabel": "Nov 30–Dec 1",
+      "headline": "Anthropic's lattice attack is not practical for ML-KEM",
+      "item": "lattice-pqc-2026-12-01",
+      "href": "tech.html#quantum"
     },
     {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 1",
-      "headline": "Red Hat offers Lightwell open-source fixes on AWS Marketplace",
-      "item": "redhat-lightwell-2026-12-01",
-      "href": "partners.html#other"
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 2",
+      "headline": "Army Reserve invites eight allies to Vigilant Eagle",
+      "item": "a2r2-vigilant-2026-12-02",
+      "href": "army.html#leadership"
     }
   ]
 }

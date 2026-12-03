@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: Red Hat and IBM put Lightwell Network on AWS Marketplace, Cisco said AI Defense finished a FedRAMP Class C assessment, HPE announced governed routing for its Nvidia AI factory, and Tom's Hardware reported Jensen Huang's Dec. 1 statement to the House Select Committee on China. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 1–2 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: Tom's Hardware reported Dec. 2 that House members said Jensen Huang admitted under oath that some Nvidia chips were diverted to China, and HPE's Dec. 1 Central On-Premises bulletin, updated on its support page Dec. 2, scores two flaws at 10.0. Red Hat's Dec. 2 announcement that Forrester named Ansible Automation Platform a Leader was opened and not filed. A Dec. 3 Red Hat headline on an Italtel voice-platform migration was not opened and was not filed. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 2–3 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "huang-hearing-2026-12-02",
+      "subsection": "nvidia",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "House members say Huang admitted under oath that some Nvidia chips were diverted",
+      "summary": "Tom's Hardware reported Dec. 2 that the House Foreign Affairs Committee released takeaways from Jensen Huang's interview the day before. Ranking Member Gregory Meeks said Huang admitted under oath that some Nvidia chips had been diverted to China, which Meeks said reversed Huang's earlier denials, including a Computex 2025 statement that there was no evidence of AI chip diversion. Select Committee on China Chairman John Moolenaar said Huang did not have clarity on Megaspeed and said that at some point he found they were on an internal do-not-sell list. Meeks also said Huang stated that the administration solicited a White House ballroom donation from Nvidia, which Nvidia made shortly before the sale of H200 chips to China was allowed.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+        }
+      ]
+    },
+    {
       "id": "huang-statement-2026-12-01",
       "subsection": "nvidia",
       "date": "2026-12-01",
@@ -99,20 +113,6 @@
       ]
     },
     {
-      "id": "nvidia-sea-halt-2026-11-26",
-      "subsection": "nvidia",
-      "date": "2026-11-26",
-      "dateLabel": "Nov 26",
-      "headline": "Nvidia tells server makers to stop AI shipments to four Southeast Asian countries",
-      "summary": "Tom's Hardware reported Nov. 26, citing the Financial Times, that Nvidia has ordered manufacturing partners to stop shipping AI servers to Singapore, Thailand, Malaysia, and Indonesia. Tom's Hardware said Dell, Supermicro, and other firms that build servers with Nvidia AI GPUs have told customers in those countries that Nvidia has forbidden the shipments. Tom's Hardware said the move follows U.S. rules that closed a loophole letting Chinese AI companies rent compute abroad, and that the rules give cloud providers 90 days to apply for an export license and show their customers are not restricted entities. Tom's Hardware said it is unclear whether Nvidia's order is permanent, and quoted a cloud-provider executive telling the Financial Times that there is a new rule but no guidance on how to apply for the license.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license"
-        }
-      ]
-    },
-    {
       "id": "cisco-fedramp-2026-12-01",
       "subsection": "cisco",
       "date": "2026-12-01",
@@ -123,6 +123,20 @@
         {
           "name": "Cisco",
           "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
+        }
+      ]
+    },
+    {
+      "id": "hpe-central-2026-12-01",
+      "subsection": "hpe",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "HPE scores two Central On-Premises flaws at 10.0 and urges a patch",
+      "summary": "HPE Networking security bulletin HPESBNW05189, revision 1, released Dec. 1, says Central On-Premises versions 2.5.8.12 and earlier have multiple vulnerabilities, and that the fix is version 2.5.8.13 or later. HPE scored CVE-2026-137285 at CVSS 10.0 and said hard-coded credentials could let an unauthenticated attacker with network access log in over SSH and gain full administrative control. HPE scored CVE-2026-137286 at CVSS 10.0 and said hard-coded credentials could let an unauthenticated remote attacker obtain or modify sensitive information. HPE said it is not aware of public discussion or exploit code, and it recommended restricting the command-line and web management interfaces until customers patch.",
+      "sources": [
+        {
+          "name": "HPE",
+          "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
         }
       ]
     },

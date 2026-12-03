@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: the Super Intelligence Office posted a Dec. 1 account of a 17-nation autonomy assurance clinic, and DefenseScoop reported a General Atomics Collaborative Combat Aircraft live-fire. No new Secretary of War release dated Dec. 1–2 was opened on war.gov. The Dec. 1 war.gov contract list was opened; its Army entry was a janitorial contract at Fort Benning, and no enterprise software agreement was on the list. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. The Golden Dome subsection is empty.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: the Department of War said Dec. 2 that it and seven partners signed a non-binding statement of intent on common military battery standards. The Dec. 2 war.gov contract list was opened. Its Army entry was a $17.5 million aiming-circle IDIQ, and no enterprise software agreement was on the list. No new Secretary of War policy release dated Dec. 3 was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Golden Dome announcement dated Dec. 2–3 was opened. The Golden Dome subsection is empty.",
   "subsections": [
     {
       "id": "secwar",
@@ -89,6 +89,20 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/"
+        }
+      ]
+    },
+    {
+      "id": "battery-standards-2026-12-02",
+      "subsection": "acquisition",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "Seven countries sign a non-binding pact on common military battery standards",
+      "summary": "The Department of War said Dec. 2 that it and Australia, Canada, France, Japan, New Zealand, the Republic of Korea, and the United Kingdom signed a non-binding statement of intent on advanced battery technologies for the warfighter. The department said the countries will explore common battery standards, shared supply-chain risk assessments, access to trusted suppliers, and ways to streamline development, certification, and fielding of energy-storage systems. Deputy Assistant Secretary of War for Defense Continuity and Mission Assurance Brett Armstrong said the effort supports priorities to accelerate capability delivery and guarantee access to materials, energy, and industrial capacity. The department said the International Capability and Energy Security Forum, founded in 2023, was the venue for the document.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/"
         }
       ]
     },

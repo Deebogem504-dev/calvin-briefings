@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: CISA's Nov. 30 alert on agentic offensive frameworks, including ARTEX, was not in the Dec. 1 edition and is filed here. The Rejetto HTTP File Server flaw remains the nearest Known Exploited Vulnerabilities due date, Dec. 3, so that Nov. 30 catalog entry stays. No CISA Known Exploited Vulnerabilities alert dated Dec. 1 or Dec. 2 was posted. Federal News Network's front page had no newer incident than the Cloud One and FinCEN items already in this file.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. The Rejetto HTTP File Server flaw on the Known Exploited Vulnerabilities catalog is due Dec. 3, so that Nov. 30 entry stays. No CISA Known Exploited Vulnerabilities alert dated Dec. 1, Dec. 2, or Dec. 3 was posted. Django's Dec. 2 security release for a GeoDjango file-write flaw was opened and not filed; it is not on the Known Exploited Vulnerabilities catalog. HPE's Central On-Premises bulletin is on the partners page, and HPE said it is not aware of public exploit code. Federal News Network's front page had no newer incident than the Cloud One and FinCEN items already in this file.",
   "subsections": [
     {
       "id": "kev",

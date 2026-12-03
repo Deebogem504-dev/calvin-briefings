@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, a per-device Wi-Fi subscription with a new rackmount switch. HPE's Alletra storage updates are on the partners page. No separate Army or Department of War data-center award dated Dec. 1–2 was opened. AWS re:Invent model launches are on the AI page.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: Tom's Hardware reported Dec. 2 that AMD's chief technology officer said a weaker client PC market would free memory for servers. HPE's Central On-Premises patches are on the partners page. AWS AI Factories for on-premises Claude and OpenAI models are on the AI page. No separate Army or Department of War data-center award dated Dec. 2–3 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -67,6 +67,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable"
+        }
+      ]
+    },
+    {
+      "id": "amd-server-memory-2026-12-02",
+      "subsection": "storage",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "AMD's CTO says a weaker PC market will free memory for servers",
+      "summary": "Tom's Hardware reported Dec. 2 that AMD Chief Technology Officer Mark Papermaster, speaking with Chief Financial Officer Jean Hu at the UBS Global Technology and AI Conference, said rising memory prices will bring a decline across the client lineup. Papermaster said AMD is forecasting a sequential decline and a unit decline next year, and that the shift would free up more memory for servers. Tom's Hardware said Hu told the same conference that AMD expects to double data-center revenue next year and more than double revenue for data-center GPUs. Tom's Hardware said AMD's most recent earnings showed data-center revenue of $8.5 billion, more than double the $3.7 billion from client and gaming.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
         }
       ]
     },

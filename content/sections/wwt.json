@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: WWT published a Dec. 1 recap of Microsoft Ignite security announcements, including generally available Perception agents and Defender controls for local agents. A same-day WWT recap of Azure agent announcements was read and not filed separately. No new press release dated Dec. 2 was found. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: WWT published a Dec. 2 statement that Anthropic's lattice-cryptography papers do not change its post-quantum migration guidance. A same-day WWT essay on security spending in an AI factory was read and not filed separately, so the content subsection could stay at four items. No new press release dated Dec. 3 was found. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-lattice-2026-12-02",
+      "subsection": "content",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "WWT says Anthropic's lattice papers are not a reason to pause post-quantum migration",
+      "summary": "WWT published a Dec. 2 statement that its post-quantum migration guidance is unchanged: keep moving, because Anthropic's lattice research is theoretical and is not a reason for emergency action. WWT said Anthropic published four papers on Nov. 30, that the work used unreleased Claude models, and that the headline result is a theoretical quantum attack on structured lattices used by ML-KEM and ML-DSA. WWT said the Cryptography Incident Review Group called the scale of the attack galactic, and that Anthropic said the results do not have practical, real-world consequences for today's security systems. WWT said an NSA December 2026 advisory for national security systems, Immediate Actions to Push Toward Post-Quantum, leaves the approved algorithms unchanged.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/statement-on-anthropics-lattice-cryptography-research"
+        }
+      ]
+    },
     {
       "id": "wwt-ignite-sec-2026-12-01",
       "subsection": "content",

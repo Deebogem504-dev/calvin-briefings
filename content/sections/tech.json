@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. No new post-quantum standard, Army autonomy award, or space award dated Dec. 1–2 was opened. The Air Force Collaborative Combat Aircraft live-fire is on the Department of War page. Tom's Hardware's Dec. 1 Intel Nova Lake tease was a consumer processor story and was not filed. The quantum, compute, and space subsections are empty.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: Tenable's Dec. 1 account of Anthropic's Nov. 30 lattice papers, which says the quantum algorithm is not practical for the ML-KEM or ML-DSA parameter sets. WWT's customer guidance on that research is on the WWT page. No new Army autonomy award or space award dated Dec. 2–3 was opened. The Air Force Collaborative Combat Aircraft live-fire remains on the Department of War page. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "lattice-pqc-2026-12-01",
+      "subsection": "quantum",
+      "date": "2026-12-01",
+      "dateLabel": "Nov 30–Dec 1",
+      "headline": "Tenable says Anthropic's lattice attack does not break ML-KEM or ML-DSA in practice",
+      "summary": "Tenable reported Dec. 1 that on Nov. 30 Anthropic published four papers on lattice cryptography, including one titled \"Galactic quasi-polynomial quantum algorithms for integral and module lattices.\" Tenable said Anthropic found a quantum algorithm that is faster than previously known attacks only for key sizes far larger than those in use, and quoted the paper saying the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA. Tenable said Anthropic stated the results do not have practical, real-world consequences for today's security systems, and that Anthropic still considers ML-KEM and ML-DSA two of the strongest public-key algorithms while describing lower long-term confidence in structured lattices. Tenable said Anthropic attributed the results to unreleased Claude models and said it shared drafts with outside cryptographers and the U.S. government.",
+      "sources": [
+        {
+          "name": "Tenable",
+          "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+        }
+      ]
+    },
     {
       "id": "ukraine-gps-autopilot-2026-11-27",
       "subsection": "autonomy",

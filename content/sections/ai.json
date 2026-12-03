@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-02",
-  "covers": "Nov 23–Dec 2, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 2. New: OpenAI said Dec. 1 that GPT-6 cyber models are on Amazon Bedrock, and Google DeepMind published CellGemma and Antigravity literature tools the same day. No new Anthropic product announcement dated Dec. 1–2 was opened. Nvidia's Dec. 1 congressional statement is on the partners page. The Nvidia and open-and-local-models subsections are empty.",
+  "compiled": "2026-12-03",
+  "covers": "Nov 23–Dec 3, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 3. New: AWS said Dec. 2 that Claude and OpenAI models can run through Amazon Bedrock inside a customer's own data center on AWS AI Factories, and Google said the same day that Gemini 4 Live and Gemini 4 Live Translate are rolling out. No new Anthropic model release dated Dec. 2–3 was opened. Nvidia's Dec. 2 congressional testimony is on the partners page. Anthropic's lattice papers are on the tech page. The Nvidia and open-and-local-models subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -40,6 +40,20 @@
     }
   ],
   "items": [
+    {
+      "id": "claude-aifactories-2026-12-02",
+      "subsection": "anthropic",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "AWS offers Claude and OpenAI models inside a customer's own data center",
+      "summary": "AWS said Dec. 2 that AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers' own data centers. AWS said the factories are dedicated, fully managed AI infrastructure and AWS services in those data centers, for workloads with strict security, regulatory, and data-sovereignty requirements. AWS said the Nitro System provides zero operator access for AWS Trainium and NVIDIA GPUs, with restrictions meant to prevent AWS operators and model providers from accessing customer data. AWS said model availability varies by geography.",
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        }
+      ]
+    },
     {
       "id": "anthropic-pace-2026-11-30",
       "subsection": "anthropic",
@@ -101,6 +115,20 @@
       ]
     },
     {
+      "id": "gemini-4-live-2026-12-02",
+      "subsection": "google",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "Google releases Gemini 4 Live, with first audio in 0.39 seconds",
+      "summary": "Google said Dec. 2 that Gemini 4 Live and Gemini 4 Live Translate are new real-time audio models. Google said Gemini 4 Live cuts time to first audio by more than three times versus Gemini 3.8 Live, to 0.39 seconds, and that developers can raise a thinking level for harder tasks. Google said Live Translate cuts the wait before live speech translation nearly in half, to under two seconds, across more than 70 languages. Google said both models are in Google AI Studio and the Gemini Live API, that Gemini 4 Live is already in the Gemini app and Antigravity, and that Gemini for business is coming soon.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ]
+    },
+    {
       "id": "cellgemma-2026-12-01",
       "subsection": "google",
       "date": "2026-12-01",
@@ -139,20 +167,6 @@
         {
           "name": "Google DeepMind",
           "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-        }
-      ]
-    },
-    {
-      "id": "google-search-pi-2026-11-23",
-      "subsection": "google",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 23",
-      "headline": "Google lets Search AI Mode connect Wallet, with Drive and Gemini next",
-      "summary": "Google said Nov. 23 that people can opt in to connect Google Wallet to Personal Intelligence in AI Mode, and that Drive and the Gemini app will follow in the coming weeks. Google said those connections join Gmail, Calendar, and Photos. Google said AI Mode can only read Wallet information and cannot move, manage, or invest money. Google said users turn connections on or off in Search Personalization, and that AI Overviews and AI Mode will also use recent search context unless personalization is turned off.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
         }
       ]
     },
