@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: Tom's Hardware reported Dec. 2 that House members said Jensen Huang admitted under oath that some Nvidia chips were diverted to China, and HPE's Dec. 1 Central On-Premises bulletin, updated on its support page Dec. 2, scores two flaws at 10.0. Red Hat's Dec. 2 announcement that Forrester named Ansible Automation Platform a Leader was opened and not filed. A Dec. 3 Red Hat headline on an Italtel voice-platform migration was not opened and was not filed. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 2–3 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 29–Dec 4, 2026",
+  "readFirst": "Covers Nov. 29–Dec. 4. New: Jensen Huang's Dec. 3 written statement to the Senate Banking Committee says he believes Nvidia has not sold restricted chips to a customer it thought would divert them to China. The Nov. 28 Blackwell collateral item was dropped so the Nvidia subsection could stay at four. Red Hat's Dec. 3 Italtel press release was opened and not filed; it is a commercial telecom migration, not an Army or Department of War deal. A same-day Nationwide Ansible customer story was not filed for the same reason. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 3–4 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,24 @@
   ],
   "items": [
     {
+      "id": "huang-senate-2026-12-03",
+      "subsection": "nvidia",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Huang tells the Senate he does not believe Nvidia sold chips it knew would go to China",
+      "summary": "Jensen Huang's written statement to the Senate Banking Committee, dated Dec. 3, says it is his belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China. He wrote that he did not believe Megaspeed was diverting chips to China, that Nvidia will keep investigating and will cooperate with government inquiries, and that he never gave Alice Huang sensitive or confidential information and did not believe she was a Chinese intelligence asset. CNBC reported that the public hearing ran nearly three and a half hours and was his first public testimony since the board reinstated him as chief executive on Nov. 23. Huang wrote that Nvidia has created a chief compliance officer and a vice president for global intelligence, that the board has a National Security and Export Control Oversight Committee, and that he is elevating the chief security officer to report directly to him.",
+      "sources": [
+        {
+          "name": "U.S. Senate",
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        }
+      ]
+    },
+    {
       "id": "huang-hearing-2026-12-02",
       "subsection": "nvidia",
       "date": "2026-12-02",
@@ -95,20 +113,6 @@
         {
           "name": "Nvidia",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-        }
-      ]
-    },
-    {
-      "id": "blackwell-shanghai-2026-11-28",
-      "subsection": "nvidia",
-      "date": "2026-11-28",
-      "dateLabel": "Nov 28",
-      "headline": "Tom's Hardware: Bloomberg finds banned Blackwell racks posted as collateral in Shanghai",
-      "summary": "Tom's Hardware reported Nov. 28, citing Bloomberg, that two Chinese companies installed export-controlled Nvidia Blackwell systems, including a GB300 NVL72 rack used as collateral for a 96 million yuan, or $14 million, loan from Shanghai Innovation Bank. Tom's Hardware said Shanghai Kezhan installed a GB200 server uncovered in documents for a 90 million yuan loan in late 2025 from a finance-leasing firm wholly owned by a local Shanghai government agency. Tom's Hardware said the data center is linked to Alice Huang, a former Megaspeed employee, and that it is unconfirmed whether she or Megaspeed brought the hardware into China. Tom's Hardware said Blackwell chips have not been available to China without a U.S. license.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
         }
       ]
     },

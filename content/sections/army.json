@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: Army.mil reported Dec. 2 that the Army Reserve hosted reserve leaders from eight allied nations and invited them to Operation Vigilant Eagle in summer 2027. No new NETCOM or Army CIO release dated Dec. 2–3 was opened. The Dec. 2 war.gov contract list's only Army entry was a $17.5 million aiming-circle IDIQ for Seiler Instrument, not an enterprise software agreement. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. Red Hat's Dec. 2–3 newsroom had no Army or Department of War deal.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 25–Dec 4, 2026",
+  "readFirst": "Covers Nov. 25–Dec. 4. New: Breaking Defense reported Dec. 3 that Army Test and Evaluation Command has interest from 150 companies in its permissive test ranges and is weighing more ranges, and Defense News reported the same day that recruiting is shifting toward cyber, unmanned systems, and air defense. Army.mil's Dec. 3 delivery of modernized Gray Eagle aircraft to Fort Huachuca was opened and not filed so this section could stay at 12 items. No new NETCOM or Army CIO release dated Dec. 3–4 was opened. No Dec. 3 or Dec. 4 war.gov contract list was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,20 @@
     }
   ],
   "items": [
+    {
+      "id": "recruiting-precision-2026-12-03",
+      "subsection": "leadership",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Davis says recruiting will target cyber, unmanned systems, and air defense",
+      "summary": "Defense News reported Dec. 3 that Lt. Gen. Johnny Davis, head of Army recruiting, said Wednesday at the Initial Military Training Leaders Forum that the service is shifting from volume to precision recruiting for high-priority jobs. He named precision fires, unmanned systems, air defense artillery, and cyber and electronic jobs among the hottest military occupational specialties. Davis said GOArmy.com will add more information on those jobs and a way for applicants to talk with someone in the field, and that the command is using artificial intelligence to provide more information before a recruit decides. Command Sgt. Maj. Joseph Wilson said artificial intelligence will also help match a recruit's interests to a specialty, though he did not name the tools.",
+      "sources": [
+        {
+          "name": "Defense News",
+          "url": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/"
+        }
+      ]
+    },
     {
       "id": "a2r2-vigilant-2026-12-02",
       "subsection": "leadership",
@@ -79,6 +93,20 @@
       ]
     },
     {
+      "id": "atec-ranges-2026-12-03",
+      "subsection": "modernization",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "ATEC says 150 companies want in on the permissive test ranges",
+      "summary": "Breaking Defense reported Dec. 3 that James Amato, technical director and deputy to the commander of Army Test and Evaluation Command, told I/ITSEC on Wednesday that the Permissive Test Range Initiative is off to a terrific start, with 150 companies indicating they want to participate. He said the Army has completed about two dozen test actions and is preparing 93 more, and that it is watching demand before adding ranges. Amato said the service is most interested in interceptors for counter-drone missions and long-range fires, that it has been getting vendors on ranges within 30 days, and that the next denied-environment test week is in February at Dugway Proving Ground. The first such period was in September at Camp Grayling.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/"
+        }
+      ]
+    },
+    {
       "id": "ngc-sim-2026-12-01",
       "subsection": "modernization",
       "date": "2026-12-01",
@@ -103,20 +131,6 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/"
-        }
-      ]
-    },
-    {
-      "id": "how-army-fights-2026-11-24",
-      "subsection": "modernization",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "LaNeve's plan would replace Continuous Transformation by Feb. 1",
-      "summary": "Breaking Defense reported Nov. 24 that Col. Pete Walther, a special assistant to Gen. Christopher LaNeve, said \"How the Army Fights\" is in the execute-order stage and is scheduled to become the Army's official campaign plan by Feb. 1, replacing \"Continuous Transformation.\" Walther said Transformation in Contact and the Army Transformation Initiative are ending, not being rebranded, and that experimental technology for combat-training-center rotations will be directed from division level or above rather than by commanders at brigade and below. He said units must receive that equipment at least 180 days before a rotation, and that LaNeve wants battalions and below focused on close battle, strike at brigade and above, and convergence at division and above. A LaNeve spokesperson told Breaking Defense the change is meant to survive even if the Senate does not confirm him.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/laneves-campaign-plan-aims-for-top-down-guidance-flipping-transformation-in-contact-era/"
         }
       ]
     },
@@ -191,20 +205,6 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/printable/580372"
-        }
-      ]
-    },
-    {
-      "id": "odin-planning-2026-11-24",
-      "subsection": "network",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "Fort Belvoir team is folding the Odin planning app into NGC2",
-      "summary": "Breaking Defense reported Nov. 24 that a team at the Army C5ISR Center at Fort Belvoir is building Odin, an artificial-intelligence-enhanced mission-planning app for battalion, company, and platoon. Maj. Andrew Durfee, who leads the team, said higher headquarters already have planning tools, while the tactical edge has less compute and bandwidth, and that Odin is being integrated into Next Generation Command and Control. He said the team has worked with Palantir and Anduril on data sharing, that earlier versions were tested by the 4th Infantry Division and at Project Convergence Capstone 6, and that the app can show where friendly sensors cannot see. Durfee said the team wants an AI course-of-action generator but is building a light version because that capability needs more processing than a junior officer can carry.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/how-a-small-army-team-built-a-lightweight-battle-planning-app-odin/"
         }
       ]
     }

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "title": "December 3, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 2",
+      "headline": "Huang tells Congress some Nvidia chips were diverted",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 2",
+      "headline": "Claude and OpenAI models can run in a customer's data center",
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 2",
+      "headline": "Seven nations sign on to common military battery standards",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Nov 30",
+      "headline": "Rejetto file-server flaw on the KEV list is due today",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "label": "TECH",
+      "dateLabel": "Nov 30–Dec 1",
+      "headline": "Anthropic's lattice attack is not practical for ML-KEM",
+      "sources": [
+        {
+          "name": "Tenable",
+          "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 2",
+      "headline": "Army Reserve invites eight allies to Vigilant Eagle",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297199/no_army_stands_ready_alone"
+        }
+      ]
+    }
+  ]
+}

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: Tom's Hardware reported Dec. 2 that AMD's chief technology officer said a weaker client PC market would free memory for servers. HPE's Central On-Premises patches are on the partners page. AWS AI Factories for on-premises Claude and OpenAI models are on the AI page. No separate Army or Department of War data-center award dated Dec. 2–3 was opened.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 23–Dec 4, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 4. New: Nvidia said Dec. 3 that data centers which can curtail power about 44 hours a year could free about 100 gigawatts on the U.S. grid. HPE's Central On-Premises patches remain on the partners page. No separate Army or Department of War data-center award dated Dec. 3–4 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -123,6 +123,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-grid-2026-12-03",
+      "subsection": "power",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Nvidia says flexible data centers could free about 100 gigawatts on the U.S. grid",
+      "summary": "Nvidia said Dec. 3 that Warren Barkley and Vladimir Troy told a GTC Washington session that the next generation of data centers can ease demand when the grid is strained and increase computing when power is available. Barkley said about 100 gigawatts of U.S. grid capacity could open up if data centers curtailed power 0.5 percent of the time, about 44 hours a year. Nvidia said that after its Eos data center in Santa Clara showed it could reduce demand on request, Silicon Valley Power offered to raise capacity 25 percent, from about 9 megawatts to 11 megawatts. Troy said systems designed to run on 45 degrees Celsius coolant can use dry coolers and ambient air instead of evaporative cooling, and that Switch is already deploying data centers that no longer use evaporative cooling.",
+      "sources": [
+        {
+          "name": "Nvidia",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
         }
       ]
     },

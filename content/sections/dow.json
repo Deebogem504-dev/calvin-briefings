@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: the Department of War said Dec. 2 that it and seven partners signed a non-binding statement of intent on common military battery standards. The Dec. 2 war.gov contract list was opened. Its Army entry was a $17.5 million aiming-circle IDIQ, and no enterprise software agreement was on the list. No new Secretary of War policy release dated Dec. 3 was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Golden Dome announcement dated Dec. 2–3 was opened. The Golden Dome subsection is empty.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 23–Dec 4, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 4. New: a Nov. 30 Project Agincourt memorandum sets Dec. 4 for implementation guidance and robotics career direction on the way to an Autonomous Warfare Command in October 2027, and the department reported Dec. 3 that NATO is moving toward a more European model of self-defense. No new Secretary of War policy release dated Dec. 4 was opened. No Dec. 3 or Dec. 4 war.gov contract list was found. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Golden Dome announcement dated Dec. 3–4 was opened. The Golden Dome subsection is empty.",
   "subsections": [
     {
       "id": "secwar",
@@ -145,6 +145,38 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
+        }
+      ]
+    },
+    {
+      "id": "autowarcom-milestones-2026-12-03",
+      "subsection": "ops",
+      "date": "2026-12-03",
+      "dateLabel": "Nov 30–Dec 3",
+      "headline": "Project Agincourt sets Dec. 4 and Dec. 31 deadlines for a new warfare command",
+      "summary": "A Department of War memorandum dated Nov. 30 directs Project Agincourt to reach initial operational capability for U.S. Autonomous Warfare Command by Oct. 1, 2027. Chief Executive Officer Owen West and Chief Operating Officer Max Strasiser wrote that the mission is to lead the department in autonomous warfare by integrating the Joint Force and industry to build and sustain scalable, cost-effective unmanned capabilities. The memo sets Dec. 4, 2026, to send implementation guidance to the Joint Force and to direct the services on robotics career fields and ratings, and Dec. 31, 2026, to confer with Congress on proposed acquisition and service-like authorities. DefenseScoop reported Dec. 2 that the memorandum says if legislation is not forthcoming, the defense secretary can delegate available authorities, and that the commander is to be nominated to the president by Jan. 7, 2027.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://media.defense.gov/2026/Dec/03/2004040318/-1/-1/1/ESTABLISHING-THE-PATHWAY-TO-U.S.-AUTONOMOUS-WARFARE-COMMAND.PDF"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/"
+        }
+      ]
+    },
+    {
+      "id": "nato-30-2026-12-03",
+      "subsection": "ops",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Colby says NATO is moving toward a more European model of self-defense",
+      "summary": "The Department of War reported Dec. 3 that Undersecretary of War for Policy Elbridge Colby posted remarks ahead of a NATO foreign affairs ministers meeting in Brussels, saying NATO is moving quickly toward NATO 3.0, a model that relies more on European self-defense. Colby called the shift a historic success and said the War Department is leaning forward to promote it. The article quoted NATO Secretary General Mark Rutte's Nov. 23 speech saying the alliance is over-dependent on the United States, and that Germany plans to invest 3.5 percent of gross domestic product on core defense as early as 2029. Rutte said demand for defense equipment still far exceeds supply in Europe, the United States, and Canada.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/"
         }
       ]
     },

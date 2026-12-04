@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: WWT published a Dec. 2 statement that Anthropic's lattice-cryptography papers do not change its post-quantum migration guidance. A same-day WWT essay on security spending in an AI factory was read and not filed separately, so the content subsection could stay at four items. No new press release dated Dec. 3 was found. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 24–Dec 4, 2026",
+  "readFirst": "Covers Nov. 24–Dec. 4. No new WWT press release or blog dated Dec. 3–4 was opened. A Dec. 9 Fort Bragg post-quantum workshop with Cisco and Keyfactor is listed on WWT solution pages; no standalone announcement was opened, so it was not filed. The Dec. 2 lattice statement remains the latest item. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",

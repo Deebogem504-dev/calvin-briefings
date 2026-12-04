@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. New: Tenable's Dec. 1 account of Anthropic's Nov. 30 lattice papers, which says the quantum algorithm is not practical for the ML-KEM or ML-DSA parameter sets. WWT's customer guidance on that research is on the WWT page. No new Army autonomy award or space award dated Dec. 2–3 was opened. The Air Force Collaborative Combat Aircraft live-fire remains on the Department of War page. The compute and space subsections are empty.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 26–Dec 4, 2026",
+  "readFirst": "Covers Nov. 26–Dec. 4. New: Cloudflare said Dec. 3 that it is moving its full post-quantum deadline from 2029 to 2027, and Tom's Hardware reported the same day that insiders told Reuters China tested a kinetic anti-satellite weapon in late October. No new Army autonomy award dated Dec. 3–4 was opened. The compute subsection is empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "cloudflare-pqc-2026-12-03",
+      "subsection": "quantum",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Cloudflare moves its full post-quantum deadline from 2029 to 2027",
+      "summary": "Cloudflare said Dec. 3 that it is accelerating a plan to be fully post-quantum from 2029 to 2027, citing its own risk analysis and a joint statement the day before from the National Security Agency, CISA, and the Office of the National Cyber Director. Cloudflare said 73 percent of human connections to its network already use post-quantum encryption, while those connections still use classical certificates to prove identity. Cloudflare said it plans to issue its first post-quantum Merkle Tree Certificates in early 2027, at no additional cost, for hostnames proxied through Cloudflare. Cloudflare said the joint statement's current assessment is that recent advances do not present an immediate and widespread threat to cryptography now in use, and that the statement also calls for an expeditious upgrade.",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        }
+      ]
+    },
     {
       "id": "lattice-pqc-2026-12-01",
       "subsection": "quantum",
@@ -53,6 +67,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy"
+        }
+      ]
+    },
+    {
+      "id": "china-kinetic-2026-12-03",
+      "subsection": "space",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Tom's Hardware: insiders say China tested a kinetic anti-satellite weapon in October",
+      "summary": "Tom's Hardware reported Dec. 3, citing Reuters, that people familiar with the matter said China tested a kinetic space weapon in low Earth orbit in late October, several months after it was launched. Tom's Hardware said one person described the system as capable of attacking another satellite with a missile or physical projectile, and that two sources said the test did not create space debris. Tom's Hardware said an unnamed Pentagon official told Reuters the department was aware of the test and that it shows China is developing weapons that threaten U.S. national security interests, and that the same official confirmed the United States also has weapons in space. Tom's Hardware said a Chinese embassy spokesperson in Washington denied awareness of the test and said China opposes the weaponization of outer space.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
         }
       ]
     },

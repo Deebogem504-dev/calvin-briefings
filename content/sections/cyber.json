@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. The Rejetto HTTP File Server flaw on the Known Exploited Vulnerabilities catalog is due Dec. 3, so that Nov. 30 entry stays. No CISA Known Exploited Vulnerabilities alert dated Dec. 1, Dec. 2, or Dec. 3 was posted. Django's Dec. 2 security release for a GeoDjango file-write flaw was opened and not filed; it is not on the Known Exploited Vulnerabilities catalog. HPE's Central On-Premises bulletin is on the partners page, and HPE said it is not aware of public exploit code. Federal News Network's front page had no newer incident than the Cloud One and FinCEN items already in this file.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 23–Dec 4, 2026",
+  "readFirst": "Covers Nov. 23–Dec. 4. New: CISA on Dec. 3 added CVE-2026-87887, an Acronis Backup incorrect-authorization flaw, due Dec. 17. The Nov. 30 Rejetto entry was retired after its Dec. 3 due date passed. TYPO3, still due Dec. 14, was not refiled. No CISA Known Exploited Vulnerabilities alert dated Dec. 4 was opened. Federal News Network's front page had no new Army or Department of War incident. EIN News leads checked for this window were reprints of stories already in the file.",
   "subsections": [
     {
       "id": "kev",
@@ -127,20 +127,24 @@
       ]
     },
     {
-      "id": "kev-hfs-typo3-2026-11-30",
+      "id": "kev-acronis-2026-12-03",
       "subsection": "kev",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "CISA adds exploited Rejetto file-server and TYPO3 flaws, due Dec. 3 and Dec. 14",
-      "summary": "CISA said Nov. 30 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-61500 in Rejetto HTTP File Server and CVE-2026-125160 in TYPO3 CMS. The catalog says the Rejetto flaw lets an unauthenticated remote attacker recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and run arbitrary code through the server_code configuration feature. It says the TYPO3 flaw can let an unauthenticated remote attacker disclose upload storage paths and the public URL of attacker-uploaded files, which can enable cross-site scripting under affected configurations. The catalog sets a due date of Dec. 3, 2026, for the Rejetto flaw and Dec. 14, 2026, for TYPO3, requires forensic triage only for the Rejetto entry, and lists ransomware use as unknown for both.",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "CISA adds an exploited Acronis backup flaw, due Dec. 17",
+      "summary": "CISA said Dec. 3 that it added CVE-2026-87887, an Acronis Backup incorrect-authorization vulnerability, to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog says the flaw is in the Acronis Backup plugin for cPanel and WHM and the Acronis Backup extension for Plesk and can disclose sensitive information. The catalog sets a due date of Dec. 17, 2026, lists ransomware use as unknown, and does not require forensic triage. Acronis said the same day that exploitation has been detected in limited, targeted attacks against the cPanel and WHM plugin, and that fixed builds are 1.9.3.1031 for that plugin and 1.8.12-659 for Plesk.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
         },
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "Acronis",
+          "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
         }
       ]
     }

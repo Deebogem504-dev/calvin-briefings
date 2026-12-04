@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-03",
-  "covers": "Nov 23–Dec 3, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 3. No new appropriations bill text or continuing-resolution agreement dated Dec. 2–3 was opened. The Dec. 1 amendment that would bar Iran offensive spending in the next stopgap remains the latest item in this file. The Nov. 24 Golden Dome anomaly request remains the latest White House stopgap exemption on file, and Breaking Defense said then that the current continuing resolution expires Dec. 11. The reconciliation subsection is empty.",
+  "compiled": "2026-12-04",
+  "covers": "Nov 24–Dec 4, 2026",
+  "readFirst": "Covers Nov. 24–Dec. 4. New: Roll Call reported Dec. 3 that Senate leaders hope to release stopgap text this weekend, ahead of the Dec. 11 deadline, and that the fiscal 2027 defense authorization bill may ride along. The Dec. 1 amendment that would bar Iran offensive spending remains in this file. No bill text was released. The reconciliation subsection is empty. The NDAA subsection is empty because the authorization news is carried in the appropriations item.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "cr-package-2026-12-03",
+      "subsection": "approps",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Thune wants stopgap text this weekend, and the defense bill may ride along",
+      "summary": "Roll Call reported Dec. 3 that Senate Majority Leader John Thune called the effort to beat the Dec. 11 funding deadline a work in progress and said text would have to be out this weekend to set up votes. Roll Call said lawmakers are weighing a narrow stopgap, likely until March, against a larger package that could include supplemental Pentagon spending, the fiscal 2027 defense authorization bill, and a farm bill. Sen. Tim Kaine said Republicans had not formally counteroffered on Democratic language to block funding for offensive operations against Iran, and Roll Call said Republicans appeared open while drawing a line against interfering with the naval blockade of Iranian ports. House Armed Services Chairman Mike Rogers said that aside from the Iran language and pairing with a spending bill, the defense issues in the fiscal 2027 authorization bill are settled, and that he and Rep. Adam Smith aim to unveil it next week.",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up"
+        }
+      ]
+    },
     {
       "id": "cr-iran-2026-12-01",
       "subsection": "approps",

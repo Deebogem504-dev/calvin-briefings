@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 2",
-      "headline": "Huang tells Congress some Nvidia chips were diverted",
-      "item": "huang-hearing-2026-12-02",
-      "href": "partners.html#nvidia"
-    },
-    {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 2",
-      "headline": "Claude and OpenAI models can run in a customer's data center",
-      "item": "claude-aifactories-2026-12-02",
-      "href": "ai.html#anthropic"
-    },
-    {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 2",
-      "headline": "Seven nations sign on to common military battery standards",
-      "item": "battery-standards-2026-12-02",
-      "href": "dow.html#acquisition"
-    },
-    {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Nov 30",
-      "headline": "Rejetto file-server flaw on the KEV list is due today",
-      "item": "kev-hfs-typo3-2026-11-30",
-      "href": "cyber.html#kev"
-    },
-    {
-      "section": "tech",
-      "label": "TECH",
-      "dateLabel": "Nov 30–Dec 1",
-      "headline": "Anthropic's lattice attack is not practical for ML-KEM",
-      "item": "lattice-pqc-2026-12-01",
-      "href": "tech.html#quantum"
+      "dateLabel": "Nov 30–Dec 3",
+      "headline": "Autonomous warfare command guidance is due today",
+      "item": "autowarcom-milestones-2026-12-03",
+      "href": "dow.html#ops"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 2",
-      "headline": "Army Reserve invites eight allies to Vigilant Eagle",
-      "item": "a2r2-vigilant-2026-12-02",
-      "href": "army.html#leadership"
+      "dateLabel": "Dec 3",
+      "headline": "ATEC may add ranges after 150 firms ask to test",
+      "item": "atec-ranges-2026-12-03",
+      "href": "army.html#modernization"
+    },
+    {
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 3",
+      "headline": "Huang says Nvidia did not sell chips it believed would go to China",
+      "item": "huang-senate-2026-12-03",
+      "href": "partners.html#nvidia"
+    },
+    {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 3",
+      "headline": "CISA adds an exploited Acronis backup flaw, due Dec. 17",
+      "item": "kev-acronis-2026-12-03",
+      "href": "cyber.html#kev"
+    },
+    {
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 3",
+      "headline": "Senate hopes for stopgap text this weekend",
+      "item": "cr-package-2026-12-03",
+      "href": "budget.html#approps"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 4",
+      "headline": "Chinese firm trained military-spotting AI on Nvidia A800s",
+      "item": "cgeartherye-iran-2026-12-04",
+      "href": "ai.html#defense-ai"
     }
   ]
 }
