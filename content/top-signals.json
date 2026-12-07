@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Nov 30–Dec 3",
-      "headline": "Autonomous warfare command guidance is due today",
-      "item": "autowarcom-milestones-2026-12-03",
-      "href": "dow.html#ops"
-    },
-    {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 3",
-      "headline": "ATEC may add ranges after 150 firms ask to test",
-      "item": "atec-ranges-2026-12-03",
-      "href": "army.html#modernization"
-    },
-    {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 3",
-      "headline": "Huang says Nvidia did not sell chips it believed would go to China",
-      "item": "huang-senate-2026-12-03",
-      "href": "partners.html#nvidia"
-    },
-    {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 3",
-      "headline": "CISA adds an exploited Acronis backup flaw, due Dec. 17",
-      "item": "kev-acronis-2026-12-03",
+      "dateLabel": "Dec 4",
+      "headline": "CISA: exploited Azure and PingIDM flaws are due today",
+      "item": "kev-azure-ping-2026-12-04",
       "href": "cyber.html#kev"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 5",
+      "headline": "Hegseth says Golden Dome has already had a live-fire test",
+      "item": "golden-dome-livefire-2026-12-05",
+      "href": "dow.html#goldendome"
     },
     {
       "section": "budget",
       "label": "BUDGET",
-      "dateLabel": "Dec 3",
-      "headline": "Senate hopes for stopgap text this weekend",
-      "item": "cr-package-2026-12-03",
+      "dateLabel": "Dec 5",
+      "headline": "Hurst: about $45 billion would buy two years of critical munitions",
+      "item": "munitions-45b-2026-12-05",
       "href": "budget.html#approps"
     },
     {
-      "section": "ai",
-      "label": "AI",
+      "section": "army",
+      "label": "ARMY",
       "dateLabel": "Dec 4",
-      "headline": "Chinese firm trained military-spotting AI on Nvidia A800s",
-      "item": "cgeartherye-iran-2026-12-04",
-      "href": "ai.html#defense-ai"
+      "headline": "Obadal: data, deep strike, autonomous close combat, and endurance",
+      "item": "obadal-landeuro-2026-12-04",
+      "href": "army.html#modernization"
+    },
+    {
+      "section": "tech",
+      "label": "TECH",
+      "dateLabel": "Dec 5",
+      "headline": "Tom's Hardware: China's Shiyan-33 tried an orbital missile intercept",
+      "item": "shiyan33-2026-12-05",
+      "href": "tech.html#space"
+    },
+    {
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 6",
+      "headline": "Tom's Hardware: $108 million in Nvidia parts were routed to Russia",
+      "item": "nvidia-russia-2026-12-06",
+      "href": "partners.html#nvidia"
     }
   ]
 }

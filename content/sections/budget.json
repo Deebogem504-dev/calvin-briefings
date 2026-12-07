@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 24–Dec 4, 2026",
-  "readFirst": "Covers Nov. 24–Dec. 4. New: Roll Call reported Dec. 3 that Senate leaders hope to release stopgap text this weekend, ahead of the Dec. 11 deadline, and that the fiscal 2027 defense authorization bill may ride along. The Dec. 1 amendment that would bar Iran offensive spending remains in this file. No bill text was released. The reconciliation subsection is empty. The NDAA subsection is empty because the authorization news is carried in the appropriations item.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: The American Prospect reported Dec. 7 that stopgap text is still not concrete, with a clean continuing resolution being readied as a fallback, and Breaking Defense reported Dec. 5 that the comptroller put two years of critical munitions at about $45 billion if they are paid in the stopgap. No bill text was released. The NDAA subsection is empty because the authorization news is carried in the appropriations items.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,38 @@
     }
   ],
   "items": [
+    {
+      "id": "cr-status-2026-12-07",
+      "subsection": "approps",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7",
+      "headline": "Prospect: stopgap text is still not concrete, and a clean fallback is being readied",
+      "summary": "The American Prospect reported Dec. 7 that an emerging deal would continue agency funding through around March and could attach the defense authorization bill, semiconductor export controls, a farm bill, a Foreign Intelligence Surveillance Act extension, and restrictions on offensive operations in Iran. It said leaders are readying a clean continuing resolution as a fallback and that there could be a one-week stopgap, and that members have made positive noises but nothing is concrete yet. It said the initial amendment from Sens. Tim Kaine and Tammy Duckworth would also cover the naval blockade of the Strait of Hormuz, which it said President Trump is unlikely to accept. It said farm-bill negotiators reached agreement Sunday night, including country-of-origin labeling for beef.",
+      "sources": [
+        {
+          "name": "The American Prospect",
+          "url": "https://prospect.org/2026/12/07/one-big-not-so-beautiful-bill-congress/"
+        }
+      ]
+    },
+    {
+      "id": "munitions-45b-2026-12-05",
+      "subsection": "approps",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Hurst says two years of critical munitions in the stopgap would be about $45 billion",
+      "summary": "Breaking Defense reported Dec. 5 that House defense appropriations chairman Ken Calvert said a continuing resolution through March is the focus, with some added defense funding, most likely for munitions, and possible limits on offensive operations against Iran. Pentagon comptroller Jules Hurst said that paying for fiscal 2026 and fiscal 2027 munitions together in that deal would be approximately $45 billion, for a list under the Munitions Acceleration Council. Rep. Jimmy Panetta said that figure was palatable. Calvert said he suspects the added defense funding will be less than $350 billion, and that Golden Dome, drones, F-35s, the industrial base, and shipbuilding could be left out. In a separate Breaking Defense report the same day, Sen. Ruben Gallego said he supports a stopgap into March with extra munitions money and no new funds for the Iran war.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+        }
+      ]
+    },
     {
       "id": "cr-package-2026-12-03",
       "subsection": "approps",
@@ -53,16 +85,20 @@
       ]
     },
     {
-      "id": "cr-anomalies-2026-11-24",
-      "subsection": "approps",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "White House seeks a $5 billion Golden Dome exemption in the next stopgap",
-      "summary": "Breaking Defense reported Nov. 24 that a White House list sent to Capitol Hill on Monday seeks anomalies, or funding exemptions, for almost two dozen defense programs if Congress passes another continuing resolution in December, and that more Defense Department requests are still coming. The White House requested $5 billion for Golden Dome and said that without the anomaly the program will be unable to continue production because it has no new funding under the current stopgap. It also asked for advanced-procurement authority for the Trump-class battleship and for authority to obligate money faster for PAC-3, Tomahawk, JASSM, LRASM, Precision Strike Missile, and the Standard Missile family. Breaking Defense said lawmakers have until Dec. 11, when the current continuing resolution expires.",
+      "id": "reconciliation-stalled-2026-12-05",
+      "subsection": "reconciliation",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Vought still calls $1.5 trillion possible; Gallego says that figure is not realistic",
+      "summary": "Breaking Defense reported Dec. 5 that Office of Management and Budget director Russ Vought said a $1.5 trillion defense budget is possible, and that the fiscal 2027 budget is unlikely to be settled before 2027 starts. He said a Democratic takeover of Congress in 2027 takes reconciliation off the table as a Republican funding strategy. Sen. Ruben Gallego said a bipartisan $1.5 trillion budget next year is not realistic. In a second Breaking Defense report the same day, Rep. Ken Calvert said Republicans will have to fund leftover reconciliation priorities piecemeal, and that the Senate never took up a House package that included $60 billion for defense.",
       "sources": [
         {
           "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/"
+          "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
         }
       ]
     }

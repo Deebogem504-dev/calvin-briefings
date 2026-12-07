@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 23–Dec 4, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 4. New: a Nov. 30 Project Agincourt memorandum sets Dec. 4 for implementation guidance and robotics career direction on the way to an Autonomous Warfare Command in October 2027, and the department reported Dec. 3 that NATO is moving toward a more European model of self-defense. No new Secretary of War policy release dated Dec. 4 was opened. No Dec. 3 or Dec. 4 war.gov contract list was found. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Golden Dome announcement dated Dec. 3–4 was opened. The Golden Dome subsection is empty.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Hegseth told the Reagan National Defense Forum on Dec. 5 that Golden Dome has already had a live-fire event for command and control, and Tom's Hardware reported Dec. 6 that F.E. Warren ordered DJI drones for counter-drone training. No public Project Agincourt implementation guidance dated Dec. 4 was opened. No new Secretary of War policy release dated Dec. 6–7 was opened. No new Golden Dome contract award was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise agreement was found.",
   "subsections": [
     {
       "id": "secwar",
@@ -29,66 +29,20 @@
   ],
   "items": [
     {
-      "id": "wh-cyber-structure-2026-11-25",
-      "subsection": "secwar",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "White House folds cyber policy into the NSC and names Rudd to lead NSA and Cyber Command",
-      "summary": "The White House said Nov. 25 that the Office of the National Cyber Director, which President Trump has nominated Pentagon Chief Information Officer Kirsten Davies to lead, will be integrated into a reorganized White House operational and policy structure. The release said White House cyber policy and operations teams will be reorganized under the National Security Council and the Homeland Security Council. It said Trump appointed Gen. Joshua M. Rudd to lead the National Security Agency and U.S. Cyber Command, and that he established a Super Intelligence Force chaired by Director of National Intelligence Jay Clayton. The release said CISA has waived otherwise applicable hiring limits, has added more than 200 mission-critical personnel, and expects more than 400 additional personnel, and that the Justice Department and the FBI will unveil a cyber-defense initiative next week as a follow-on to Operation Winter SHIELD.",
-      "sources": [
-        {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-pay-2026-11-25",
-      "subsection": "secwar",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "Hegseth orders a cloud, phone-based military pay system",
-      "summary": "The Department of War reported Nov. 25 that Secretary Pete Hegseth, in a video posted Nov. 13, directed Comptroller Jules W. Hurst III to lead the Warrior Pay Modernization initiative under a memo titled \"Modernizing Total Force Pay.\" Hegseth said the current process, which dates to 2009, has produced a backlog of pay challenges, more manual tasks, delayed benefits, and payment errors, and that pay will no longer be withheld while a problem is resolved. The department said the memo orders the Defense Finance and Accounting Service to deliver a globally accessible phone application for pay information and support requests, and to turn the Defense Joint Military Pay System into a cloud-based, self-service joint warrior pay system.",
+      "id": "golden-dome-livefire-2026-12-05",
+      "subsection": "goldendome",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Hegseth says Golden Dome has already had a live-fire command-and-control test",
+      "summary": "Secretary of War Pete Hegseth said Dec. 5 at the Reagan National Defense Forum in Simi Valley that the War Department is developing Golden Dome for America, modernizing nuclear forces and strategy, and deterring and defending against cyber threats. He said the department has already conducted a live-fire event that successfully demonstrated key aspects of the shield's command-and-control and integration of other key capabilities. The Department of War's news story on the same remarks said he also urged Congress to pass the president's $1.5 trillion War Department funding bill so the industrial base can deliver what warfighters need.",
       "sources": [
         {
           "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4660118/hegseth-directs-military-pay-system-modernization-prioritizing-warfighters/"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-ai-weapons-2026-11-24",
-      "subsection": "secwar",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "Hegseth rejects Senate language on human responsibility for AI weapons",
-      "summary": "Bloomberg Government reported Nov. 24 that Defense Secretary Pete Hegseth is rejecting a Senate defense-policy proposal that would require the military's autonomous weapons and artificial intelligence to be designed and deployed so commanders exercise \"ultimate human responsibility\" over the use of lethal force. Bloomberg Government said the Senate Armed Services Committee put the language in its version of the annual defense authorization bill as lawmakers sought, for the first time, to regulate the military's use of artificial intelligence and autonomous technology. The report said those proposals come as the Pentagon seeks to accelerate artificial-intelligence adoption on the battlefield and as technology executives sell advanced AI tools to the department.",
-      "sources": [
-        {
-          "name": "Bloomberg Government",
-          "url": "https://news.bgov.com/bloomberg-government-news/hegseth-rejects-senates-proposed-safeguards-for-ai-weapons-use"
-        }
-      ]
-    },
-    {
-      "id": "davies-oncd-2026-11-23",
-      "subsection": "secwar",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 20–23",
-      "headline": "Clayton will act as national cyber director while Davies awaits confirmation",
-      "summary": "Axios reported Nov. 23 that Director of National Intelligence Jay Clayton will serve as acting national cyber director while Kirsten Davies, the Pentagon's chief information officer, awaits Senate confirmation, and that a White House official said President Trump nominated her to lead the office permanently rather than leave her in an acting role. Axios said Davies will assist Clayton as a senior adviser until she is confirmed, and that Trump announced Thursday he was tapping her to replace Sean Cairncross. The White House said Nov. 20 that Trump had named Davies the day before. Federal News Network reported Nov. 20 that Davies became department CIO last December and that the department had not yet said who will replace her.",
-      "sources": [
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/11/23/jay-clayton-acting-national-cyber-director"
+          "url": "https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/"
         },
         {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-taps-pentagon-cyber-chief-kirsten-davies-as-national-cyber-director/"
-        },
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
         }
       ]
     },
@@ -135,20 +89,6 @@
       ]
     },
     {
-      "id": "kc46-lot13-2026-11-25",
-      "subsection": "acquisition",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "Air Force awards Boeing $2.8 billion for 15 more KC-46 tankers",
-      "summary": "Breaking Defense reported Nov. 25 that the Air Force awarded Boeing $2.8 billion for Lot 13 of the KC-46 Pegasus, covering 15 aircraft, with work expected to finish by the end of June 2030. Breaking Defense said the Defense Department contract notice was published Tuesday and that Boeing said the award brings the total number of refuelers under contract to 203, including foreign sales. Boeing said it has delivered 116 aircraft to the Air Force, six to Japan, and two to Israel. Breaking Defense said Lot 13 is the last batch under the 2011 fixed-price contract, that the Air Force wants up to 75 more aircraft under an extension starting with Lot 14, and that officials have said they will not proceed until category 1 deficiencies are resolved, including a remote vision system the service expects to field beginning in early 2028.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
-        }
-      ]
-    },
-    {
       "id": "autowarcom-milestones-2026-12-03",
       "subsection": "ops",
       "date": "2026-12-03",
@@ -163,6 +103,20 @@
         {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/"
+        }
+      ]
+    },
+    {
+      "id": "warren-dji-2026-12-06",
+      "subsection": "ops",
+      "date": "2026-12-06",
+      "dateLabel": "Dec 6",
+      "headline": "Tom's Hardware: F.E. Warren ordered seven DJI drones for counter-drone training",
+      "summary": "Tom's Hardware reported Dec. 6, citing Defence Blog, that F.E. Warren Air Force Base, which hosts Minuteman III missiles of the 90th Missile Wing, ordered seven DJI drones for the Security Operations Squadron's counter-small-unmanned-aircraft training. Tom's Hardware said the order covers two Air 3s, two Mini 5 Pro Fly More Combos, one Mavic 4 Pro, and two Avata 2 first-person-view kits. It said the Air Force cited DJI's roughly 80 to 85 percent share of the drone market and distinct radio signatures, and quoted contracting officer Patrick Enriquez calling them the exact devices adversaries are most likely to employ. Tom's Hardware said the Air Force will install software called RIZER to override stock firmware and air-gap the drones, and that an independent cyber audit found no malware or backdoors.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training"
         }
       ]
     },
@@ -191,20 +145,6 @@
         {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/"
-        }
-      ]
-    },
-    {
-      "id": "starlink-iran-2026-11-29",
-      "subsection": "ops",
-      "date": "2026-11-29",
-      "dateLabel": "Nov 29",
-      "headline": "Tom's Hardware: a Starlink terminal is suspected in the March strike on U.S. forces in Kuwait",
-      "summary": "Tom's Hardware reported Nov. 29, citing The Washington Post, that six U.S. service members were killed in an Iranian drone strike at a military outpost in Port Shuaiba, Kuwait, on March 1, 2026, and that a Starlink terminal is suspected of enabling command and control after U.S. strikes degraded Iran's conventional systems. Tom's Hardware said U.S. forces also used Starshield, the militarized Starlink service, on the Low-Cost Uncrewed Combat Attack System while the Pentagon was paying for a land-based subscription rather than an aviation plan, and that SpaceX raised the monthly Starshield fee for those drones from $5,000 to $25,000. After the Iran use came to light, Tom's Hardware said SpaceX required identity checks for Starlink on aircraft flying at 100 mph or more, including a passport or driver's license number, aircraft tail number, transponder code, and home airport. Tom's Hardware said sources told The Washington Post that some military personnel felt held hostage during the negotiations.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use"
         }
       ]
     }

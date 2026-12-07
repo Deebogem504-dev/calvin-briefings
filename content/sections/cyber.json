@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 23–Dec 4, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 4. New: CISA on Dec. 3 added CVE-2026-87887, an Acronis Backup incorrect-authorization flaw, due Dec. 17. The Nov. 30 Rejetto entry was retired after its Dec. 3 due date passed. TYPO3, still due Dec. 14, was not refiled. No CISA Known Exploited Vulnerabilities alert dated Dec. 4 was opened. Federal News Network's front page had no new Army or Department of War incident. EIN News leads checked for this window were reprints of stories already in the file.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: CISA on Dec. 4 added CVE-2026-139934 in Azure API Management and CVE-2026-80325 and CVE-2026-80326 in PingIDM, all due Dec. 7, with forensic triage required. The Dec. 3 Acronis entry was retired because these due-today flaws are the current patching priority. No CISA Known Exploited Vulnerabilities alert dated Dec. 5–7 was opened. Federal News Network's front page had no new Army or Department of War incident dated Dec. 5–7. EIN News leads in this window that were new were cited from the original DVIDS article on the Army page.",
   "subsections": [
     {
       "id": "kev",
@@ -25,48 +25,24 @@
   ],
   "items": [
     {
-      "id": "cloud-one-2026-11-27",
-      "subsection": "incidents",
-      "date": "2026-11-27",
-      "dateLabel": "Nov 27",
-      "headline": "Air Force Cloud One breach found while a vulnerability was being patched",
-      "summary": "Federal News Network reported Nov. 27 that a person familiar with the incident said the Air Force and Cloud One contractors discovered a breach earlier this year while patching a vulnerability in the cloud-hosting environment, and that remediation disrupted some functions, including those that require administrative access. The report said it is unclear how long the intrusion lasted, who was responsible, or how the intruders got in, and that an Air Force spokesperson declined to say what information was accessed or whether personnel or operations were affected. Federal News Network said Reuters reported the breach first on Friday and that its source confirmed some of those details. The report said Cloud One, launched in 2017, lets users run mission applications on Amazon Web Services, Microsoft Azure, Google Cloud, or Oracle Cloud, is now available across the Defense Department, and that a presentation says the program continuously supports 750,000 warfighters.",
+      "id": "kev-azure-ping-2026-12-04",
+      "subsection": "kev",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "CISA adds exploited Azure API Management and PingIDM flaws, due today",
+      "summary": "CISA said Dec. 4 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog. The catalog lists CVE-2026-139934, an incorrect-authorization flaw in Microsoft Azure API Management Classic that lets an unauthenticated remote attacker perform administrative operations, including secrets management, and CVE-2026-80325 and CVE-2026-80326 in Ping Identity PingIDM, which can let a user run arbitrary scripts or bypass field-level access controls. All three are due Dec. 7, 2026, ransomware use is listed as unknown, and forensic triage is required. Microsoft said the Azure flaw is exploited, scored it 9.8, said it remediated the platform issue on Nov. 19, and told customers on Classic Developer, Basic, Standard, or Premium tiers to rotate exposed credentials. Microsoft said Azure API Management v2 and Consumption tiers are not affected.",
       "sources": [
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/"
-        }
-      ]
-    },
-    {
-      "id": "fincen-2026-11-26",
-      "subsection": "incidents",
-      "date": "2026-11-26",
-      "dateLabel": "Nov 26",
-      "headline": "FinCEN investigates unauthorized access and takes some systems offline",
-      "summary": "Federal News Network reported Nov. 26 that the Treasury Department's Financial Crimes Enforcement Network is investigating a cyber incident that resulted in unauthorized access to a limited subset of its systems. FinCEN's advisory, as described by Federal News Network, says Treasury has taken some systems offline as a proactive measure and that some Bank Secrecy Act e-filing services are temporarily unavailable. Federal News Network said the Financial Institutions Hotline has not been affected, and that institutions can still use it to get suspicious-activity information to law enforcement. The report placed the intrusion among a series of recent federal cyber incidents, including a breach of an unclassified system used for open-source intelligence.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/treasury-fincen-systems-latest-to-be-hit-by-cyber-incident/"
-        }
-      ]
-    },
-    {
-      "id": "outages-2026-11-23",
-      "subsection": "incidents",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 20–23",
-      "headline": "Cairncross and Clayton say recent outages are not a coordinated cyberattack",
-      "summary": "Federal News Network reported Nov. 20 that recent technology outages have not been linked to a cyberattack, and that work to patch AI-enabled software vulnerabilities has been connected to outages at the National Security Agency and several U.S. banks. Sean Cairncross told Semafor, in remarks Federal News Network quoted, that this is not a coordinated cyberattack and that he expects more disruptions from updating legacy systems. Axios reported Nov. 23 that administration officials say there is no evidence the outages were coordinated cyberattacks, and that Director of National Intelligence Jay Clayton told lawmakers the outages appeared to stem from unrelated technical problems and system upgrades. Axios said Clayton, on ABC, declined to discuss reported cyberattacks on the FBI and the Department of Agriculture.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/"
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/11/23/jay-clayton-acting-national-cyber-director"
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
         }
       ]
     },
@@ -81,70 +57,6 @@
         {
           "name": "CISA",
           "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
-        }
-      ]
-    },
-    {
-      "id": "bitlocker-ftpm-2026-11-27",
-      "subsection": "trends",
-      "date": "2026-11-27",
-      "dateLabel": "Nov 27",
-      "headline": "Tom's Hardware: Berlin researchers speed BitLocker PIN guessing on AMD PCs and Winbond flash",
-      "summary": "Tom's Hardware reported Nov. 27 that researchers at Technische Universität Berlin showed attacks that require physical access and reset or ignore the failed-attempt counter that is supposed to slow BitLocker PIN guessing. Tom's Hardware said a normal six-digit numeric PIN would take about 19 years once the machine forces a 10-minute wait after 32 tries, and its headline said the attacks cut that to 20 days. On Winbond flash with rollback protection, Tom's Hardware said a voltage glitch revealed the key that signs commands between the TPM and the chip, that there is no fix other than replacing the chip, and that Winbond has about a 25 percent share of SPI flash. On AMD, Tom's Hardware said the team checked machines from Zen 2 through an AI 5 330 laptop and that one bug lets an attacker ignore the counter-increase command, which Tom's Hardware said should be fixable with an AGESA firmware update that still depends on PC makers shipping new BIOS files.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days"
-        }
-      ]
-    },
-    {
-      "id": "panos-fragnesia-2026-11-25",
-      "subsection": "trends",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "Palo Alto says a PAN-OS kernel flaw is being used on exposed management interfaces",
-      "summary": "Palo Alto Networks published security bulletin PAN-SA-2026-0015, dated Nov. 25, for CVE-2026-46300, a Linux-kernel local privilege-escalation flaw it calls Fragnesia, in PAN-OS. The company said exploitation has been observed against management interfaces exposed to the internet. It said every observed case first used the PHP2Shell flaw, CVE-2026-109618, through that exposed interface, and that it is not aware of another method. Palo Alto Networks said customers whose management interface is reachable from the internet should upgrade immediately and restrict access to trusted internal addresses, and that others should upgrade at the next maintenance window.",
-      "sources": [
-        {
-          "name": "Palo Alto Networks",
-          "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015"
-        }
-      ]
-    },
-    {
-      "id": "shirudo-2026-11-23",
-      "subsection": "trends",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 23",
-      "headline": "OpenAI and Cisco open-source Shirudo to shield Linux systems before a patch",
-      "summary": "OpenAI said Nov. 23 that it and Cisco are launching Shirudo, an open-source runtime that uses eBPF programs, called shields, to block vulnerable code paths on a running Linux system without a restart. OpenAI said operators can watch how a proposed shield would affect applications before enforcing it, that shields are cryptographically signed and checked by the Linux eBPF verifier, and that a Trusted Platform Module records when protections are loaded or removed. In a controlled test, OpenAI said a Codex-generated shield blocked a Java4Shell exploit attempt against a running Elasticsearch service. OpenAI said Shirudo is licensed under BSD 2-Clause, with its BPF programs dual-licensed under BSD and GPL.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-shirudo/"
-        }
-      ]
-    },
-    {
-      "id": "kev-acronis-2026-12-03",
-      "subsection": "kev",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "CISA adds an exploited Acronis backup flaw, due Dec. 17",
-      "summary": "CISA said Dec. 3 that it added CVE-2026-87887, an Acronis Backup incorrect-authorization vulnerability, to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog says the flaw is in the Acronis Backup plugin for cPanel and WHM and the Acronis Backup extension for Plesk and can disclose sensitive information. The catalog sets a due date of Dec. 17, 2026, lists ransomware use as unknown, and does not require forensic triage. Acronis said the same day that exploitation has been detected in limited, targeted attacks against the cPanel and WHM plugin, and that fixed builds are 1.9.3.1031 for that plugin and 1.8.12-659 for Plesk.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "Acronis",
-          "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
         }
       ]
     }

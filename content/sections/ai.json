@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 24–Dec 4, 2026",
-  "readFirst": "Covers Nov. 24–Dec. 4. New: Google said Dec. 3 that Gemini agents can change system instructions mid-conversation without breaking the prompt cache, OpenAI published how it measures alignment, and Tom's Hardware reported Dec. 4 that a Chinese satellite firm trained an Earth-observation model on 16 Nvidia A800 GPUs. Nvidia's Dec. 3 Senate testimony is on the partners page. Cloudflare's post-quantum schedule change is on the tech page. No new Anthropic model release dated Dec. 3–4 was opened. The Nvidia and open-and-local-models subsections are empty.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Hugging Face said Dec. 4 that Alibaba's Qwen team released open weights for Qwen4-35B-A3B, a multimodal model with about 3.8 billion active parameters. No new Anthropic or OpenAI model release dated Dec. 5–7 was opened. Google's Dec. 3 MedGemma 2 post was opened and not filed because that subsection is already at four items. Nvidia's Senate testimony and the Russia diversion report are on the partners page. The Nvidia and policy subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,34 @@
   ],
   "items": [
     {
+      "id": "qwen4-local-2026-12-04",
+      "subsection": "local",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "Alibaba's Qwen team releases an open model that runs with about 3.8 billion active parameters",
+      "summary": "Hugging Face said Dec. 4 that the Alibaba Qwen team released Qwen4-35B-A3B on Hugging Face under an Apache 2.0 license. Hugging Face said it is a natively multimodal mixture-of-experts model with about 35 billion main parameters and about 3.8 billion active parameters per token, plus about 20.5 billion per-layer n-gram embedding parameters, for about 56 billion total. It accepts text, image, and video and has a 1 million token context window. Hugging Face said day-zero support covers transformers, llama.cpp, vLLM, SGLang, and MLX.",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ]
+    },
+    {
+      "id": "cgeartherye-iran-2026-12-04",
+      "subsection": "defense-ai",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "Tom's Hardware: a Chinese satellite firm trained Earth-observation AI on 16 Nvidia A800s",
+      "summary": "Tom's Hardware reported Dec. 4, citing CNBC, that Chang Guang Satellite Technology used 16 Nvidia A800 GPUs to train CGEarthEye, a remote-sensing model, according to a paper published on arXiv on July 1, 2025. Tom's Hardware said the model covers scene classification, object detection, semantic segmentation, and change detection on imagery from the Jilin-1 constellation, and that Chang Guang acknowledged in a regulatory filing that its technology helps create a worldwide database of military assets. Tom's Hardware said the State Department sanctioned Chang Guang in May 2026 for providing satellite images of U.S. military assets to Iran's Revolutionary Guard Corps, and that Nvidia says it stopped selling A800 processors in 2023. Tom's Hardware said the CNBC report does not show that the satellite Iran used ran CGEarthEye.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+        }
+      ]
+    },
+    {
       "id": "claude-aifactories-2026-12-02",
       "subsection": "anthropic",
       "date": "2026-12-02",
@@ -69,20 +97,6 @@
         {
           "name": "Axios",
           "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
-        }
-      ]
-    },
-    {
-      "id": "cgeartherye-iran-2026-12-04",
-      "subsection": "defense-ai",
-      "date": "2026-12-04",
-      "dateLabel": "Dec 4",
-      "headline": "Tom's Hardware: a Chinese satellite firm trained Earth-observation AI on 16 Nvidia A800s",
-      "summary": "Tom's Hardware reported Dec. 4, citing CNBC, that Chang Guang Satellite Technology used 16 Nvidia A800 GPUs to train CGEarthEye, a remote-sensing model, according to a paper published on arXiv on July 1, 2025. Tom's Hardware said the model covers scene classification, object detection, semantic segmentation, and change detection on imagery from the Jilin-1 constellation, and that Chang Guang acknowledged in a regulatory filing that its technology helps create a worldwide database of military assets. Tom's Hardware said the State Department sanctioned Chang Guang in May 2026 for providing satellite images of U.S. military assets to Iran's Revolutionary Guard Corps, and that Nvidia says it stopped selling A800 processors in 2023. Tom's Hardware said the CNBC report does not show that the satellite Iran used ran CGEarthEye.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
         }
       ]
     },
@@ -181,34 +195,6 @@
         {
           "name": "Google DeepMind",
           "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-        }
-      ]
-    },
-    {
-      "id": "osint-unclassified-2026-11-24",
-      "subsection": "defense-ai",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 19–24",
-      "headline": "Pentagon AI chief says open-source data can get answers off constrained networks",
-      "summary": "Federal News Network reported Nov. 24 on a Nov. 19 AFCEA DC luncheon where Cameron Stanley, the Defense Department's chief digital and artificial intelligence officer, said open-source data can help commanders get answers while reducing reliance on constrained government networks. Jason Barrett, the intelligence community's open-source executive at the Office of the Director of National Intelligence, said the IC Data Consortium launched in May and other contract vehicles have largely handled access to commercial data, and that the community is working on a significant expansion of unclassified capability. Diane Staheli of MIT Lincoln Laboratory told the event that research from Anthropic, the UK AI Security Institute, and the Alan Turing Institute shows as few as 250 malicious documents can create a backdoor in a large language model. Melisa Stivaletti of the Defense Intelligence Agency said there are not enough people to turn raw public data into decisions without AI models.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/intelligence-community/2026/11/intel-community-to-expand-unclassified-capabilities-to-boost-osint/"
-        }
-      ]
-    },
-    {
-      "id": "nk-fountain-2026-11-29",
-      "subsection": "policy",
-      "date": "2026-11-29",
-      "dateLabel": "Nov 29",
-      "headline": "Tom's Hardware: North Korea showed a science-only chatbot called Fountain of Wisdom",
-      "summary": "Tom's Hardware reported Nov. 29, citing the U.S.-based think tank 38 North, that North Korea displayed a chatbot called AI Service System 1.0, Fountain of Wisdom, at the National Exhibition of IT Successes in Pyongyang, held from Oct. 19 to 30. Tom's Hardware said 38 North reported that the model was developed by the AI Technology Research Institute at Kim Il Sung University with Phurunhanul Trading Co. A disclaimer on the screen, as described by Tom's Hardware, says only science and technology questions may be asked, bars socio-political or uncultured questions, and says the user alone is fully responsible for malicious use. Tom's Hardware said it is unclear whether North Korea trained its own model, fine-tuned an open model, or wrapped an existing one.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences"
         }
       ]
     }

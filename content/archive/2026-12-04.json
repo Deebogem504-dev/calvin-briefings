@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "title": "December 4, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "DOW",
+      "dateLabel": "Nov 30–Dec 3",
+      "headline": "Autonomous warfare command guidance is due today",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://media.defense.gov/2026/Dec/03/2004040318/-1/-1/1/ESTABLISHING-THE-PATHWAY-TO-U.S.-AUTONOMOUS-WARFARE-COMMAND.PDF"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 3",
+      "headline": "ATEC may add ranges after 150 firms ask to test",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 3",
+      "headline": "Huang says Nvidia did not sell chips it believed would go to China",
+      "sources": [
+        {
+          "name": "U.S. Senate",
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 3",
+      "headline": "CISA adds an exploited Acronis backup flaw, due Dec. 17",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "Acronis",
+          "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 3",
+      "headline": "Senate hopes for stopgap text this weekend",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 4",
+      "headline": "Chinese firm trained military-spotting AI on Nvidia A800s",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+        }
+      ]
+    }
+  ]
+}

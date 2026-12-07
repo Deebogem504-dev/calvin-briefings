@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 23–Dec 4, 2026",
-  "readFirst": "Covers Nov. 23–Dec. 4. New: Nvidia said Dec. 3 that data centers which can curtail power about 44 hours a year could free about 100 gigawatts on the U.S. grid. HPE's Central On-Premises patches remain on the partners page. No separate Army or Department of War data-center award dated Dec. 3–4 was opened.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 5 that Micron's chief executive said the company is pretty much out of mobile NAND and is focused on data-center solid-state drives, and that a pipeline feeding xAI's Colossus 2 vented an estimated 219 tonnes of natural gas on Oct. 5. No separate Army or Department of War data-center award dated Dec. 5–7 was opened. The capacity subsection is empty.",
   "subsections": [
     {
       "id": "networking",
@@ -29,44 +29,44 @@
   ],
   "items": [
     {
-      "id": "eero-enterprise-2026-12-01",
-      "subsection": "networking",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Amazon offers Eero Enterprise as a per-device Wi-Fi subscription",
-      "summary": "Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, combining existing Eero hardware, cloud management, and AI network tools under a per-device subscription that includes 24/7 support and a limited lifetime warranty. Tom's Hardware said the service covers the Eero PoE 7, Outdoor 7, Signal, and PoE Gateway, plus a new Layer 3 Eero Switch in 24- or 48-port models, with or without Power over Ethernet, and a new Eero Directional 7. The switch has 2.5 GbE access ports, two 10 GbE ports, and two SFP28 ports. Tom's Hardware said Amazon has been using the service at about a dozen fulfillment centers and roughly 1,000 access points, and that Whole Foods, Five Guys, and the Boston Celtics office and practice facility are also deployed.",
+      "id": "micron-nand-2026-12-05",
+      "subsection": "storage",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Micron's CEO says the company is pretty much out of mobile NAND",
+      "summary": "Tom's Hardware reported Dec. 5 that Micron chief executive Sanjay Mehrotra told the UBS Global Technology and AI Conference that the company de-emphasized mobile NAND last year and is pretty much out of mobile NAND now. He said execution on data-center solid-state drives has been strong, that Micron has continued to gain share there, and that this is the high-growth, high-margin part of the NAND business. Tom's Hardware said the comments follow Micron's December 2025 decision to leave the Crucial retail client memory and storage business and shift wafer capacity toward strategic artificial-intelligence and data-center customers.",
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks"
+          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
         }
       ]
     },
     {
-      "id": "vertical-datacenter-2026-11-29",
-      "subsection": "capacity",
-      "date": "2026-11-29",
-      "dateLabel": "Nov 29",
-      "headline": "Tom's Hardware: developers propose 11- and 13-story data centers in U.S. downtowns",
-      "summary": "Tom's Hardware reported Nov. 29, citing The New York Times, that some developers want vertical data centers in city centers, close to cloud and artificial-intelligence demand. Tom's Hardware said New York University researchers found that 97 percent of data centers are in an urban core or its outskirts, and that the other 3 percent are often within 8.5 miles of that edge. Tom's Hardware said U.S. proposals include an 11-story center in San Jose, a 13-story center in downtown Los Angeles, and a conversion of a 12-story, 99-year-old tower in central Chicago, and that a 20-story proposal in Kansas City was rejected. Tom's Hardware said floors may need reinforcement for server weight, that stacked cooling is harder than a single-story plant, and that Singapore, Hong Kong, Tokyo, and Taipei already run multi-story centers.",
+      "id": "xai-gas-2026-12-05",
+      "subsection": "power",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Tom's Hardware: a pipeline feeding xAI's Colossus 2 vented 219 tonnes of gas",
+      "summary": "Tom's Hardware reported Dec. 5 that on Oct. 5 a compressor station at Lake Cormorant, a few miles from xAI's Colossus 2 data center, released an estimated 219 tonnes, or 12 million cubic feet, of natural gas in 20 minutes. Tom's Hardware said the compressor is operated by Texas Gas Transmission and feeds temporary truck-mounted turbines at the site, and that the release is only indirectly related to the data center. It said Data Desk, citing the Netherlands Space Research Organization, reported a plume 3.4 miles long. Tom's Hardware said the vent was triggered by a loss of pressure in the compressor's safety systems, and that Boardwalk said the system functioned as designed.",
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge"
         }
       ]
     },
     {
-      "id": "ai-server-prices-2026-11-23",
-      "subsection": "capacity",
-      "date": "2026-11-23",
-      "dateLabel": "Nov 23",
-      "headline": "Tom's Hardware: AI server prices are rising up to 45 percent after contracts are signed",
-      "summary": "Tom's Hardware reported Nov. 23, citing the Financial Times, that trading and financial-services firms are seeing price increases of up to 45 percent on data-center servers after contracts were signed, often months earlier. Tom's Hardware said one unnamed person described increases of 25, 30, and 45 percent, and that another said the firm had not turned the higher price down because the compute is valuable. Tom's Hardware said the Financial Times asked whether the contracts barred price changes and that none of the companies confirmed or denied such a clause. Tom's Hardware said the Financial Times attributed the increases to memory prices, with GPU servers up 20 to 30 percent and memory-heavy CPU nodes doubled or tripled.",
+      "id": "nvidia-grid-2026-12-03",
+      "subsection": "power",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "Nvidia says flexible data centers could free about 100 gigawatts on the U.S. grid",
+      "summary": "Nvidia said Dec. 3 that Warren Barkley and Vladimir Troy told a GTC Washington session that the next generation of data centers can ease demand when the grid is strained and increase computing when power is available. Barkley said about 100 gigawatts of U.S. grid capacity could open up if data centers curtailed power 0.5 percent of the time, about 44 hours a year. Nvidia said that after its Eos data center in Santa Clara showed it could reduce demand on request, Silicon Valley Power offered to raise capacity 25 percent, from about 9 megawatts to 11 megawatts. Troy said systems designed to run on 45 degrees Celsius coolant can use dry coolers and ambient air instead of evaporative cooling, and that Switch is already deploying data centers that no longer use evaporative cooling.",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable"
+          "name": "Nvidia",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
         }
       ]
     },
@@ -85,6 +85,20 @@
       ]
     },
     {
+      "id": "eero-enterprise-2026-12-01",
+      "subsection": "networking",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Amazon offers Eero Enterprise as a per-device Wi-Fi subscription",
+      "summary": "Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, combining existing Eero hardware, cloud management, and AI network tools under a per-device subscription that includes 24/7 support and a limited lifetime warranty. Tom's Hardware said the service covers the Eero PoE 7, Outdoor 7, Signal, and PoE Gateway, plus a new Layer 3 Eero Switch in 24- or 48-port models, with or without Power over Ethernet, and a new Eero Directional 7. The switch has 2.5 GbE access ports, two 10 GbE ports, and two SFP28 ports. Tom's Hardware said Amazon has been using the service at about a dozen fulfillment centers and roughly 1,000 access points, and that Whole Foods, Five Guys, and the Boston Celtics office and practice facility are also deployed.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks"
+        }
+      ]
+    },
+    {
       "id": "ebs-adaptive-2026-11-30",
       "subsection": "storage",
       "date": "2026-11-30",
@@ -95,48 +109,6 @@
         {
           "name": "AWS",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/"
-        }
-      ]
-    },
-    {
-      "id": "trendforce-dram-2026-11-28",
-      "subsection": "storage",
-      "date": "2026-11-28",
-      "dateLabel": "Nov 28",
-      "headline": "Tom's Hardware: TrendForce says memory prices could stabilize in 2027 and fall in 2028",
-      "summary": "Tom's Hardware reported Nov. 28 that TrendForce's base case has memory prices stabilizing by the middle to the end of 2027 and starting to decline in 2028, while a bear case has the drop beginning in the last quarter of 2027. Tom's Hardware said TrendForce cited falling consumer-electronics demand after price increases, and said Chinese cloud providers have begun cutting server-DRAM orders in the last quarter of this year while North American sites take up the slack. Tom's Hardware said TrendForce also pointed to factories now under construction that are expected to start producing in 2028, against manufacturer warnings of a shortage lasting until 2029 or 2030. Tom's Hardware said TrendForce's bear case adds stricter export controls and cloud-provider consolidation as reasons AI-server orders, and then memory prices, could fall further.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
-        }
-      ]
-    },
-    {
-      "id": "dram-war-rooms-2026-11-26",
-      "subsection": "storage",
-      "date": "2026-11-26",
-      "dateLabel": "Nov 26",
-      "headline": "Tom's Hardware: manufacturers open war rooms to buy DRAM in tiny lots",
-      "summary": "Tom's Hardware reported Nov. 26, citing The Wall Street Journal, that electronics makers, especially smaller ones, have set up procurement war rooms to find DRAM, including on eBay, and that some are buying batches of five or 12 units. Tom's Hardware said Apacer president Gibson Chen told The Wall Street Journal the company took out loans so it could pay immediately if chips appeared, and quoted him saying, \"If chips show up, we take it.\" Tom's Hardware said Micron, Samsung, and SK hynix have shifted production toward high-bandwidth memory, that SK hynix has called 2027 the worst year for the shortage, and that new factories from the three manufacturers are not expected to start producing memory chips until 2028.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-grid-2026-12-03",
-      "subsection": "power",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Nvidia says flexible data centers could free about 100 gigawatts on the U.S. grid",
-      "summary": "Nvidia said Dec. 3 that Warren Barkley and Vladimir Troy told a GTC Washington session that the next generation of data centers can ease demand when the grid is strained and increase computing when power is available. Barkley said about 100 gigawatts of U.S. grid capacity could open up if data centers curtailed power 0.5 percent of the time, about 44 hours a year. Nvidia said that after its Eos data center in Santa Clara showed it could reduce demand on request, Silicon Valley Power offered to raise capacity 25 percent, from about 9 megawatts to 11 megawatts. Troy said systems designed to run on 45 degrees Celsius coolant can use dry coolers and ambient air instead of evaporative cooling, and that Switch is already deploying data centers that no longer use evaporative cooling.",
-      "sources": [
-        {
-          "name": "Nvidia",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
         }
       ]
     },

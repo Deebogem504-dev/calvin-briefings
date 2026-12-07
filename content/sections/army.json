@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 25–Dec 4, 2026",
-  "readFirst": "Covers Nov. 25–Dec. 4. New: Breaking Defense reported Dec. 3 that Army Test and Evaluation Command has interest from 150 companies in its permissive test ranges and is weighing more ranges, and Defense News reported the same day that recruiting is shifting toward cyber, unmanned systems, and air defense. Army.mil's Dec. 3 delivery of modernized Gray Eagle aircraft to Fort Huachuca was opened and not filed so this section could stay at 12 items. No new NETCOM or Army CIO release dated Dec. 3–4 was opened. No Dec. 3 or Dec. 4 war.gov contract list was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Army.mil reported Dec. 4 that Under Secretary Obadal told LANDEURO the Army fights with data convergence, deep strike, autonomous close combat, and industrial endurance, and DVIDS reported the same day that I/ITSEC included Army Contracting Command Aberdeen Proving Ground-Orlando. Weekly cleanup removed items dated before Nov. 30. No new NETCOM or Army CIO release dated Dec. 5–7 was opened. No Dec. 5–7 war.gov contract list was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,62 @@
     }
   ],
   "items": [
+    {
+      "id": "obadal-landeuro-2026-12-04",
+      "subsection": "modernization",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "Obadal says the Army fights with data, deep strike, autonomous close combat, and endurance",
+      "summary": "Army.mil reported Dec. 4 that Under Secretary of the Army Michael A. Obadal delivered the Day 2 keynote at LANDEURO 2026 in Wiesbaden. He said ground power is the most powerful non-nuclear lever for defending territory, infrastructure, and populations, and he described How the Army Fights as data convergence at machine speed, deep precision strike, close battle that pairs soldiers with autonomous platforms, and industrial endurance. He said the Army has fielded Fiscal Frontline and Weapon Systems 360 over the past year and consolidated 12 program executive offices into six capability portfolios. He highlighted industry prototypes of a next-generation precision-strike missile for existing HIMARS launchers, the Tactical Intelligence Targeting Access Node for fusing sensor data, and Infantry Last Tactical Mile contracts for autonomous resupply and casualty evacuation. Obadal said machines do not command people.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297246/under_secretary_obadal_outlines_how_the_army_fights_at_landeuro_2026"
+        }
+      ]
+    },
+    {
+      "id": "atec-ranges-2026-12-03",
+      "subsection": "modernization",
+      "date": "2026-12-03",
+      "dateLabel": "Dec 3",
+      "headline": "ATEC says 150 companies want in on the permissive test ranges",
+      "summary": "Breaking Defense reported Dec. 3 that James Amato, technical director and deputy to the commander of Army Test and Evaluation Command, told I/ITSEC on Wednesday that the Permissive Test Range Initiative is off to a terrific start, with 150 companies indicating they want to participate. He said the Army has completed about two dozen test actions and is preparing 93 more, and that it is watching demand before adding ranges. Amato said the service is most interested in interceptors for counter-drone missions and long-range fires, that it has been getting vendors on ranges within 30 days, and that the next denied-environment test week is in February at Dugway Proving Ground. The first such period was in September at Camp Grayling.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/"
+        }
+      ]
+    },
+    {
+      "id": "iitsec-readiness-2026-12-04",
+      "subsection": "modernization",
+      "date": "2026-12-04",
+      "dateLabel": "Nov 30–Dec 4",
+      "headline": "Beeler says 2027 training work is about acceleration, including at Aberdeen Proving Ground-Orlando",
+      "summary": "DVIDS reported Dec. 4 that the Army was the lead service at I/ITSEC in Orlando from Nov. 30 to Dec. 3. Brig. Gen. Christine Beeler, program management executive for Simulation, Training, Test and Threat, said the systems the Army fields replicate real terrain, sensors, and shooters. DVIDS said Army Contracting Command Aberdeen Proving Ground-Orlando was among the organizations connecting modernization to readiness, and that a next-generation constructive simulation models logistics consumption, distribution, and risk. Beeler said leaders outlined a persistent training ecosystem that blends cloud-based simulations, digital twins, artificial intelligence, and secure interoperability with partner nations, and that 2027 is about acceleration, not conceptualization.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/580747/army-connects-training-modernization-overall-combat-readiness-itsec-2026"
+        }
+      ]
+    },
+    {
+      "id": "ngc-sim-2026-12-01",
+      "subsection": "modernization",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Brown says the Army's cloud war-game environment will be fully operational in July",
+      "summary": "Breaking Defense reported Dec. 1 that Lt. Gen. Edmond Brown, the acting commander of Transformation and Training Command, said Monday at I/ITSEC that Next Generation Constructive will be ready to run at full scale during Warfighter Exercise 27-4 in July. Brown said current simulations cannot adjudicate uncrewed swarms, cyber attacks, and electronic warfare, and that the new environment can generate up to tens of thousands of those scenarios across entire theaters. Breaking Defense said it is hosted on Army Enterprise Cloud Management Agency infrastructure, uses Palantir Foundry as its data fabric, and uses Battle Road Digital's Atom Engine for the simulation. The Program Manager Executive for Simulation, Training and Instrumentation, under the Program Acquisition Executive for Command and Control and Counter C2, handles the effort.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/"
+        }
+      ]
+    },
     {
       "id": "recruiting-precision-2026-12-03",
       "subsection": "leadership",
@@ -75,80 +131,6 @@
       ]
     },
     {
-      "id": "lead-azide-2026-11-22",
-      "subsection": "leadership",
-      "date": "2026-11-27",
-      "dateLabel": "Nov 25–27",
-      "headline": "EPA says Iowa lab results could start Friday; airborne lead still reads zero",
-      "summary": "The Associated Press reported Nov. 27 that the EPA expects laboratory results from sampling after the Army's controlled detonation of the nation's lead-azide stockpile to start coming in as early as Friday. The EPA said in a Thursday statement, as reported by the Associated Press, that personnel and contractors took more than 1,500 samples of air, water, soil, and dust before the detonation and hundreds afterward, including from homes, parks, and drinking water, and that airborne-lead monitors have continued to read zero since Wednesday. The White House said Nov. 25 that the Army that morning destroyed nearly five tons of degraded explosives at the Iowa Army Ammunition Plant and that initial indications showed no secondary explosions or infrastructure damage. In that release, Acting Army Secretary Adam Telle said the threat of an uncontrolled spontaneous detonation has been eliminated.",
-      "sources": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/news/us-news/test-results-samples-taken-iowa-detonation-are-expected-soon-epa-says-rcna611525"
-        },
-        {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/"
-        }
-      ]
-    },
-    {
-      "id": "atec-ranges-2026-12-03",
-      "subsection": "modernization",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "ATEC says 150 companies want in on the permissive test ranges",
-      "summary": "Breaking Defense reported Dec. 3 that James Amato, technical director and deputy to the commander of Army Test and Evaluation Command, told I/ITSEC on Wednesday that the Permissive Test Range Initiative is off to a terrific start, with 150 companies indicating they want to participate. He said the Army has completed about two dozen test actions and is preparing 93 more, and that it is watching demand before adding ranges. Amato said the service is most interested in interceptors for counter-drone missions and long-range fires, that it has been getting vendors on ranges within 30 days, and that the next denied-environment test week is in February at Dugway Proving Ground. The first such period was in September at Camp Grayling.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/"
-        }
-      ]
-    },
-    {
-      "id": "ngc-sim-2026-12-01",
-      "subsection": "modernization",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Brown says the Army's cloud war-game environment will be fully operational in July",
-      "summary": "Breaking Defense reported Dec. 1 that Lt. Gen. Edmond Brown, the acting commander of Transformation and Training Command, said Monday at I/ITSEC that Next Generation Constructive will be ready to run at full scale during Warfighter Exercise 27-4 in July. Brown said current simulations cannot adjudicate uncrewed swarms, cyber attacks, and electronic warfare, and that the new environment can generate up to tens of thousands of those scenarios across entire theaters. Breaking Defense said it is hosted on Army Enterprise Cloud Management Agency infrastructure, uses Palantir Foundry as its data fabric, and uses Battle Road Digital's Atom Engine for the simulation. The Program Manager Executive for Simulation, Training and Instrumentation, under the Program Acquisition Executive for Command and Control and Counter C2, handles the effort.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/"
-        }
-      ]
-    },
-    {
-      "id": "dark-eagle-2026-11-25",
-      "subsection": "modernization",
-      "date": "2026-11-25",
-      "dateLabel": "Nov 25",
-      "headline": "Lozano says the first Dark Eagle battery is fully fielded",
-      "summary": "Breaking Defense reported Nov. 25 that Lt. Gen. Frank Lozano, Program Acquisition Executive for Fires, said in a Nov. 19 interview that the Army's first Long Range Hypersonic Weapon battery, also called Dark Eagle, is fully fielded and ready to go. Lozano declined to say when or where it was fielded. Breaking Defense said the Army first planned to field the battery in 2023 and later missed a September 2025 target, and that Lozano said the service is already over halfway through production of the third battery. He said he would like two or three vendors in production against one requirement, and that a scaled hypersonics program is meant to fill the range gap between Dark Eagle and Castelion's Blackbeard.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/"
-        }
-      ]
-    },
-    {
-      "id": "guam-gds-2026-11-26",
-      "subsection": "modernization",
-      "date": "2026-11-26",
-      "dateLabel": "Nov 26",
-      "headline": "Army air defenders walk Guam sites for a 360-degree missile defense",
-      "summary": "Army.mil reported Nov. 26 that service members conducted a terrain walk on Guam from Nov. 17 to 19 to assess how the island could support the Guam Defense System. The article said the system is meant to provide 360-degree integrated air and missile defense against ballistic, hypersonic, and cruise missile threats, and that discussions covered sensor coverage, command and control, communications, and coordination across locations. Lt. Col. Joshua Urness, commander of 3rd Battalion, 43rd Air Defense Artillery Regiment, said walking the sites with Navy, Air Force, and Missile Defense Agency teammates showed how sensors and launchers become one defense. Brig. Gen. William Parker, commanding general of the 94th Army Air and Missile Defense Command, said the capability would defend the homeland and bring combat power forward.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297113/establishment_of_a_guam_defense_system_on_the_forefront_of_recent_u_s_military_terrain_walk"
-        }
-      ]
-    },
-    {
       "id": "usasac-fms-2026-12-01",
       "subsection": "contracts",
       "date": "2026-12-01",
@@ -159,24 +141,6 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/printable/580468"
-        }
-      ]
-    },
-    {
-      "id": "army-eul-datacenters-2026-11-24",
-      "subsection": "contracts",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 20–24",
-      "headline": "Army seeks power and data-center leases at nine installations",
-      "summary": "Holland & Knight said Nov. 23 that the Army issued a request for proposals, dated Nov. 19 and announced Nov. 20, for enhanced-use leases at nine installations to develop commercial power generation, with an option to add a data center. The firm said the Army prefers integrated projects, will not consider data-center-only proposals, and will not commit to buy power or data-center capacity from a project. Military.com reported Nov. 24 that the notice requires power within one hour of a grid outage for at least 14 continuous days, describes an initial 25-year lease, requires water use to be net-neutral or better, and sets proposals due Jan. 18, 2027. The nine sites are Joint Base Lewis-McChord, Fort Bragg, Fort Hood, Fort McCoy, Fort Rucker, Blue Grass Army Depot, Pine Bluff Arsenal, Tooele Army Depot, and Sierra Army Depot.",
-      "sources": [
-        {
-          "name": "Holland & Knight",
-          "url": "https://www.hklaw.com/en/insights/publications/2026/11/armys-new-sci-rfp-invites-power-data-center-lease-proposals"
-        },
-        {
-          "name": "Military.com",
-          "url": "https://www.military.com/army-offers-land-at-9-bases-for-data-centers-as-veterans-public-land-pause"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 24–Dec 4, 2026",
-  "readFirst": "Covers Nov. 24–Dec. 4. No new WWT press release or blog dated Dec. 3–4 was opened. A Dec. 9 Fort Bragg post-quantum workshop with Cisco and Keyfactor is listed on WWT solution pages; no standalone announcement was opened, so it was not filed. The Dec. 2 lattice statement remains the latest item. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. No new WWT blog post dated Dec. 4–7 was opened. The blog index still leads with the Dec. 3 HLTH recap and a Dec. 2 note on security spending in an AI factory; neither is an Army tactical item, and neither was filed. A Dec. 9 Fort Bragg post-quantum workshop remains listed on solution pages without a standalone announcement, so it was not filed. The Dec. 2 lattice statement remains the latest item. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -67,20 +67,6 @@
         {
           "name": "WWT",
           "url": "https://www.wwt.com/blog/cyber-resilience-is-becoming-an-economic-imperative"
-        }
-      ]
-    },
-    {
-      "id": "wwt-powerstore-2026-11-24",
-      "subsection": "content",
-      "date": "2026-11-24",
-      "dateLabel": "Nov 24",
-      "headline": "WWT walks through PowerStoreOS 5.1 migration, replication, and Fibre Channel encryption",
-      "summary": "WWT published a Nov. 24 blog on Dell PowerStoreOS 5.1. WWT said the release adds non-disruptive NAS server migration between appliances in a cluster, asynchronous replication of a volume or volume group to up to three destination clusters, and hardware encryption of Fibre Channel traffic. WWT said host encryption requires PowerStore Gen 3 with 32 Gb or 64 Gb Broadcom SecureHBA cards and matching cards in the hosts, and that Dell describes the session-key negotiation as using NIST-standardized post-quantum algorithms on first use. WWT said replication encryption covers block and file data on asynchronous, synchronous, and metro sessions when both ends use Fibre Channel on Gen 3, and that it does not cover IP replication.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/powerstoreos-51-nas-server-migration-three-site-replication-and-encrypted-fibre-channel"
         }
       ]
     }

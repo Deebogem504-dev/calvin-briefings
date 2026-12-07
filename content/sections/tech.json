@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 26–Dec 4, 2026",
-  "readFirst": "Covers Nov. 26–Dec. 4. New: Cloudflare said Dec. 3 that it is moving its full post-quantum deadline from 2029 to 2027, and Tom's Hardware reported the same day that insiders told Reuters China tested a kinetic anti-satellite weapon in late October. No new Army autonomy award dated Dec. 3–4 was opened. The compute subsection is empty.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 5, citing Reuters, that China's Shiyan-33 satellite attempted an orbital intercept of a ground-launched missile in October. No new Army autonomy award dated Dec. 5–7 was opened. The compute and autonomy subsections are empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "shiyan33-2026-12-05",
+      "subsection": "space",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5",
+      "headline": "Tom's Hardware: China's Shiyan-33 reportedly tried to intercept a missile from orbit",
+      "summary": "Tom's Hardware reported Dec. 5, citing Reuters, that China's Shiyan-33 satellite, which Beijing describes as being for scientific experiments related to space-environment exploration, attempted to shoot down a missile launched from Earth. Tom's Hardware said Reuters reported that it is unknown where the missile was launched and whether the October attempt succeeded. Tom's Hardware said some U.S. officials called the technology a system of many targets because a weapon that can hit ground-launched missiles could also threaten satellites. It quoted Victoria Samson of the Secure World Foundation, via Reuters, saying the same geometry problem that applies to Golden Dome applies here: the Earth moves, and targeting any place would take thousands of interceptors.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets"
+        }
+      ]
+    },
     {
       "id": "cloudflare-pqc-2026-12-03",
       "subsection": "quantum",
@@ -57,20 +71,6 @@
       ]
     },
     {
-      "id": "ukraine-gps-autopilot-2026-11-27",
-      "subsection": "autonomy",
-      "date": "2026-11-27",
-      "dateLabel": "Nov 27",
-      "headline": "Tom's Hardware: a Poltava student wins a presidential award for a GPS-free drone autopilot",
-      "summary": "Tom's Hardware reported Nov. 27, citing Poltava Wave, that Yaroslav Sheiko, an 11th-grade student in Poltava, received The Future of Ukraine award from President Volodymyr Zelenskyy. Tom's Hardware said Sheiko built an artificial-intelligence drone autopilot that lets uncrewed aircraft reach a destination without GPS, and an optical-electronic stabilization system. Tom's Hardware said he has also received two presidential scholarships, the top award twice in competitions run by Ukraine's Junior Academy of Sciences, a gold medal at the INOVA 2025 inventions show, and a silver medal at a 2025 hackathon.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy"
-        }
-      ]
-    },
-    {
       "id": "china-kinetic-2026-12-03",
       "subsection": "space",
       "date": "2026-12-03",
@@ -81,20 +81,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
-        }
-      ]
-    },
-    {
-      "id": "blysk-laser-2026-11-26",
-      "subsection": "autonomy",
-      "date": "2026-11-26",
-      "dateLabel": "Nov 26",
-      "headline": "Tom's Hardware: Ukraine's Blysk laser downs a jet-powered Shahed in testing",
-      "summary": "Tom's Hardware reported Nov. 26, citing the Kyiv Independent, that Ukrainian forces shot down a Russian jet-powered Shahed drone with the Blysk laser, a system developed by Carmine Sky and deployed on Nov. 19. Tom's Hardware said Serhii Beskrestnov, a defense-tech adviser to President Zelensky, posted video and described Blysk as being tested in active duty to protect an unnamed critical-infrastructure facility. Tom's Hardware said the source report described persistent cloud cover and fog, which can weaken a laser before it reaches a target, and that lasers are expected to augment kinetic air defense rather than replace it.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-downs-russian-jet-drone-with-cheap-high-powered-laser-for-the-first-time-super-fast-shahed-knocked-out-by-a-4-kilowatt-test-system"
         }
       ]
     }

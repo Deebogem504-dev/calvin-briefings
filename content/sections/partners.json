@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-04",
-  "covers": "Nov 29–Dec 4, 2026",
-  "readFirst": "Covers Nov. 29–Dec. 4. New: Jensen Huang's Dec. 3 written statement to the Senate Banking Committee says he believes Nvidia has not sold restricted chips to a customer it thought would divert them to China. The Nov. 28 Blackwell collateral item was dropped so the Nvidia subsection could stay at four. Red Hat's Dec. 3 Italtel press release was opened and not filed; it is a commercial telecom migration, not an Army or Department of War deal. A same-day Nationwide Ansible customer story was not filed for the same reason. No new Dell, NetApp, Microsoft, Palo Alto, or Google Cloud product announcement dated Dec. 3–4 was opened. F5, Intel, and VMware were quiet. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-07",
+  "covers": "Nov 30–Dec 7, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 6 that a Finnish investigation found at least $108 million in Nvidia parts routed to Russia, and NetApp published a Dec. 4 advisory on a critical Linux kernel flaw in its products. Red Hat's Dec. 2 Forrester Wave post, not in the prior edition, is filed. The Dec. 1 House statement was dropped because the Dec. 3 Senate statement covers the same denials. F5, Intel, and VMware were quiet. No new Dell, Microsoft, Palo Alto, or Google Cloud announcement dated Dec. 5–7 was opened. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "nvidia-russia-2026-12-06",
+      "subsection": "nvidia",
+      "date": "2026-12-06",
+      "dateLabel": "Dec 6",
+      "headline": "Tom's Hardware: a Finnish investigation found $108 million in Nvidia parts routed to Russia",
+      "summary": "Tom's Hardware reported Dec. 6 that an investigation sponsored by Finland's public broadcaster Yle found at least $108 million worth of Nvidia parts had reached Russia despite sanctions, using customs data on chips for drones, missiles, satellites, and military artificial intelligence. Tom's Hardware said Ukraine's intelligence agency noted that at least nine Nvidia components have been found in artificial-intelligence drones and cruise missiles that struck Ukraine. It said the report does not directly implicate Nvidia, and that at least 300 companies in the United Arab Emirates, Thailand, Serbia, China, and Finland imported the chips, with most of the firms investigated carrying out only one export.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+        }
+      ]
+    },
+    {
       "id": "huang-senate-2026-12-03",
       "subsection": "nvidia",
       "date": "2026-12-03",
@@ -89,20 +103,6 @@
       ]
     },
     {
-      "id": "huang-statement-2026-12-01",
-      "subsection": "nvidia",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Huang tells Congress he did not know Alice Huang was a spy",
-      "summary": "Tom's Hardware reported Dec. 1 that Jensen Huang released a five-page statement for a private session with the House Select Committee on China. Huang said he did not believe Alice Huang was a Chinese intelligence asset or a spy, that he never received a defensive intelligence briefing about her, and that he does not believe he gave her sensitive or confidential information about Nvidia. He also said Nvidia has complied with export-control laws, has not sold restricted chips to a customer it believed would divert them to China, and that Megaspeed did not divert chips to China to the best of his knowledge. Tom's Hardware said a public Senate Banking Committee appearance is set for Dec. 3.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china"
-        }
-      ]
-    },
-    {
       "id": "nvidia-fleet-2026-11-30",
       "subsection": "nvidia",
       "date": "2026-11-30",
@@ -117,16 +117,72 @@
       ]
     },
     {
-      "id": "cisco-fedramp-2026-12-01",
-      "subsection": "cisco",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Cisco says AI Defense finished a FedRAMP Class C assessment",
-      "summary": "Cisco said Dec. 1 that Cisco AI Defense completed an independent FedRAMP Class C assessment and is in the final stages with the FedRAMP program office toward certification in February 2027. Cisco said Class C is the FedRAMP 20x level for services used across an agency or supporting important government services, and that FedRAMP considers it suitable for most Low and Moderate systems. Cisco said the software discovers models, agents, and Model Context Protocol servers, scans them for backdoors, red-teams them, and applies runtime guardrails. Cisco said it deploys on a Kubernetes cluster with an Nvidia GPU node and is validated on H100, L40S, and RTX 6000, and is upward-compatible with H200 and Blackwell B200.",
+      "id": "netapp-kernel-2026-12-04",
+      "subsection": "netapp",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "NetApp warns a critical Linux kernel flaw in its products can bypass firewall rules",
+      "summary": "NetApp published advisory NTAP-20261204-0001 on Dec. 4, status interim, for CVE-2026-139281. NetApp scored the Linux kernel vulnerability 9.1 and said a remote attacker who exploits it could bypass firewall rules, which could disclose sensitive information or add or modify data. NetApp said it is aware of public discussion of the vulnerability and that it will update the advisory as more information is available. The advisory says it is the source for current information on affected Full Support products and versions.",
       "sources": [
         {
-          "name": "Cisco",
-          "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
+          "name": "NetApp",
+          "url": "https://security.netapp.com/advisory/ntap-20261204-0001"
+        }
+      ]
+    },
+    {
+      "id": "redhat-forrester-2026-12-02",
+      "subsection": "other",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2",
+      "headline": "Red Hat says Forrester named Ansible a leader in infrastructure automation",
+      "summary": "Red Hat said Dec. 2 that Forrester named it a Leader in The Forrester Wave for Infrastructure Automation Platforms, Q4 2026, for Red Hat Ansible Automation Platform. Red Hat said it received the highest possible score on 17 of 26 criteria and the top scores in both Current Offering and Strategy. Red Hat said Forrester's report notes that Red Hat excels in discovery, configuration, orchestration, integrations, governance, analytics, deployment flexibility, and community engagement, and that its roadmap advances trusted execution for agentic IT operations through stronger governance and policy validation. Forrester's profile, as quoted by Red Hat, says Red Hat is best for large hybrid enterprises that want one governed automation layer.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/red-hat-named-leader-forrester-wavetm-infrastructure-automation-platforms-q4-2026"
+        }
+      ]
+    },
+    {
+      "id": "redhat-lightwell-2026-12-01",
+      "subsection": "other",
+      "date": "2026-12-01",
+      "dateLabel": "Dec 1",
+      "headline": "Red Hat offers Lightwell open-source fixes through AWS Marketplace",
+      "summary": "Red Hat said Dec. 1 that Lightwell Network, a joint initiative with IBM, is available to enterprise customers through private offers on AWS Marketplace. Red Hat said customers can buy backported security fixes for vulnerable open-source dependencies, delivered from secured repositories with signed artifacts, software bills of materials, and provenance tracking. Gunnar Hellekson, vice president and general manager of Lightwell at Red Hat, said the listing is meant to put those fixes inside environments customers already run without waiting on a full upstream update. Red Hat said eligible customers can draw down AWS spend commitments for the subscriptions, subject to their AWS agreement.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/about/press-releases/red-hat-accelerates-cloud-security-lightwell-network-aws-marketplace"
+        }
+      ]
+    },
+    {
+      "id": "oema-openshift-2026-11-30",
+      "subsection": "other",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Army manpower office says OpenShift automated 90 percent of routine IT work",
+      "summary": "MeriTalk reported Nov. 30 that Luke Gallagher, technical director of the Army Office of Economic and Manpower Analysis, said Oct. 28 at the Red Hat Government Symposium that the office automated 90 percent of its routine IT operations after moving virtual machines onto Red Hat OpenShift. Gallagher said the team kept its existing virtual machines while adding a path for containerized, cloud-native applications, and that an automated workflow could produce a Security Technical Implementation Guide-compliant virtual machine in about an hour. He said the team had no prior OpenShift or Kubernetes experience and that Red Hat Learning Subscription gave engineers a shared baseline. Gallagher said the team adapted AutoShift configuration files and cut the time to deploy GitLab, Vault, and Keycloak from nine months to three.",
+      "sources": [
+        {
+          "name": "MeriTalk",
+          "url": "https://www.meritalk.com/articles/army-workforce-analysis-office-automates-90-of-routine-it-operations/"
+        }
+      ]
+    },
+    {
+      "id": "redhat-vera-rubin-2026-11-30",
+      "subsection": "other",
+      "date": "2026-11-30",
+      "dateLabel": "Nov 30",
+      "headline": "Red Hat says Enterprise Linux and OpenShift support Vera Rubin on day zero",
+      "summary": "Red Hat said Nov. 30 that, with the general availability of Nvidia's software stack for the Vera and Vera Rubin platforms, Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat AI support those platforms on day zero. Red Hat said RHEL for Nvidia adds initial support for the Vera CPU architecture, Nvidia networking, and Rubin GPU passthrough for virtualized workloads, and that OpenShift for Nvidia supports whole-device GPU passthrough of up to four physical GPUs per virtual machine on Vera Rubin systems. Red Hat said Rubin delivers up to 19.2 TB/s of HBM4 bandwidth, which it called a 2.4-times uplift over Blackwell, and that third-party benchmarks show a Vera Rubin NVL72 system raises inference performance per watt by up to 10 times versus the Blackwell generation. Red Hat said it is working with Cisco, Dell Technologies, HPE, Lenovo, and Supermicro on supported systems for the Red Hat Ecosystem Catalog.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform"
         }
       ]
     },
@@ -159,58 +215,16 @@
       ]
     },
     {
-      "id": "aws-sse-connect-2026-11-29",
-      "subsection": "aws",
-      "date": "2026-11-29",
-      "dateLabel": "Nov 29",
-      "headline": "AWS puts security-service-edge access on Transit Gateway and Cloud WAN",
-      "summary": "AWS said Nov. 29 that Amazon VPC SSE connect is generally available, starting with networks built on Transit Gateway and Cloud WAN. AWS said the feature places a security service edge provider inside that network so user traffic does not have to go out to the provider's cloud and back, and so customers do not deploy a connector appliance in each VPC. AWS said launch partners are Cisco, Fortinet in preview, Netskope, Palo Alto Networks in preview, and Versa Networks, and that customers can subscribe to those services through AWS Marketplace. AWS said SSE connect is available in 29 AWS Regions.",
-      "sources": [
-        {
-          "name": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/"
-        }
-      ]
-    },
-    {
-      "id": "redhat-lightwell-2026-12-01",
-      "subsection": "other",
+      "id": "cisco-fedramp-2026-12-01",
+      "subsection": "cisco",
       "date": "2026-12-01",
       "dateLabel": "Dec 1",
-      "headline": "Red Hat offers Lightwell open-source fixes through AWS Marketplace",
-      "summary": "Red Hat said Dec. 1 that Lightwell Network, a joint initiative with IBM, is available to enterprise customers through private offers on AWS Marketplace. Red Hat said customers can buy backported security fixes for vulnerable open-source dependencies, delivered from secured repositories with signed artifacts, software bills of materials, and provenance tracking. Gunnar Hellekson, vice president and general manager of Lightwell at Red Hat, said the listing is meant to put those fixes inside environments customers already run without waiting on a full upstream update. Red Hat said eligible customers can draw down AWS spend commitments for the subscriptions, subject to their AWS agreement.",
+      "headline": "Cisco says AI Defense finished a FedRAMP Class C assessment",
+      "summary": "Cisco said Dec. 1 that Cisco AI Defense completed an independent FedRAMP Class C assessment and is in the final stages with the FedRAMP program office toward certification in February 2027. Cisco said Class C is the FedRAMP 20x level for services used across an agency or supporting important government services, and that FedRAMP considers it suitable for most Low and Moderate systems. Cisco said the software discovers models, agents, and Model Context Protocol servers, scans them for backdoors, red-teams them, and applies runtime guardrails. Cisco said it deploys on a Kubernetes cluster with an Nvidia GPU node and is validated on H100, L40S, and RTX 6000, and is upward-compatible with H200 and Blackwell B200.",
       "sources": [
         {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/red-hat-accelerates-cloud-security-lightwell-network-aws-marketplace"
-        }
-      ]
-    },
-    {
-      "id": "redhat-vera-rubin-2026-11-30",
-      "subsection": "other",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Red Hat says Enterprise Linux and OpenShift support Vera Rubin on day zero",
-      "summary": "Red Hat said Nov. 30 that, with the general availability of Nvidia's software stack for the Vera and Vera Rubin platforms, Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat AI support those platforms on day zero. Red Hat said RHEL for Nvidia adds initial support for the Vera CPU architecture, Nvidia networking, and Rubin GPU passthrough for virtualized workloads, and that OpenShift for Nvidia supports whole-device GPU passthrough of up to four physical GPUs per virtual machine on Vera Rubin systems. Red Hat said Rubin delivers up to 19.2 TB/s of HBM4 bandwidth, which it called a 2.4-times uplift over Blackwell, and that third-party benchmarks show a Vera Rubin NVL72 system raises inference performance per watt by up to 10 times versus the Blackwell generation. Red Hat said it is working with Cisco, Dell Technologies, HPE, Lenovo, and Supermicro on supported systems for the Red Hat Ecosystem Catalog.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform"
-        }
-      ]
-    },
-    {
-      "id": "oema-openshift-2026-11-30",
-      "subsection": "other",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Army manpower office says OpenShift automated 90 percent of routine IT work",
-      "summary": "MeriTalk reported Nov. 30 that Luke Gallagher, technical director of the Army Office of Economic and Manpower Analysis, said Oct. 28 at the Red Hat Government Symposium that the office automated 90 percent of its routine IT operations after moving virtual machines onto Red Hat OpenShift. Gallagher said the team kept its existing virtual machines while adding a path for containerized, cloud-native applications, and that an automated workflow could produce a Security Technical Implementation Guide-compliant virtual machine in about an hour. He said the team had no prior OpenShift or Kubernetes experience and that Red Hat Learning Subscription gave engineers a shared baseline. Gallagher said the team adapted AutoShift configuration files and cut the time to deploy GitLab, Vault, and Keycloak from nine months to three.",
-      "sources": [
-        {
-          "name": "MeriTalk",
-          "url": "https://www.meritalk.com/articles/army-workforce-analysis-office-automates-90-of-routine-it-operations/"
+          "name": "Cisco",
+          "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
         }
       ]
     }
