@@ -3,50 +3,50 @@
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 4",
-      "headline": "CISA: exploited Azure and PingIDM flaws are due today",
-      "item": "kev-azure-ping-2026-12-04",
+      "dateLabel": "Dec 7",
+      "headline": "CISA: exploited Exchange webmail flaw is due Dec. 10",
+      "item": "kev-exchange-2026-12-07",
       "href": "cyber.html#kev"
     },
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 5",
-      "headline": "Hegseth says Golden Dome has already had a live-fire test",
-      "item": "golden-dome-livefire-2026-12-05",
-      "href": "dow.html#goldendome"
-    },
-    {
-      "section": "budget",
-      "label": "BUDGET",
-      "dateLabel": "Dec 5",
-      "headline": "Hurst: about $45 billion would buy two years of critical munitions",
-      "item": "munitions-45b-2026-12-05",
-      "href": "budget.html#approps"
+      "section": "datacenter",
+      "label": "DC/NET",
+      "dateLabel": "Dec 7",
+      "headline": "Army offers nine posts for private power plants and data centers",
+      "item": "army-land-dc-2026-12-07",
+      "href": "datacenter.html#capacity"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 4",
-      "headline": "Obadal: data, deep strike, autonomous close combat, and endurance",
-      "item": "obadal-landeuro-2026-12-04",
-      "href": "army.html#modernization"
+      "dateLabel": "Dec 4–7",
+      "headline": "Taylor: landpower is a formation, and counter-drone is every echelon's job",
+      "item": "taylor-landeuro-2026-12-07",
+      "href": "army.html#leadership"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 7",
+      "headline": "OpenAI, Nvidia, Microsoft, and Notion back shared agent context",
+      "item": "interoperable-context-2026-12-07",
+      "href": "ai.html#policy"
+    },
+    {
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 8",
+      "headline": "Axios: House eyes a March 19 stopgap while the Senate wants a bigger package",
+      "item": "cr-split-2026-12-08",
+      "href": "budget.html#approps"
     },
     {
       "section": "tech",
       "label": "TECH",
-      "dateLabel": "Dec 5",
-      "headline": "Tom's Hardware: China's Shiyan-33 tried an orbital missile intercept",
-      "item": "shiyan33-2026-12-05",
-      "href": "tech.html#space"
-    },
-    {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 6",
-      "headline": "Tom's Hardware: $108 million in Nvidia parts were routed to Russia",
-      "item": "nvidia-russia-2026-12-06",
-      "href": "partners.html#nvidia"
+      "dateLabel": "Dec 4",
+      "headline": "DVIDS: an autonomous Black Hawk flew a two-hour mission from 50 miles away",
+      "item": "ruc60-blackhawk-2026-12-04",
+      "href": "tech.html#autonomy"
     }
   ]
 }

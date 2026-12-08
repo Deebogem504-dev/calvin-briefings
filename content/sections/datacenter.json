@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 5 that Micron's chief executive said the company is pretty much out of mobile NAND and is focused on data-center solid-state drives, and that a pipeline feeding xAI's Colossus 2 vented an estimated 219 tonnes of natural gas on Oct. 5. No separate Army or Department of War data-center award dated Dec. 5–7 was opened. The capacity subsection is empty.",
+  "compiled": "2026-12-08",
+  "covers": "Nov 30–Dec 8, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 8. New: Federal News Network reported Dec. 7 that the Army is offering land at nine installations for private power plants, with a preference for projects that also include data centers. No separate Department of War data-center contract award dated Dec. 8 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "army-land-dc-2026-12-07",
+      "subsection": "capacity",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7",
+      "headline": "Army offers land at nine posts for private power plants and data centers",
+      "summary": "Federal News Network reported Dec. 7 that the Army is offering land at nine installations for companies to finance, develop, and operate commercial power generation, and that it prefers projects that also include data centers and will not consider data centers alone. The installations are Fort Bragg, Fort Hood, Blue Grass Army Depot, Pine Bluff Arsenal, Tooele Army Depot, Sierra Army Depot, Fort McCoy, Fort Rucker, and Joint Base Lewis-McChord. Federal News Network said the Army wants backup power within one hour of a grid outage for at least 14 consecutive days, that projects must be financially viable without Army funding, and that power and data-center capacity will be sold to third parties. It said the Army prefers hardened campuses for top-secret workloads or hyperscale facilities, and that cooling must avoid aquifer draws.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+        }
+      ]
+    },
     {
       "id": "micron-nand-2026-12-05",
       "subsection": "storage",

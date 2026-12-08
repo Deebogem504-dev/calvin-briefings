@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. New: Army.mil reported Dec. 4 that Under Secretary Obadal told LANDEURO the Army fights with data convergence, deep strike, autonomous close combat, and industrial endurance, and DVIDS reported the same day that I/ITSEC included Army Contracting Command Aberdeen Proving Ground-Orlando. Weekly cleanup removed items dated before Nov. 30. No new NETCOM or Army CIO release dated Dec. 5–7 was opened. No Dec. 5–7 war.gov contract list was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-08",
+  "covers": "Nov 30–Dec 8, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 8. New: Army Europe and Africa reported Dec. 7 that Lt. Gen. Curtis Taylor closed LANDEURO on Dec. 4 by saying landpower is a formation, not a platform, and that fight-tonight priorities are interoperable networks, counter-drone protection at every echelon, and munitions. DVIDS dated Dec. 4 a November autonomous Black Hawk flight at Redstone; that item is on the tech page. Army.mil's Dec. 7 reflag of two JBLM Stryker brigades under the 7th Infantry Division was opened and not filed because leadership is at its cap. No new NETCOM or Army CIO release dated Dec. 8 was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "leadership",
@@ -85,6 +85,20 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/"
+        }
+      ]
+    },
+    {
+      "id": "taylor-landeuro-2026-12-07",
+      "subsection": "leadership",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 4–7",
+      "headline": "Taylor says landpower is a formation, and counter-drone protection is every echelon's job",
+      "summary": "U.S. Army Europe and Africa reported Dec. 7 that Lt. Gen. Curtis Taylor, deputy commander of U.S. European Command, closed LANDEURO 2026 on Friday, Dec. 4, in Wiesbaden. Speaking for Gen. Alexus G. Grynkewich, he said land forces stand between an aggressor and the people and territory the alliance has sworn to defend, and that the future of landpower is not a platform but a formation. Under the Fight Tonight imperative, he named three priorities: trusted interoperable cross-border networks that use artificial intelligence to enhance, not replace, commanders' judgment; counter-drone protection as a command responsibility at every echelon; and deeper munitions reserves, because the factory floor is part of deterrence.",
+      "sources": [
+        {
+          "name": "U.S. Army Europe and Africa",
+          "url": "https://www.europeafrica.army.mil/ArticleViewPressRelease/Article/4669774/news-the-future-of-landpower-is-not-a-platform-lt-gen-taylor-closes-landeuro-wi/"
         }
       ]
     },

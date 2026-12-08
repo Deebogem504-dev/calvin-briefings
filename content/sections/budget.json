@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. New: The American Prospect reported Dec. 7 that stopgap text is still not concrete, with a clean continuing resolution being readied as a fallback, and Breaking Defense reported Dec. 5 that the comptroller put two years of critical munitions at about $45 billion if they are paid in the stopgap. No bill text was released. The NDAA subsection is empty because the authorization news is carried in the appropriations items.",
+  "compiled": "2026-12-08",
+  "covers": "Dec 3–8, 2026",
+  "readFirst": "Covers Dec. 3–8. New: Axios reported Dec. 8 that the Senate is pursuing a broad year-end package while House Republican leaders are preparing a narrower stopgap through March 19, with military construction and veterans funding through Sept. 30. No bill text was released. The Dec. 1 Iran-amendment item was dropped so the appropriations subsection stays at four; the Iran restriction is still in the Dec. 7 and Dec. 8 items. The NDAA subsection is empty because no authorization text was released.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "cr-split-2026-12-08",
+      "subsection": "approps",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "Axios: the Senate wants a broad package, and the House is preparing a March 19 stopgap",
+      "summary": "Axios reported Dec. 8 that Congress is trying to avert a shutdown Friday, and that Senate leaders want a year-end package expected to include the annual defense policy bill, the farm bill, and additional Pentagon funding on a government funding extension. Axios said House Republican leaders are preparing a narrower plan that would fund the government through March 19 and fund military construction and veterans programs only through Sept. 30. Axios said the Senate has not released text, that senators are negotiating extra Pentagon funding in exchange for limits on money for offensive operations against Iran, and that House Majority Leader Steve Scalise told USA Today he is not supportive of tying the president's hands on Iran.",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats"
+        }
+      ]
+    },
     {
       "id": "cr-status-2026-12-07",
       "subsection": "approps",
@@ -67,20 +81,6 @@
         {
           "name": "Roll Call",
           "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up"
-        }
-      ]
-    },
-    {
-      "id": "cr-iran-2026-12-01",
-      "subsection": "approps",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Three senators would bar Iran offensive spending in the next stopgap",
-      "summary": "Breaking Defense reported Dec. 1 that Sens. Tammy Duckworth, Tim Kaine, and Jeff Merkley unveiled an amendment that would prohibit a continuing resolution from funding the use of force in or against Iran until Congress authorizes it, with exemptions if U.S. personnel or facilities are attacked. The amendment would also require a Defense Department readiness report every 45 days for one year. Sen. Jack Reed called the language a great start, and Breaking Defense said Majority Leader John Thune told Politico that Republicans are looking at it. Sen. Roger Wicker said the language needs more work, and that he would support tying the fiscal 2027 defense authorization bill to the stopgap.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
         }
       ]
     },

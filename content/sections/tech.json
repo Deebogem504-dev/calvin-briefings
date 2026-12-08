@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 5, citing Reuters, that China's Shiyan-33 satellite attempted an orbital intercept of a ground-launched missile in October. No new Army autonomy award dated Dec. 5–7 was opened. The compute and autonomy subsections are empty.",
+  "compiled": "2026-12-08",
+  "covers": "Dec 1–8, 2026",
+  "readFirst": "Covers Dec. 1–8. New: DVIDS, in a story dated Dec. 4, reported a November autonomous Black Hawk flight at Redstone Army Airfield that completed a two-hour mission from a ground station more than 50 miles away. No new quantum paper or advanced-compute award dated Dec. 7–8 was opened. The compute subsection is empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "ruc60-blackhawk-2026-12-04",
+      "subsection": "autonomy",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4",
+      "headline": "DVIDS: an autonomous Black Hawk flew a two-hour mission from more than 50 miles away",
+      "summary": "DVIDS, in a story dated Dec. 4, reported that in November the Army and Near Earth Autonomy, Honeywell Aerospace, XP Services, and Moog completed Flight Test Event C of the RUC-60, a UH-60L Black Hawk, at Redstone Army Airfield. DVIDS said ground personnel uploaded objectives and the aircraft flew a two-hour profile, including an autonomous takeoff and landing, from a ground station more than 50 miles away, and that operators kept command beyond 45 nautical miles. DVIDS said onboard lidar followed terrain below 500 feet and mapped an unprepared landing area, including rocks, ditches, and a parked vehicle. Patrick Mason, portfolio management executive for aviation, said the flight is a step toward fielding autonomy that reduces risk to soldiers and uses existing aircraft.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/580873/army-showcases-self-navigating-black-hawk-helicopter"
+        }
+      ]
+    },
     {
       "id": "shiyan33-2026-12-05",
       "subsection": "space",

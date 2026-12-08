@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. No new WWT blog post dated Dec. 4–7 was opened. The blog index still leads with the Dec. 3 HLTH recap and a Dec. 2 note on security spending in an AI factory; neither is an Army tactical item, and neither was filed. A Dec. 9 Fort Bragg post-quantum workshop remains listed on solution pages without a standalone announcement, so it was not filed. The Dec. 2 lattice statement remains the latest item. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-08",
+  "covers": "Nov 30–Dec 8, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 8. New: WWT published Dec. 7 a PHP2Shell defense map that pairs each kill-chain stage with a Palo Alto Networks control. No Army-tactical WWT post dated Dec. 8 was opened. The Dec. 9 Fort Bragg post-quantum workshop remains listed on solution pages without a standalone announcement, so it was not filed. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-php2shell-2026-12-07",
+      "subsection": "content",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7",
+      "headline": "WWT maps PHP2Shell to a Palo Alto Networks control at each stage of the kill chain",
+      "summary": "WWT published a Dec. 7 post mapping PHP2Shell, CVE-2026-109618 and CVE-2026-109619, to Palo Alto Networks controls at each stage of the kill chain. WWT said the flaws are in the PHP runtime itself, that Amazon's honeypots caught an exploitation attempt on Oct. 17, four days before PHP shipped a fix on Oct. 21, and that CISA added both CVEs to the Known Exploited Vulnerabilities catalog on Oct. 26. WWT said the fix is to upgrade to PHP 8.5.12, 8.4.27, 8.3.36, or 8.2.35, and that Cortex Xpanse counted more than 22.6 million internet-exposed instances potentially vulnerable.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/php2shell-breaking-the-chain-one-palo-alto-networks-control-at-a-time"
+        }
+      ]
+    },
     {
       "id": "wwt-lattice-2026-12-02",
       "subsection": "content",

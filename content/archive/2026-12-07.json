@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "title": "December 7, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 4",
+      "headline": "CISA: exploited Azure and PingIDM flaws are due today",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 5",
+      "headline": "Hegseth says Golden Dome has already had a live-fire test",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/"
+        },
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 5",
+      "headline": "Hurst: about $45 billion would buy two years of critical munitions",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 4",
+      "headline": "Obadal: data, deep strike, autonomous close combat, and endurance",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297246/under_secretary_obadal_outlines_how_the_army_fights_at_landeuro_2026"
+        }
+      ]
+    },
+    {
+      "label": "TECH",
+      "dateLabel": "Dec 5",
+      "headline": "Tom's Hardware: China's Shiyan-33 tried an orbital missile intercept",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 6",
+      "headline": "Tom's Hardware: $108 million in Nvidia parts were routed to Russia",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+        }
+      ]
+    }
+  ]
+}

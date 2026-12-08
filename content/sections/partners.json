@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-07",
-  "covers": "Nov 30–Dec 7, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 7. New: Tom's Hardware reported Dec. 6 that a Finnish investigation found at least $108 million in Nvidia parts routed to Russia, and NetApp published a Dec. 4 advisory on a critical Linux kernel flaw in its products. Red Hat's Dec. 2 Forrester Wave post, not in the prior edition, is filed. The Dec. 1 House statement was dropped because the Dec. 3 Senate statement covers the same denials. F5, Intel, and VMware were quiet. No new Dell, Microsoft, Palo Alto, or Google Cloud announcement dated Dec. 5–7 was opened. No new Red Hat deal with the Army or the Department of War was found. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-08",
+  "covers": "Nov 30–Dec 8, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 8. New: Tom's Hardware reported Dec. 7, citing Bloomberg, that an investor sued Nvidia's board over Jensen Huang's reinstatement, and that Intel lists a Hyper-Threading erratum as No Fix, including on several Xeon lines. The Nov. 30 Fleet Intelligence item and the Nov. 30 Vera Rubin day-zero item were dropped to stay inside the section cap. Red Hat's Dec. 7 blog on single-node OpenShift hubs was opened and not filed; it is not a press release, a government deal, or an Army agreement. No new Red Hat deal with the Army or the Department of War was found. F5 and VMware were quiet. No new Dell, Microsoft, Palo Alto, AWS, or Google Cloud announcement dated Dec. 7–8 was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "nvidia-lawsuit-2026-12-07",
+      "subsection": "nvidia",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7",
+      "headline": "Tom's Hardware: an investor sued Nvidia's board over Huang's 11-day reinstatement",
+      "summary": "Tom's Hardware reported Dec. 7, citing Bloomberg, that Nvidia investor Rob Jennis filed a Delaware Chancery Court complaint against the board over Jensen Huang's reinstatement as chief executive. Tom's Hardware said the complaint focuses on the 11-day reinstatement while an external law firm was still investigating, and that the complaint says the board acted on a presidential endorsement and that Huang lied to the board for a year. Tom's Hardware said the complaint alleges that reinstating him before that investigation finished shows the board acts at his direction.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges"
+        }
+      ]
+    },
+    {
       "id": "nvidia-russia-2026-12-06",
       "subsection": "nvidia",
       "date": "2026-12-06",
@@ -99,20 +113,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-fleet-2026-11-30",
-      "subsection": "nvidia",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Nvidia will require Fleet Intelligence for neoclouds outside the United States",
-      "summary": "Nvidia said Nov. 30 that it will require non-U.S. neocloud providers to use Fleet Intelligence, a tool it said lets customers verify the identity and location of products for Bureau of Industry and Security audits. Nvidia said Fleet Intelligence, introduced in 2025, covers more than 100,000 data-center GPUs, and that the company will keep doing post-shipment checks at customer sites. Nvidia said it is implementing the Commerce Department's new remote-access rules worldwide. Nvidia also said it has created a chief compliance officer, who will report to the chief executive and the board and for whom it is evaluating external candidates, a chief security officer who will report to the chief executive, and a vice president for global intelligence and national security who will also report to the chief executive.",
-      "sources": [
-        {
-          "name": "Nvidia",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
         }
       ]
     },
@@ -173,20 +173,6 @@
       ]
     },
     {
-      "id": "redhat-vera-rubin-2026-11-30",
-      "subsection": "other",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Red Hat says Enterprise Linux and OpenShift support Vera Rubin on day zero",
-      "summary": "Red Hat said Nov. 30 that, with the general availability of Nvidia's software stack for the Vera and Vera Rubin platforms, Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat AI support those platforms on day zero. Red Hat said RHEL for Nvidia adds initial support for the Vera CPU architecture, Nvidia networking, and Rubin GPU passthrough for virtualized workloads, and that OpenShift for Nvidia supports whole-device GPU passthrough of up to four physical GPUs per virtual machine on Vera Rubin systems. Red Hat said Rubin delivers up to 19.2 TB/s of HBM4 bandwidth, which it called a 2.4-times uplift over Blackwell, and that third-party benchmarks show a Vera Rubin NVL72 system raises inference performance per watt by up to 10 times versus the Blackwell generation. Red Hat said it is working with Cisco, Dell Technologies, HPE, Lenovo, and Supermicro on supported systems for the Red Hat Ecosystem Catalog.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform"
-        }
-      ]
-    },
-    {
       "id": "hpe-central-2026-12-01",
       "subsection": "hpe",
       "date": "2026-12-01",
@@ -225,6 +211,20 @@
         {
           "name": "Cisco",
           "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
+        }
+      ]
+    },
+    {
+      "id": "intel-ht-nofix-2026-12-07",
+      "subsection": "quiet",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7",
+      "headline": "Tom's Hardware: Intel lists a Hyper-Threading erratum as No Fix, including on Xeon",
+      "summary": "Tom's Hardware reported Dec. 7 that Intel lists a Hyper-Threading erratum as No Fix for 12th, 13th, and 14th Gen Core CPUs, meaning Intel has no plans for a silicon or microcode fix, though a BIOS update may mitigate it. Tom's Hardware said one thread can abnormally delay the other on the same core so system software may not behave as expected, and that Intel has not named a BIOS or microcode update. Tom's Hardware said the same issue is documented for server parts, including 4th Gen Xeon Scalable as SPR130, 5th Gen Xeon Scalable as EMR124, and Xeon 6900, 6700, and 6500 P-cores as GNR77.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it"
         }
       ]
     }
