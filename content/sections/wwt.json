@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: WWT published Dec. 7 a PHP2Shell defense map that pairs each kill-chain stage with a Palo Alto Networks control. No Army-tactical WWT post dated Dec. 8 was opened. The Dec. 9 Fort Bragg post-quantum workshop remains listed on solution pages without a standalone announcement, so it was not filed. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. No new WWT post dated Dec. 8 or Dec. 9 was opened. The Dec. 7 PHP2Shell map remains the latest public post checked. No standalone announcement for a Dec. 9 Fort Bragg post-quantum workshop was opened. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",

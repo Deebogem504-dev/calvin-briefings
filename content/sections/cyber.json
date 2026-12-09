@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: CISA on Dec. 7 added CVE-2026-145693, an exploited Outlook on the web flaw in Exchange Server, due Dec. 10, with forensic triage required. The Dec. 4 Azure API Management and PingIDM entry was retired because that Dec. 7 due date has passed and this Exchange flaw is the current patching priority. No CISA Known Exploited Vulnerabilities alert dated Dec. 8 was opened. Federal News Network had no new Army or Department of War incident dated Dec. 7–8. A Dec. 7 WWT post on the October PHP2Shell flaws is on the WWT page, not here, because those CVEs are outside this window.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. New: Federal News Network reported Dec. 8 that the State Department confirmed a breach of its unclassified SHIFTS payment system, and that the Pentagon CIO's office is using workforce data against about 24,000 vacant cyber jobs. CISA's Dec. 7 Exchange webmail flaw remains the patching priority, due Dec. 10. No CISA Known Exploited Vulnerabilities alert dated Dec. 8 or Dec. 9 was opened. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,34 @@
     }
   ],
   "items": [
+    {
+      "id": "shifts-breach-2026-12-08",
+      "subsection": "incidents",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "State Department says it patched a breach of the unclassified SHIFTS payment system",
+      "summary": "Federal News Network reported Dec. 8 that a State Department official confirmed a breach of the Secure HTTP Internet File Transfer System, or SHIFTS, which processes payments to foreign companies that provide services to overseas personnel. The official said State identified the breach quickly, patched the vulnerability, and is using a workaround so processing can continue. The department did not describe the vulnerability, say whether sensitive data was affected, or name who was responsible. Federal News Network said NBC News reported the breach happened two weeks ago, and that a notice about disrupted FinCEN systems was still posted on the Bank Secrecy Act e-filing site as of Dec. 8.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/"
+        }
+      ]
+    },
+    {
+      "id": "dow-cyber-jobs-2026-12-08",
+      "subsection": "trends",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "Pentagon CIO's office says about 24,000 military and civilian cyber jobs are vacant",
+      "summary": "Federal News Network reported Dec. 8 that the Defense Department CIO's Workforce Innovation Directorate is using the War Data Platform to fill about 24,000 vacant military and civilian cyber jobs, about 13 percent of authorized billets, spread evenly across the department. Alfredo Rodriguez, the deputy director, said the cyber workforce is about 233,000 troops, civilians, and contractors, that contractors are 30 percent of it, and that the Deferred Resignation Program shrank the department-wide cyber workforce by about 10 percent, though Federal News Network said it is unclear whether that figure is civilians alone. He said more than half of cyber personnel work in information technology, 5 percent in offensive and defensive operations, and 2 percent in data and artificial intelligence, and that average Defense Department cyber pay is about $93,000 compared with an industry average of about $150,900. Rodriguez said a skills assessment is in pilot, that the hiring goal is a firm offer in 30 days or less, and that reports should cover nearly 90 percent of the defense cyber workforce by February.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagon-turns-to-data-to-fill-24000-vacant-cyber-jobs/"
+        }
+      ]
+    },
     {
       "id": "kev-exchange-2026-12-07",
       "subsection": "kev",

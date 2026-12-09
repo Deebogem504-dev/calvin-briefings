@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: Army Europe and Africa reported Dec. 7 that Lt. Gen. Curtis Taylor closed LANDEURO on Dec. 4 by saying landpower is a formation, not a platform, and that fight-tonight priorities are interoperable networks, counter-drone protection at every echelon, and munitions. DVIDS dated Dec. 4 a November autonomous Black Hawk flight at Redstone; that item is on the tech page. Army.mil's Dec. 7 reflag of two JBLM Stryker brigades under the 7th Infantry Division was opened and not filed because leadership is at its cap. No new NETCOM or Army CIO release dated Dec. 8 was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. New: Breaking Defense reported Dec. 8 that the Army C5ISR Center field-tested Aided Target Recognition with CENTCOM units, on tactical edge computers, and is handing drone tracks to the Tactical Assault Kit and Next Generation Command and Control. No new NETCOM or Army CIO release dated Dec. 9 was opened. Army.mil's Dec. 7 reflag of two JBLM Stryker brigades remains unfiled because leadership is at its cap. A secondary writeup of an M88A2 award was not filed because the dollar figures did not match and no Army.mil or war.gov notice for a Dec. 8 award was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "leadership",
@@ -155,6 +155,20 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/printable/580468"
+        }
+      ]
+    },
+    {
+      "id": "aitr-centcom-2026-12-08",
+      "subsection": "network",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "C5ISR Center says CENTCOM units tested edge AI that hands drone tracks to TAK and NGC2",
+      "summary": "Breaking Defense reported Dec. 8 that Army C5ISR Center officials said U.S. forces in the Middle East field-tested Aided Target Recognition, an edge-computer aid for shooting down small drones. Joshua Moore, the center's assistant manager for mission equipment, said the 2026 prototypes processed feeds from multiple types of unmanned aircraft for CENTCOM units and that soldier feedback was positive. Engineer Nolan White said even master gunners struggled to track incoming drones without the aid, and that the center is connecting detections to the Tactical Assault Kit and Next Generation Command and Control so a unit can hand off a track it cannot defeat itself. Senior scientific-technical manager Jason Miller said the models run on small, low-power devices added to existing optical and infrared sensors, not as a replacement for longer-range radar, and the Army declined to identify the units, dates, or threats.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/"
         }
       ]
     },

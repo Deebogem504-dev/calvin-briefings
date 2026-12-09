@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "title": "December 8, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 7",
+      "headline": "CISA: exploited Exchange webmail flaw is due Dec. 10",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 7",
+      "headline": "Army offers nine posts for private power plants and data centers",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 4–7",
+      "headline": "Taylor: landpower is a formation, and counter-drone is every echelon's job",
+      "sources": [
+        {
+          "name": "U.S. Army Europe and Africa",
+          "url": "https://www.europeafrica.army.mil/ArticleViewPressRelease/Article/4669774/news-the-future-of-landpower-is-not-a-platform-lt-gen-taylor-closes-landeuro-wi/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 7",
+      "headline": "OpenAI, Nvidia, Microsoft, and Notion back shared agent context",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "name": "Interoperable Context",
+          "url": "https://interoperable-context.org/en/letter"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 8",
+      "headline": "Axios: House eyes a March 19 stopgap while the Senate wants a bigger package",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats"
+        }
+      ]
+    },
+    {
+      "label": "TECH",
+      "dateLabel": "Dec 4",
+      "headline": "DVIDS: an autonomous Black Hawk flew a two-hour mission from 50 miles away",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/580873/army-showcases-self-navigating-black-hawk-helicopter"
+        }
+      ]
+    }
+  ]
+}

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: Federal News Network reported Dec. 7 that the Army is offering land at nine installations for private power plants, with a preference for projects that also include data centers. No separate Department of War data-center contract award dated Dec. 8 was opened.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. New: Tom's Hardware reported Dec. 8, citing Andreessen Horowitz, that active and under-construction U.S. data-center projects could take capacity above 100 gigawatts by 2028. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 9 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -39,6 +39,20 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+        }
+      ]
+    },
+    {
+      "id": "dc-capacity-2026-12-08",
+      "subsection": "capacity",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "Tom's Hardware: announced U.S. data-center projects could top 100 gigawatts by 2028",
+      "summary": "Tom's Hardware reported Dec. 8, citing Andreessen Horowitz's Charts of the Week, that active and under-construction U.S. data-center projects could take capacity above 100 gigawatts by 2028, which it described as at least a doubling. Tom's Hardware said including projects that could be delayed by moratoriums, supply-chain shortages, or grid connections could raise that figure to 150 gigawatts, and that proposed and scheduled projects with no delays would quadruple capacity to more than 200 gigawatts. It said more than 300 local bans and moratoriums have affected only three U.S. projects, holding up 2.3 gigawatts, against 38 gigawatts expected to come online next year. It said the Dodge Momentum Index rose 25.8 percent year over year, a jump it attributed primarily to data centers.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
         }
       ]
     },

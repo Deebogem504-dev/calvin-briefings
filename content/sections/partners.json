@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: Tom's Hardware reported Dec. 7, citing Bloomberg, that an investor sued Nvidia's board over Jensen Huang's reinstatement, and that Intel lists a Hyper-Threading erratum as No Fix, including on several Xeon lines. The Nov. 30 Fleet Intelligence item and the Nov. 30 Vera Rubin day-zero item were dropped to stay inside the section cap. Red Hat's Dec. 7 blog on single-node OpenShift hubs was opened and not filed; it is not a press release, a government deal, or an Army agreement. No new Red Hat deal with the Army or the Department of War was found. F5 and VMware were quiet. No new Dell, Microsoft, Palo Alto, AWS, or Google Cloud announcement dated Dec. 7–8 was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-09",
+  "covers": "Dec 1–9, 2026",
+  "readFirst": "Covers Dec. 1–9. New: Red Hat said Dec. 8 that Red Hat AI 3.6 adds isolated agent execution and is expected to be generally available later this month. The Nov. 30 MeriTalk item on the Army manpower office's OpenShift move was dropped so the section stays at 12. Red Hat's Dec. 8 Sweden AI Factory press release was opened and not filed; it is a European supercomputing deal, not an Army or Department of War agreement. No new Red Hat deal with the Army or the Department of War was found. F5 and VMware were quiet. No new Dell, Microsoft, Palo Alto, AWS, or Google Cloud announcement dated Dec. 8–9 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -131,6 +131,20 @@
       ]
     },
     {
+      "id": "redhat-ai36-2026-12-08",
+      "subsection": "other",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "Red Hat AI 3.6 puts agents in isolated sandboxes and is due later this month",
+      "summary": "Red Hat said Dec. 8 that Red Hat AI 3.6 extends its enterprise AI platform with OpenShell, a technology preview that runs existing agent frameworks inside isolated execution environments, and that MCP Gateway is generally available to screen tool traffic and validate access. Red Hat said batch inference and prefill-decode disaggregation are generally available through llm-d, including on OpenShift with NVIDIA over InfiniBand, and that a technology preview can publish models across a fleet of OpenShift clusters under a common endpoint. Red Hat said the release is expected to be generally available later this month and that the capabilities are also available in the Red Hat AI Factory with NVIDIA, with day-zero support for NVIDIA Vera Rubin and ConnectX-9. Joe Fernandes, vice president and general manager of Red Hat's AI business unit, said the release is meant to give teams isolated sandboxes, identity delegation, and guardrails without a proprietary stack.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+        }
+      ]
+    },
+    {
       "id": "redhat-forrester-2026-12-02",
       "subsection": "other",
       "date": "2026-12-02",
@@ -155,20 +169,6 @@
         {
           "name": "Red Hat",
           "url": "https://www.redhat.com/en/about/press-releases/red-hat-accelerates-cloud-security-lightwell-network-aws-marketplace"
-        }
-      ]
-    },
-    {
-      "id": "oema-openshift-2026-11-30",
-      "subsection": "other",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Army manpower office says OpenShift automated 90 percent of routine IT work",
-      "summary": "MeriTalk reported Nov. 30 that Luke Gallagher, technical director of the Army Office of Economic and Manpower Analysis, said Oct. 28 at the Red Hat Government Symposium that the office automated 90 percent of its routine IT operations after moving virtual machines onto Red Hat OpenShift. Gallagher said the team kept its existing virtual machines while adding a path for containerized, cloud-native applications, and that an automated workflow could produce a Security Technical Implementation Guide-compliant virtual machine in about an hour. He said the team had no prior OpenShift or Kubernetes experience and that Red Hat Learning Subscription gave engineers a shared baseline. Gallagher said the team adapted AutoShift configuration files and cut the time to deploy GitLab, Vault, and Keycloak from nine months to three.",
-      "sources": [
-        {
-          "name": "MeriTalk",
-          "url": "https://www.meritalk.com/articles/army-workforce-analysis-office-automates-90-of-routine-it-operations/"
         }
       ]
     },

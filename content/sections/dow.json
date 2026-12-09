@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. No new Secretary of War release dated Dec. 8 was opened. The Dec. 7 war.gov contract list was opened and contained no Army enterprise-software award. No new Golden Dome contract or live-fire detail beyond the Dec. 5 remarks was opened. No public Project Agincourt implementation guidance was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. Federal News Network's Dec. 7 story on Army land for power and data centers is on the data center page.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. New: The Department of War said Dec. 8 that the NATO Sea Sparrow Program Office live-fired an Evolved Sea Sparrow from the Adaptable Deck Launcher at China Lake. The compromise fiscal 2027 defense policy bill, which does not codify a Department of War rename and would establish Autonomous Warfare Combatant Command, is on the budget page. No new Secretary of War release dated Dec. 9 was opened. No new Golden Dome contract was opened. No public Project Agincourt implementation guidance beyond that bill was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "adl-essm-2026-12-08",
+      "subsection": "acquisition",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "War Department says a new deck launcher fired an Evolved Sea Sparrow at China Lake",
+      "summary": "The Department of War said Dec. 8 that the NATO Sea Sparrow Program Office completed live-fire tests of the Adaptable Deck Launcher at Naval Air Weapons Station China Lake, including a RIM-162 Evolved Sea Sparrow Missile launch pictured on July 15 and a separate restrained firing. Capt. John Bowman, Portfolio Acquisition Executive Munitions program manager, said the launcher is intended to double Evolved Sea Sparrow magazine capacity while using proven launching-system technology. The department said the deck-mounted system will replace the MK-29 Guided Missile Launching System on aircraft carriers and amphibious assault ships and will use MK-41 Vertical Launching System electronics and logistics. The test team is still analyzing data before shipboard installation.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
+        }
+      ]
+    },
     {
       "id": "golden-dome-livefire-2026-12-05",
       "subsection": "goldendome",

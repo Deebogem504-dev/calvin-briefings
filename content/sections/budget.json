@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-08",
-  "covers": "Dec 3–8, 2026",
-  "readFirst": "Covers Dec. 3–8. New: Axios reported Dec. 8 that the Senate is pursuing a broad year-end package while House Republican leaders are preparing a narrower stopgap through March 19, with military construction and veterans funding through Sept. 30. No bill text was released. The Dec. 1 Iran-amendment item was dropped so the appropriations subsection stays at four; the Iran restriction is still in the Dec. 7 and Dec. 8 items. The NDAA subsection is empty because no authorization text was released.",
+  "compiled": "2026-12-09",
+  "covers": "Dec 5–9, 2026",
+  "readFirst": "Covers Dec. 5–9. New: GovConWire reported Dec. 9 that House appropriators released a stopgap through March 19 with a $2 billion increase for Department of War cybersecurity and artificial intelligence and up to $568 million in apportionment flexibility for the Army's Maven Smart System, with a House vote planned for Wednesday. Breaking Defense reported Dec. 8 that the compromise fiscal 2027 defense policy bill keeps a $1.14 trillion base topline, does not codify a Department of War rename, and does not restrict Iran operations. The Dec. 3 stopgap-timing item was dropped because the House text is now out. No new Army or Department of War enterprise agreement was found.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,38 @@
     }
   ],
   "items": [
+    {
+      "id": "house-cr-2026-12-09",
+      "subsection": "approps",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "GovConWire: the House stopgap adds $2 billion for War Department cyber and AI, and a Maven anomaly",
+      "summary": "GovConWire reported Dec. 9 that House appropriators released a stopgap Tuesday that would fund most agencies, including defense, through March 19, and fund military construction, veterans affairs, and the legislative branch through Sept. 30. The bill adds $2 billion for Department of War cybersecurity and artificial intelligence, and it would give the Army's Maven Smart System up to $568 million in apportionment flexibility so the program can avoid a contract renegotiation. GovConWire also reported up to $1.1 billion for the Long Range Anti-Ship Missile, $967 million for the extended-range Joint Air-to-Surface Standoff Missile, and about $22 billion to keep Virginia-class, Columbia-class, and Ford-class shipbuilding on schedule. Speaker Mike Johnson said the House will vote Wednesday, before funding expires at midnight Friday, while Rep. Rosa DeLauro said Democrats defeated a Republican effort to attach more than $235 billion in defense spending.",
+      "sources": [
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-fy27-2026-12-09",
+      "subsection": "ndaa",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 8–9",
+      "headline": "Compromise defense bill drops a statutory Department of War rename and stands up AUTOWARCOM",
+      "summary": "Breaking Defense reported Dec. 8 that the House Armed Services Committee released a roughly 4,100-page fiscal 2027 defense policy bill that retains the Pentagon's $1.14 trillion base topline, requires a report on Iran war costs, and rolls back efforts to rename the department the Department of War. Stars and Stripes reported the compromise text does not change the name and does not stop the administration from using it. The bill does not restrict Iran operations, and ranking member Adam Smith said he will not vote for the $1.141 trillion bill unless that limit is added to the authorization or to a package that includes it. Breaking Defense said the bill establishes Autonomous Warfare Combatant Command, gives multiyear authority for counter-drone interceptors and the Integrated Battle Command System, and authorizes $39 billion for munitions, $4 billion for wheeled and tracked vehicles, and additional Black Hawk and Chinook helicopters.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+        },
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-09/war-department-name-change-ndaa-23708260.html"
+        }
+      ]
+    },
     {
       "id": "cr-split-2026-12-08",
       "subsection": "approps",
@@ -67,20 +99,6 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
-        }
-      ]
-    },
-    {
-      "id": "cr-package-2026-12-03",
-      "subsection": "approps",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Thune wants stopgap text this weekend, and the defense bill may ride along",
-      "summary": "Roll Call reported Dec. 3 that Senate Majority Leader John Thune called the effort to beat the Dec. 11 funding deadline a work in progress and said text would have to be out this weekend to set up votes. Roll Call said lawmakers are weighing a narrow stopgap, likely until March, against a larger package that could include supplemental Pentagon spending, the fiscal 2027 defense authorization bill, and a farm bill. Sen. Tim Kaine said Republicans had not formally counteroffered on Democratic language to block funding for offensive operations against Iran, and Roll Call said Republicans appeared open while drawing a line against interfering with the naval blockade of Iranian ports. House Armed Services Chairman Mike Rogers said that aside from the Iran language and pairing with a spending bill, the defense issues in the fiscal 2027 authorization bill are settled, and that he and Rep. Adam Smith aim to unveil it next week.",
-      "sources": [
-        {
-          "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up"
         }
       ]
     },

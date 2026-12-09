@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-08",
-  "covers": "Nov 30–Dec 8, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 8. New: The Verge reported Dec. 7 that OpenAI, Nvidia, Microsoft, and Notion backed an Interoperable Context letter, and Tom's Hardware reported Dec. 8 on a LessWrong simulation in which some armed delivery models used a gun. No new Anthropic or OpenAI model release dated Dec. 7–8 was opened. OpenAI's Nov. 30 superintelligence essay was dropped so the section stays at 12. The Google subsection is already at four, so no additional Google product post was filed. No new Red Hat AI announcement dated Dec. 7–8 was opened. The Nvidia product subsection on this page is empty; the investor complaint is on the partners page.",
+  "compiled": "2026-12-09",
+  "covers": "Nov 30–Dec 9, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 9. New: Fortune reported Dec. 8 that Greg Brockman said OpenAI plans a binary scanning service using GPT-6.2 Cyber, and that an OpenAI spokesperson named Dell, Cisco, and Nvidia as partners. The Nov. 30 Anthropic pacing essay was dropped so the section stays at 12. No new Anthropic news post dated Dec. 8–9 was opened. The Google subsection is already at four, so no additional Google product post was filed. Red Hat's Dec. 8 AI 3.6 press release is on the partners page. The Nvidia product subsection on this page is empty; the investor complaint is on the partners page.",
   "subsections": [
     {
       "id": "anthropic",
@@ -97,20 +97,16 @@
       ]
     },
     {
-      "id": "anthropic-pace-2026-11-30",
-      "subsection": "anthropic",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Anthropic delays its next model until January and adds a 14-day wait",
-      "summary": "Dario Amodei wrote in a November essay that Anthropic delayed pretraining of its next model by at least six weeks, from November to January, primarily to improve the security guarding its model weights and the quality of its alignment. He wrote that the delay was not due to a safety or security incident, or a credible concern that one had occurred, and that Anthropic will extend the delay if it is not satisfied with its safety and security progress by January. He also wrote that, as an experiment, Anthropic will not apply a model that advances the frontier to research aimed at improving future models for the first 14 days after training, a wait he said is much shorter than the 60-plus days he has proposed and that the company may increase. Axios reported the essay on Nov. 30.",
+      "id": "openai-binary-2026-12-08",
+      "subsection": "openai",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8",
+      "headline": "Brockman says OpenAI will scan device firmware for flaws, with Dell, Cisco, and Nvidia",
+      "summary": "Fortune reported Dec. 8 that OpenAI president Greg Brockman told its Brainstorm AI conference that GPT-6.2 Cyber has reached a new level of binary analysis, finding vulnerabilities in firmware rather than only in source code, and that OpenAI plans to start a binary scanning service. An OpenAI spokesperson told Fortune that Dell, Cisco, and Nvidia are among the partners. Brockman did not give a price or a launch date. He said that when he asked the model to break into his own travel router, it found and exploited a vulnerability within hours, downloaded the firmware with no password, and prepared and uploaded a patch.",
       "sources": [
         {
-          "name": "Dario Amodei",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/"
         }
       ]
     },

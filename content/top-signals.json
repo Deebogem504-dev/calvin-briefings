@@ -1,6 +1,14 @@
 {
   "signals": [
     {
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 9",
+      "headline": "House stopgap adds $2 billion for War Department cyber and AI, plus a Maven anomaly",
+      "item": "house-cr-2026-12-09",
+      "href": "budget.html#approps"
+    },
+    {
       "section": "cyber",
       "label": "CYBER",
       "dateLabel": "Dec 7",
@@ -9,44 +17,36 @@
       "href": "cyber.html#kev"
     },
     {
-      "section": "datacenter",
-      "label": "DC/NET",
-      "dateLabel": "Dec 7",
-      "headline": "Army offers nine posts for private power plants and data centers",
-      "item": "army-land-dc-2026-12-07",
-      "href": "datacenter.html#capacity"
-    },
-    {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 4–7",
-      "headline": "Taylor: landpower is a formation, and counter-drone is every echelon's job",
-      "item": "taylor-landeuro-2026-12-07",
-      "href": "army.html#leadership"
+      "dateLabel": "Dec 8",
+      "headline": "CENTCOM units tested edge AI that hands drone tracks to TAK and NGC2",
+      "item": "aitr-centcom-2026-12-08",
+      "href": "army.html#network"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 7",
-      "headline": "OpenAI, Nvidia, Microsoft, and Notion back shared agent context",
-      "item": "interoperable-context-2026-12-07",
-      "href": "ai.html#policy"
-    },
-    {
-      "section": "budget",
-      "label": "BUDGET",
       "dateLabel": "Dec 8",
-      "headline": "Axios: House eyes a March 19 stopgap while the Senate wants a bigger package",
-      "item": "cr-split-2026-12-08",
-      "href": "budget.html#approps"
+      "headline": "OpenAI plans a firmware scanner, with Dell, Cisco, and Nvidia",
+      "item": "openai-binary-2026-12-08",
+      "href": "ai.html#openai"
     },
     {
-      "section": "tech",
-      "label": "TECH",
-      "dateLabel": "Dec 4",
-      "headline": "DVIDS: an autonomous Black Hawk flew a two-hour mission from 50 miles away",
-      "item": "ruc60-blackhawk-2026-12-04",
-      "href": "tech.html#autonomy"
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 8",
+      "headline": "Red Hat AI 3.6 sandboxes agents and is due later this month",
+      "item": "redhat-ai36-2026-12-08",
+      "href": "partners.html#other"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 8",
+      "headline": "A new deck launcher fired an Evolved Sea Sparrow at China Lake",
+      "item": "adl-essm-2026-12-08",
+      "href": "dow.html#acquisition"
     }
   ]
 }
