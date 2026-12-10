@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-09",
-  "covers": "Nov 30–Dec 9, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 9. New: Federal News Network reported Dec. 8 that the State Department confirmed a breach of its unclassified SHIFTS payment system, and that the Pentagon CIO's office is using workforce data against about 24,000 vacant cyber jobs. CISA's Dec. 7 Exchange webmail flaw remains the patching priority, due Dec. 10. No CISA Known Exploited Vulnerabilities alert dated Dec. 8 or Dec. 9 was opened. No new Army network incident was opened.",
+  "compiled": "2026-12-10",
+  "covers": "Nov 30–Dec 10, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 10. New: CISA on Dec. 9 added six exploited vulnerabilities, including unauthenticated flaws in Cisco Secure Email Gateway, F5 BIG-IP APM, and the .NET Framework, due Dec. 12. Federal News Network reported Dec. 9 that Cybersec Investments sued over the Pentagon's pause on CMMC third-party assessments. The Dec. 7 Exchange webmail flaw is still the shortest deadline, due Dec. 10. No CISA Known Exploited Vulnerabilities alert dated Dec. 10 was opened. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,38 @@
     }
   ],
   "items": [
+    {
+      "id": "kev-six-2026-12-09",
+      "subsection": "kev",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "CISA adds six exploited flaws, including Cisco email, F5 BIG-IP, and .NET",
+      "summary": "CISA said Dec. 9 that it added six vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog sets a Dec. 12, 2026, due date for CVE-2026-131530 in Cisco Secure Email Gateway, CVE-2026-145717 in F5 BIG-IP Access Policy Manager, CVE-2026-142748 in Microsoft .NET Framework, and CVE-2026-52910 in the Linux kernel, and a Dec. 23 due date for CVE-2026-144435 in F5 AI Guardrails and Red Team and for CVE-2026-23871 in WhatsApp. The catalog says an unauthenticated attacker can reach root-level command execution on the Cisco gateway through crafted SMTP headers, can execute code in the BIG-IP traffic microkernel when a virtual-desktop profile is configured, and can execute code on an affected ASP.NET application through a crafted request path. CISA said Binding Operational Directive 26-04 requires federal civilian agencies to prioritize cataloged flaws on publicly exposed assets that grant total control after exploitation.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "id": "cmmc-lawsuit-2026-12-09",
+      "subsection": "trends",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "A CMMC assessor sues to stop the Pentagon's pause on third-party audits",
+      "summary": "Federal News Network reported Dec. 9 that Cybersec Investments, a CMMC Third Party Assessment Organization, sued the Defense Department in the U.S. District Court for the Eastern District of Virginia over the suspension of CMMC phase-two third-party assessments. The complaint alleges the suspension violates the Administrative Procedure Act and asks the court to prohibit the department from continuing to enforce it. Managing partner Fernando Machado said the firm is not seeking monetary damages and wants the program restored, and that the complaint puts lost revenue at $726,000 from 15 cancelled assessments. Federal News Network said DoD CIO Kirsten Davies directed the suspension in July for a review that was supposed to last 60 days, that the phase-two requirements had been set to take effect Nov. 10, and that the department declined to comment.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
+        }
+      ]
+    },
     {
       "id": "shifts-breach-2026-12-08",
       "subsection": "incidents",

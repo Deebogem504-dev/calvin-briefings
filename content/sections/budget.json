@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-09",
-  "covers": "Dec 5–9, 2026",
-  "readFirst": "Covers Dec. 5–9. New: GovConWire reported Dec. 9 that House appropriators released a stopgap through March 19 with a $2 billion increase for Department of War cybersecurity and artificial intelligence and up to $568 million in apportionment flexibility for the Army's Maven Smart System, with a House vote planned for Wednesday. Breaking Defense reported Dec. 8 that the compromise fiscal 2027 defense policy bill keeps a $1.14 trillion base topline, does not codify a Department of War rename, and does not restrict Iran operations. The Dec. 3 stopgap-timing item was dropped because the House text is now out. No new Army or Department of War enterprise agreement was found.",
+  "compiled": "2026-12-10",
+  "covers": "Dec 5–10, 2026",
+  "readFirst": "Covers Dec. 5–10. New: The House on Dec. 9 passed the stopgap 344-74. Breaking Defense said it would extend funding through March 19 if the Senate agrees, with the same defense anomalies as Tuesday's text, including $2 billion for Defense Department cybersecurity and artificial intelligence and $568 million for the Army's Maven Smart System, and that the Senate canceled a vote on a broader package. Funding expires Dec. 11. The Dec. 7 and Dec. 8 items that described an unfinished stopgap were dropped because the House has now passed a bill. No new Army or Department of War enterprise agreement was found.",
   "subsections": [
     {
       "id": "approps",
@@ -29,12 +29,16 @@
       "subsection": "approps",
       "date": "2026-12-09",
       "dateLabel": "Dec 9",
-      "headline": "GovConWire: the House stopgap adds $2 billion for War Department cyber and AI, and a Maven anomaly",
-      "summary": "GovConWire reported Dec. 9 that House appropriators released a stopgap Tuesday that would fund most agencies, including defense, through March 19, and fund military construction, veterans affairs, and the legislative branch through Sept. 30. The bill adds $2 billion for Department of War cybersecurity and artificial intelligence, and it would give the Army's Maven Smart System up to $568 million in apportionment flexibility so the program can avoid a contract renegotiation. GovConWire also reported up to $1.1 billion for the Long Range Anti-Ship Missile, $967 million for the extended-range Joint Air-to-Surface Standoff Missile, and about $22 billion to keep Virginia-class, Columbia-class, and Ford-class shipbuilding on schedule. Speaker Mike Johnson said the House will vote Wednesday, before funding expires at midnight Friday, while Rep. Rosa DeLauro said Democrats defeated a Republican effort to attach more than $235 billion in defense spending.",
+      "headline": "House passes the March 19 stopgap 344-74, and the Senate has not",
+      "summary": "The House Appropriations Committee said Dec. 9 that the House passed the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, by 344 to 74, extending funding through March 19, 2027, and including full-year Military Construction and Veterans Affairs and Legislative Branch bills. Breaking Defense said the vote would extend federal spending until March 19 if the Senate passes it, and that government funding expires Dec. 11. Breaking Defense said Senate leaders canceled a procedural vote on a broader package that would tie a continuing resolution to the defense policy bill and other measures, and that the Senate text carries the same defense anomalies: about $22 billion for Virginia-class, Columbia-class, and Ford-class shipbuilding, $2 billion for Defense Department artificial intelligence and cybersecurity, $1.1 billion for the Long Range Anti-Ship Missile, $967 million for the extended-range Joint Air-to-Surface Standoff Missile, $568 million for the Army's Maven Smart System, and $300 million for Air Force classified programs. Breaking Defense said neither version includes requested anomalies for the Trump-class battleship or Golden Dome, and that the Senate version does not extend the Defense Production Act.",
       "sources": [
         {
-          "name": "GovConWire",
-          "url": "https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai"
+          "name": "House Appropriations Committee",
+          "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
         }
       ]
     },
@@ -43,8 +47,8 @@
       "subsection": "ndaa",
       "date": "2026-12-09",
       "dateLabel": "Dec 8–9",
-      "headline": "Compromise defense bill drops a statutory Department of War rename and stands up AUTOWARCOM",
-      "summary": "Breaking Defense reported Dec. 8 that the House Armed Services Committee released a roughly 4,100-page fiscal 2027 defense policy bill that retains the Pentagon's $1.14 trillion base topline, requires a report on Iran war costs, and rolls back efforts to rename the department the Department of War. Stars and Stripes reported the compromise text does not change the name and does not stop the administration from using it. The bill does not restrict Iran operations, and ranking member Adam Smith said he will not vote for the $1.141 trillion bill unless that limit is added to the authorization or to a package that includes it. Breaking Defense said the bill establishes Autonomous Warfare Combatant Command, gives multiyear authority for counter-drone interceptors and the Integrated Battle Command System, and authorizes $39 billion for munitions, $4 billion for wheeled and tracked vehicles, and additional Black Hawk and Chinook helicopters.",
+      "headline": "Defense policy texts drop a War rename, then the House and Senate split",
+      "summary": "Breaking Defense reported Dec. 8 that the House Armed Services Committee released a roughly 4,100-page fiscal 2027 defense policy bill that retains the Pentagon's $1.14 trillion base topline, rolls back a Department of War rename, does not restrict Iran operations, and establishes Autonomous Warfare Combatant Command. Stars and Stripes reported that the House text and a shorter Senate version both omit a statutory name change and do not stop the administration from using the name. Ranking member Adam Smith said he will not vote for the $1.141 trillion bill unless an Iran limit is added to the authorization or to a package that includes it. Breaking Defense reported Dec. 9 that the chambers are now advancing separate bills: Smith said armed-services leaders had an agreement, then House Republican leadership added items and the Senate filed an entirely different bill, and Chairman Mike Rogers said almost half of the House bill's 4,100 pages were outside the armed services committees' jurisdiction.",
       "sources": [
         {
           "name": "Breaking Defense",
@@ -53,34 +57,10 @@
         {
           "name": "Stars and Stripes",
           "url": "https://www.stripes.com/theaters/us/2026-12-09/war-department-name-change-ndaa-23708260.html"
-        }
-      ]
-    },
-    {
-      "id": "cr-split-2026-12-08",
-      "subsection": "approps",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "Axios: the Senate wants a broad package, and the House is preparing a March 19 stopgap",
-      "summary": "Axios reported Dec. 8 that Congress is trying to avert a shutdown Friday, and that Senate leaders want a year-end package expected to include the annual defense policy bill, the farm bill, and additional Pentagon funding on a government funding extension. Axios said House Republican leaders are preparing a narrower plan that would fund the government through March 19 and fund military construction and veterans programs only through Sept. 30. Axios said the Senate has not released text, that senators are negotiating extra Pentagon funding in exchange for limits on money for offensive operations against Iran, and that House Majority Leader Steve Scalise told USA Today he is not supportive of tying the president's hands on Iran.",
-      "sources": [
+        },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats"
-        }
-      ]
-    },
-    {
-      "id": "cr-status-2026-12-07",
-      "subsection": "approps",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7",
-      "headline": "Prospect: stopgap text is still not concrete, and a clean fallback is being readied",
-      "summary": "The American Prospect reported Dec. 7 that an emerging deal would continue agency funding through around March and could attach the defense authorization bill, semiconductor export controls, a farm bill, a Foreign Intelligence Surveillance Act extension, and restrictions on offensive operations in Iran. It said leaders are readying a clean continuing resolution as a fallback and that there could be a one-week stopgap, and that members have made positive noises but nothing is concrete yet. It said the initial amendment from Sens. Tim Kaine and Tammy Duckworth would also cover the naval blockade of the Strait of Hormuz, which it said President Trump is unlikely to accept. It said farm-bill negotiators reached agreement Sunday night, including country-of-origin labeling for beef.",
-      "sources": [
-        {
-          "name": "The American Prospect",
-          "url": "https://prospect.org/2026/12/07/one-big-not-so-beautiful-bill-congress/"
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
         }
       ]
     },

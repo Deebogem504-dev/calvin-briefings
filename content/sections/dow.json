@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-09",
-  "covers": "Nov 30–Dec 9, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 9. New: The Department of War said Dec. 8 that the NATO Sea Sparrow Program Office live-fired an Evolved Sea Sparrow from the Adaptable Deck Launcher at China Lake. The compromise fiscal 2027 defense policy bill, which does not codify a Department of War rename and would establish Autonomous Warfare Combatant Command, is on the budget page. No new Secretary of War release dated Dec. 9 was opened. No new Golden Dome contract was opened. No public Project Agincourt implementation guidance beyond that bill was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-10",
+  "covers": "Nov 30–Dec 10, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 10. New: The Department of War reported Dec. 9 that Deputy Secretary Stephen A. Feinberg released an economic analysis of the fiscal 2027 military budget request and said Congress will either fund national defense or pay later for weakness. The same day's contracts release also set a $16.1 billion Air Force ceiling for advanced propulsion work; it was not filed because the acquisition subsection is already at four and it is not an enterprise software agreement. No new Secretary of War release dated Dec. 10 was opened. No new Golden Dome contract was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "feinberg-budget-2026-12-09",
+      "subsection": "secwar",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "Feinberg says Congress will fund the 2027 request or pay later for weakness",
+      "summary": "The Department of War reported Dec. 9 that Deputy Secretary of War Stephen A. Feinberg had released an economic analysis of President Donald J. Trump's fiscal 2027 military budget request. Feinberg said the choice is to fully fund national defense or pay later for military and economic weakness, and the department said the report finds no material impact on inflation. The department said defense spending has fallen from 8.6 percent of gross domestic product in 1968 to 2.6 percent, and that Feinberg described a proposed one-time $1.5 trillion investment as a 42 percent increase over current funding. Feinberg said China now spends nearly $1 trillion a year in equivalent defense dollars.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+        }
+      ]
+    },
     {
       "id": "adl-essm-2026-12-08",
       "subsection": "acquisition",

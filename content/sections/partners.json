@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-09",
-  "covers": "Dec 1–9, 2026",
-  "readFirst": "Covers Dec. 1–9. New: Red Hat said Dec. 8 that Red Hat AI 3.6 adds isolated agent execution and is expected to be generally available later this month. The Nov. 30 MeriTalk item on the Army manpower office's OpenShift move was dropped so the section stays at 12. Red Hat's Dec. 8 Sweden AI Factory press release was opened and not filed; it is a European supercomputing deal, not an Army or Department of War agreement. No new Red Hat deal with the Army or the Department of War was found. F5 and VMware were quiet. No new Dell, Microsoft, Palo Alto, AWS, or Google Cloud announcement dated Dec. 8–9 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-10",
+  "covers": "Dec 1–10, 2026",
+  "readFirst": "Covers Dec. 1–10. No new Red Hat press release dated Dec. 9 or Dec. 10 was opened, and no new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item. Microsoft's Dec. 8 call for legal authority to halt a frontier-model release is on the AI page. CISA's Dec. 9 additions for Cisco Secure Email Gateway and F5 BIG-IP are on the cyber page. VMware was quiet. No new Dell, Palo Alto, AWS, or Google Cloud announcement dated Dec. 9–10 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",

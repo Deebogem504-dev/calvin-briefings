@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-09",
-  "covers": "Nov 30–Dec 9, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 9. New: Fortune reported Dec. 8 that Greg Brockman said OpenAI plans a binary scanning service using GPT-6.2 Cyber, and that an OpenAI spokesperson named Dell, Cisco, and Nvidia as partners. The Nov. 30 Anthropic pacing essay was dropped so the section stays at 12. No new Anthropic news post dated Dec. 8–9 was opened. The Google subsection is already at four, so no additional Google product post was filed. Red Hat's Dec. 8 AI 3.6 press release is on the partners page. The Nvidia product subsection on this page is empty; the investor complaint is on the partners page.",
+  "compiled": "2026-12-10",
+  "covers": "Nov 30–Dec 10, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 10. New: Microsoft president Brad Smith wrote Dec. 8 that AI is veering off course, that the sector will not save itself, and that government should be able to halt a frontier-model release. Tom's Hardware reported the post on Dec. 9. No new Anthropic news post dated Dec. 9–10 was opened. No new OpenAI product post dated Dec. 9–10 was opened. The Dec. 1 Antigravity literature-tools item was dropped so the section stays at 12. Red Hat had no press release dated Dec. 9 or Dec. 10; the Dec. 8 AI 3.6 item remains on the partners page. The Nvidia product subsection on this page is empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -181,16 +181,20 @@
       ]
     },
     {
-      "id": "antigravity-lit-2026-12-01",
-      "subsection": "google",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "DeepMind adds literature tools that check citations and extract paper data",
-      "summary": "Google DeepMind said Dec. 1 that Antigravity's Scientific Literature plugin now includes a Dataset Curator and a Citation Checker. DeepMind said the curator extracts quantitative and qualitative data from PDFs, figures, and supplementary files and links each point back to the paper. DeepMind said the checker verifies bibliography entries against authoritative databases and whether the cited text supports each in-text claim. A Paper Finder skill retrieves open-access PDFs, XML, figures, and supplements while respecting rate limits.",
+      "id": "microsoft-ai-safety-2026-12-08",
+      "subsection": "policy",
+      "date": "2026-12-08",
+      "dateLabel": "Dec 8–9",
+      "headline": "Smith says the AI sector will not save itself and asks for a halt authority",
+      "summary": "Microsoft president Brad Smith wrote Dec. 8 that AI is veering off course and that the AI sector will not save itself. He asked Congress to pass AI safety legislation in the first half of 2027, including legal limits on the most dangerous capabilities and explicit legal authority for the government to halt and delay release of a frontier model deemed too dangerous. Smith said governments should expand risk-based Know Your Customer requirements for frontier-scale compute and high-risk model capabilities at cloud providers, and that Microsoft applies heightened controls for higher-risk capabilities on Microsoft Foundry. Tom's Hardware reported the post on Dec. 9.",
       "sources": [
         {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          "name": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute"
         }
       ]
     },

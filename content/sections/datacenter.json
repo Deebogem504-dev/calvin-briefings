@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-09",
-  "covers": "Nov 30–Dec 9, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 9. New: Tom's Hardware reported Dec. 8, citing Andreessen Horowitz, that active and under-construction U.S. data-center projects could take capacity above 100 gigawatts by 2028. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 9 was opened.",
+  "compiled": "2026-12-10",
+  "covers": "Nov 30–Dec 10, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 10. New: Tom's Hardware reported Dec. 9, citing TrendForce, that spot prices for 512Gb TLC NAND wafers fell 20.46 percent in the past week and that DDR5 16Gb spot prices fell 4.2 percent. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 9 or Dec. 10 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -53,6 +53,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
+        }
+      ]
+    },
+    {
+      "id": "nand-spot-2026-12-09",
+      "subsection": "storage",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "Tom's Hardware: TLC NAND spot prices fell 20.46 percent in a week",
+      "summary": "Tom's Hardware reported Dec. 9, citing TrendForce, that spot prices for 512Gb TLC NAND wafers fell 20.46 percent in the past week after peaking around $22. Tom's Hardware said TrendForce described inventory as excessively high and said distributors are selling stock to raise cash, and that TrendForce does not expect the NAND spot-price drop to stabilize soon. Tom's Hardware said retail SSD prices have not corrected yet. It also said TrendForce showed DDR5 16Gb spot prices down 4.2 percent this week, which TrendForce tied to year-end inventory checks rather than the sharper NAND sell-off.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
         }
       ]
     },

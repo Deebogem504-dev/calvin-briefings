@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-09",
-  "covers": "Nov 30–Dec 9, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 9. New: Breaking Defense reported Dec. 8 that the Army C5ISR Center field-tested Aided Target Recognition with CENTCOM units, on tactical edge computers, and is handing drone tracks to the Tactical Assault Kit and Next Generation Command and Control. No new NETCOM or Army CIO release dated Dec. 9 was opened. Army.mil's Dec. 7 reflag of two JBLM Stryker brigades remains unfiled because leadership is at its cap. A secondary writeup of an M88A2 award was not filed because the dollar figures did not match and no Army.mil or war.gov notice for a Dec. 8 award was opened. No new Army enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-10",
+  "covers": "Nov 30–Dec 10, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 10. New: The Department of War's Dec. 9 contracts release said Army Contracting Command at Aberdeen Proving Ground modified an L3Harris radio contract by $6.005 billion for foreign partners, and that Army Contracting Command at Detroit Arsenal awarded General Dynamics Land Systems a $5.354 billion contract for Abrams SEPv3 tanks. No new NETCOM or Army CIO release dated Dec. 10 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Nov. 30 CECOM low-code item and the Dec. 1 Security Assistance Command year-end sales item were dropped so the section stays at 12.",
   "subsections": [
     {
       "id": "leadership",
@@ -145,16 +145,30 @@
       ]
     },
     {
-      "id": "usasac-fms-2026-12-01",
+      "id": "l3harris-radios-2026-12-09",
       "subsection": "contracts",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Security Assistance Command closed fiscal 2026 with $39.3 billion in new sales",
-      "summary": "DVIDS reported Dec. 1 that Army Security Assistance Command closed fiscal 2026 with $39.3 billion in new foreign military sales and manages more than 6,000 cases worth about $333 billion for 133 countries and 11 agencies. The command said the June rollout of the Foreign Military Sales–Army Case Execution System replaced three legacy systems, connects more than 20 government data sources, and supports more than $200 billion in sales. On July 31 the Secretary of the Army assigned operational control of the command to the deputy assistant secretary for defense exports and cooperation for a one-year trial. New business was $15.9 billion in CENTCOM, $11.5 billion in EUCOM and AFRICOM, and $11.9 billion in PACOM, SOUTHCOM, and NORTHCOM.",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "Aberdeen awards L3Harris a $6.005 billion radio modification for foreign partners",
+      "summary": "The Department of War said Dec. 9 that L3Harris Global Communications Inc. of Rochester, New York, received a $6,005,000,000 modification (P00020) to contract W91CRB-21-D-5003 for radios, communications equipment, ancillary and spare parts, and related services for numerous foreign partners. The department said the modification brings the contract's cumulative face value to $9,800,000,000, that work locations and funding will be set with each order, and that the estimated completion date is June 9, 2031. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity.",
       "sources": [
         {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/printable/580468"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
+        }
+      ]
+    },
+    {
+      "id": "abrams-sepv3-2026-12-09",
+      "subsection": "contracts",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "Detroit Arsenal awards General Dynamics a $5.354 billion Abrams SEPv3 contract",
+      "summary": "The Department of War said Dec. 9 that General Dynamics Land Systems Inc. of Sterling Heights, Michigan, was awarded a $5,354,000,000 fixed-price-incentive, indefinite-delivery/indefinite-quantity contract for production of Abrams System Enhancement Package Version Three tanks. The department said one bid was solicited and one was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 8, 2036. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A021).",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
         }
       ]
     },
@@ -185,20 +199,5 @@
           "url": "https://www.army.mil/article/297172/v_corps_2nd_cavalry_regiment_enable_maneuver_convergence_through_project_flytrap"
         }
       ]
-    },
-    {
-      "id": "cecom-asic-appian-2026-11-30",
-      "subsection": "network",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "CECOM's software center says low-code work now takes days, on an IL5 Appian cloud",
-      "summary": "DVIDS reported Nov. 30 that Garrett Shoemaker, executive director of the Army Communications-Electronics Command's Army Software and Innovation Center, told an Appian Government 2026 panel in Tysons, Virginia, that low-code work that used to take months now takes a few days. He said the center's customer-relationship and workflow tools have cut manual data-entry errors, and that the Army Appian Defense Cloud, a private Impact Level 5 cloud for artificial-intelligence-powered low-code applications, moved to the center last summer with help from the Army CIO, ECMA, and Appian. Shoemaker also described the Army DevSecOps Platform, which the center manages so development teams can build, scan, accredit, and deploy code. He said the Army has dropped the long acquisition process for software programs and moved to continuous integration and continuous delivery.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/printable/580372"
-        }
-      ]
-    }
-  ]
+    }  ]
 }

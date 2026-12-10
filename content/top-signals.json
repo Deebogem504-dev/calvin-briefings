@@ -1,52 +1,52 @@
 {
   "signals": [
     {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 9",
+      "headline": "CISA adds six exploited flaws, including Cisco email, F5, and .NET",
+      "item": "kev-six-2026-12-09",
+      "href": "cyber.html#kev"
+    },
+    {
       "section": "budget",
       "label": "BUDGET",
       "dateLabel": "Dec 9",
-      "headline": "House stopgap adds $2 billion for War Department cyber and AI, plus a Maven anomaly",
+      "headline": "House passes the March 19 stopgap 344-74; the Senate has not",
       "item": "house-cr-2026-12-09",
       "href": "budget.html#approps"
     },
     {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 7",
-      "headline": "CISA: exploited Exchange webmail flaw is due Dec. 10",
-      "item": "kev-exchange-2026-12-07",
-      "href": "cyber.html#kev"
-    },
-    {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 8",
-      "headline": "CENTCOM units tested edge AI that hands drone tracks to TAK and NGC2",
-      "item": "aitr-centcom-2026-12-08",
-      "href": "army.html#network"
+      "dateLabel": "Dec 9",
+      "headline": "Aberdeen awards a $6 billion L3Harris radio modification",
+      "item": "l3harris-radios-2026-12-09",
+      "href": "army.html#contracts"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 9",
+      "headline": "Feinberg: fund the 2027 request or pay later for weakness",
+      "item": "feinberg-budget-2026-12-09",
+      "href": "dow.html#secwar"
     },
     {
       "section": "ai",
       "label": "AI",
       "dateLabel": "Dec 8",
-      "headline": "OpenAI plans a firmware scanner, with Dell, Cisco, and Nvidia",
-      "item": "openai-binary-2026-12-08",
-      "href": "ai.html#openai"
+      "headline": "Microsoft says the AI sector will not save itself",
+      "item": "microsoft-ai-safety-2026-12-08",
+      "href": "ai.html#policy"
     },
     {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 8",
-      "headline": "Red Hat AI 3.6 sandboxes agents and is due later this month",
-      "item": "redhat-ai36-2026-12-08",
-      "href": "partners.html#other"
-    },
-    {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 8",
-      "headline": "A new deck launcher fired an Evolved Sea Sparrow at China Lake",
-      "item": "adl-essm-2026-12-08",
-      "href": "dow.html#acquisition"
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 9",
+      "headline": "A CMMC assessor sues to restart Pentagon third-party audits",
+      "item": "cmmc-lawsuit-2026-12-09",
+      "href": "cyber.html#trends"
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "title": "December 9, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 9",
+      "headline": "House stopgap adds $2 billion for War Department cyber and AI, plus a Maven anomaly",
+      "sources": [
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 7",
+      "headline": "CISA: exploited Exchange webmail flaw is due Dec. 10",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 8",
+      "headline": "CENTCOM units tested edge AI that hands drone tracks to TAK and NGC2",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 8",
+      "headline": "OpenAI plans a firmware scanner, with Dell, Cisco, and Nvidia",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 8",
+      "headline": "Red Hat AI 3.6 sandboxes agents and is due later this month",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 8",
+      "headline": "A new deck launcher fired an Evolved Sea Sparrow at China Lake",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
+        }
+      ]
+    }
+  ]
+}

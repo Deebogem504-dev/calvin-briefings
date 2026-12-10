@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-09",
-  "covers": "Dec 1–9, 2026",
-  "readFirst": "Covers Dec. 1–9. No new quantum paper, autonomy flight, advanced-compute award, or space test dated Dec. 8–9 was opened. Tom's Hardware's Dec. 8 U.S. data-center capacity projection is on the data center page. The compute subsection is empty.",
+  "compiled": "2026-12-10",
+  "covers": "Dec 1–10, 2026",
+  "readFirst": "Covers Dec. 1–10. No new quantum paper, autonomy flight, advanced-compute award, or space test dated Dec. 9–10 was opened. Tom's Hardware's Dec. 9 NAND spot-price drop is on the data center page. Microsoft's Dec. 8 frontier-AI policy post is on the AI page. The compute subsection is empty.",
   "subsections": [
     {
       "id": "quantum",
