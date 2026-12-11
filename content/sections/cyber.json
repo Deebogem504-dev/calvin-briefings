@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-10",
-  "covers": "Nov 30–Dec 10, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 10. New: CISA on Dec. 9 added six exploited vulnerabilities, including unauthenticated flaws in Cisco Secure Email Gateway, F5 BIG-IP APM, and the .NET Framework, due Dec. 12. Federal News Network reported Dec. 9 that Cybersec Investments sued over the Pentagon's pause on CMMC third-party assessments. The Dec. 7 Exchange webmail flaw is still the shortest deadline, due Dec. 10. No CISA Known Exploited Vulnerabilities alert dated Dec. 10 was opened. No new Army network incident was opened.",
+  "compiled": "2026-12-11",
+  "covers": "Nov 30–Dec 11, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 11. New: CISA on Dec. 10 added four exploited vulnerabilities, including Palo Alto PAN-OS, Windows IIS, JetBrains TeamCity, and Fortinet FortiAnalyzer and FortiManager. Federal News Network reported Dec. 10 that Kirsten Davies, at her national cyber director hearing, defended the CMMC pause; the committee was scheduled to vote Friday morning. The Dec. 7 Exchange webmail item was dropped because its Dec. 10 due date passed and it is no longer the current patching priority. The Dec. 9 additions, due Dec. 12, remain the shortest deadline. No CISA Known Exploited Vulnerabilities alert dated Dec. 11 was opened. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,6 +25,24 @@
   ],
   "items": [
     {
+      "id": "kev-four-2026-12-10",
+      "subsection": "kev",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "CISA adds four exploited flaws, including Palo Alto PAN-OS, Windows, and Fortinet",
+      "summary": "CISA said Dec. 10 that it added four vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog sets a Dec. 13, 2026, due date for CVE-2026-105519 in Microsoft Windows, CVE-2026-136858 in JetBrains TeamCity, and CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager, and a Dec. 24 due date for CVE-2026-0342 in Palo Alto Networks PAN-OS. The catalog says an unauthenticated attacker can execute code through Windows IIS when an application uses ASP.NET Forms authentication and configuration-based access restrictions, can take over a TeamCity build agent, and can run administrative commands on the Fortinet products through crafted web requests. It says the PAN-OS flaw is in SAML authentication and can cause a denial of service or unauthorized requests to internal services, and that ransomware use is unknown for all four.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
       "id": "kev-six-2026-12-09",
       "subsection": "kev",
       "date": "2026-12-09",
@@ -39,6 +57,20 @@
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "id": "davies-ncd-2026-12-10",
+      "subsection": "trends",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Davies defends the CMMC pause at her national cyber director hearing",
+      "summary": "Federal News Network reported Dec. 10 that Kirsten Davies, nominee for national cyber director and the Defense Department's chief information officer for nearly a year, told senators she would work with Congress on frontier-model safety testing and that mandatory reporting of AI agents breaking out of training networks is a great idea. She said she would characterize the CMMC pause differently from a claim that she made it easier to steal defense information: she called CMMC a pre-acquisition requirement certification and said the pause was meant to move from a point-in-time check-the-box exercise to a dynamic posture, and she wanted Secretary Pete Hegseth to have space to finish the review. She said two enterprise agreements she has announced saved $2.5 billion over the next five years, and that the Defense Department CIO does not have acquisition authority. Federal News Network said the committee was scheduled to vote on the nomination Friday morning.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/senators-press-davies-on-cyber-staffing-spending-amid-ai-concerns/"
         }
       ]
     },
@@ -81,28 +113,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagon-turns-to-data-to-fill-24000-vacant-cyber-jobs/"
-        }
-      ]
-    },
-    {
-      "id": "kev-exchange-2026-12-07",
-      "subsection": "kev",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7",
-      "headline": "CISA adds an exploited Exchange webmail flaw, due Dec. 10",
-      "summary": "CISA said Dec. 7 that it added CVE-2026-145693 to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog lists it as a cross-site scripting flaw in Microsoft Exchange Server Outlook on the web: an unauthenticated attacker can send a crafted email that, when viewed in Outlook on the web, runs script in the user's session and can read or send mail as that user. The catalog sets a due date of Dec. 10, 2026, lists ransomware use as unknown, and requires forensic triage. Microsoft said exploitation has been detected, that Exchange Server Subscription Edition at any update level is affected, that Exchange Online is not, and that the mitigation is the same one used for CVE-2026-42897, with no permanent security update released yet.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        },
-        {
-          "name": "Microsoft",
-          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-10",
-  "covers": "Nov 30–Dec 10, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 10. New: Microsoft president Brad Smith wrote Dec. 8 that AI is veering off course, that the sector will not save itself, and that government should be able to halt a frontier-model release. Tom's Hardware reported the post on Dec. 9. No new Anthropic news post dated Dec. 9–10 was opened. No new OpenAI product post dated Dec. 9–10 was opened. The Dec. 1 Antigravity literature-tools item was dropped so the section stays at 12. Red Hat had no press release dated Dec. 9 or Dec. 10; the Dec. 8 AI 3.6 item remains on the partners page. The Nvidia product subsection on this page is empty.",
+  "compiled": "2026-12-11",
+  "covers": "Nov 30–Dec 11, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 11. New: Anthropic said Dec. 10 that it now rates catastrophic risk from automated AI research and development as uncertain, up from low, and that pretraining of its next frontier model is delayed until January. Google's Dec. 10 Gemini Transcribe models and OpenAI's Dec. 10 cryo-electron microscopy benchmark were opened and not filed so the section stays at 12. No new Nvidia product post dated Dec. 10–11 was opened. The Dec. 1 CellGemma item was dropped. Red Hat's Dec. 11 press release was a Middle East healthcare deployment, not an Army or Department of War deal; it is noted on the partners page and was not filed. The Nvidia product subsection on this page is empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -79,6 +79,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-risk-2026-12-10",
+      "subsection": "anthropic",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Anthropic rates automated AI research risk uncertain and delays the next pretraining",
+      "summary": "Anthropic said Dec. 10 that catastrophic risk from misalignment is still low, and that the rating has increased since August because its current best internal model, called Model 7, is harder to assess with confidence. Anthropic said catastrophic risk from automated AI research and development is now uncertain rather than low, which it defined as no longer confidently low and not yet medium or high, and that a central reason is that no frontier developer has security strong enough to stop the most capable threat actors from stealing model weights. Anthropic said it has not fully automated that research, but it has seen cases where models develop an improvement from start to finish that is good enough to use in production. Anthropic said it has delayed pretraining of its next frontier model until January while it improves weight security and alignment, and that it has not paused smaller-scale research or post-training of existing base models.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
         }
       ]
     },
@@ -163,20 +177,6 @@
         {
           "name": "Google",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-        }
-      ]
-    },
-    {
-      "id": "cellgemma-2026-12-01",
-      "subsection": "google",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "DeepMind releases CellGemma, an open model that predicts how cells respond",
-      "summary": "Google DeepMind said Dec. 1 that CellGemma, built on the Gemma 4 E4B architecture, predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations, and treatments in patient tumor data. DeepMind said it was trained on more than 564 million cell states and can run on a single modern workstation GPU. In a lab test with academic partners, DeepMind said drugs prioritized by more than a million virtual simulations raised GPNMB on thyroid cancer cells that had little or none, and that pretreating those cells let human GPNMB CAR T cells eliminate them when CAR T cells alone could not. DeepMind released the weights under an Apache 2.0 license on Hugging Face.",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         }
       ]
     },

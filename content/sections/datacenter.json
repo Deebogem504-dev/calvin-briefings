@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-10",
-  "covers": "Nov 30–Dec 10, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 10. New: Tom's Hardware reported Dec. 9, citing TrendForce, that spot prices for 512Gb TLC NAND wafers fell 20.46 percent in the past week and that DDR5 16Gb spot prices fell 4.2 percent. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 9 or Dec. 10 was opened.",
+  "compiled": "2026-12-11",
+  "covers": "Nov 30–Dec 11, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 11. New: Tom's Hardware reported Dec. 10 that Cochise County's Planning and Zoning Commission voted 7-2 on Dec. 9 to give SpaceX provisional zoning approval for a six-gigawatt Colossus 3 data center. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 10 or Dec. 11 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "colossus3-zoning-2026-12-10",
+      "subsection": "capacity",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 9–10",
+      "headline": "Tom's Hardware: Cochise County votes 7-2 for a six-gigawatt SpaceX data center",
+      "summary": "Tom's Hardware reported Dec. 10, citing Bloomberg, that Cochise County's Planning and Zoning Commission voted 7-2 on Dec. 9 to give SpaceX provisional zoning approval for a six-gigawatt Colossus 3 data center that Tom's Hardware described as a $50 billion project. Tom's Hardware said SpaceX executive Riley Trettel, the company's lead for energy and data center development, promised to invest $3.6 billion in local substations, transmission lines, and battery storage. Tom's Hardware said residents objected for several hours over water, power, and wildlife, including sandhill cranes. Tom's Hardware said the site's power demand is almost equal to the average draw of Arkansas, Massachusetts, or Mississippi, which it put at 5.5 to 5.7 gigawatts each.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+        }
+      ]
+    },
     {
       "id": "army-land-dc-2026-12-07",
       "subsection": "capacity",

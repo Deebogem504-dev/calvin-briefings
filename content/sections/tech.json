@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-10",
-  "covers": "Dec 1–10, 2026",
-  "readFirst": "Covers Dec. 1–10. No new quantum paper, autonomy flight, advanced-compute award, or space test dated Dec. 9–10 was opened. Tom's Hardware's Dec. 9 NAND spot-price drop is on the data center page. Microsoft's Dec. 8 frontier-AI policy post is on the AI page. The compute subsection is empty.",
+  "compiled": "2026-12-11",
+  "covers": "Dec 1–11, 2026",
+  "readFirst": "Covers Dec. 1–11. No new quantum paper, autonomy flight, advanced-compute award, or space test dated Dec. 10–11 was opened. Air Force Secretary Troy Meink's Dec. 10 remarks on Golden Dome space-based interceptor tests are on the Department of War page. Tom's Hardware's Dec. 10 report on a SpaceX data-center zoning vote is on the data center page. The compute subsection is empty.",
   "subsections": [
     {
       "id": "quantum",

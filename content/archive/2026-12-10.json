@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "title": "December 10, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 9",
+      "headline": "CISA adds six exploited flaws, including Cisco email, F5, and .NET",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 9",
+      "headline": "House passes the March 19 stopgap 344-74; the Senate has not",
+      "sources": [
+        {
+          "name": "House Appropriations Committee",
+          "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 9",
+      "headline": "Aberdeen awards a $6 billion L3Harris radio modification",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 9",
+      "headline": "Feinberg: fund the 2027 request or pay later for weakness",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 8",
+      "headline": "Microsoft says the AI sector will not save itself",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 9",
+      "headline": "A CMMC assessor sues to restart Pentagon third-party audits",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
+        }
+      ]
+    }
+  ]
+}

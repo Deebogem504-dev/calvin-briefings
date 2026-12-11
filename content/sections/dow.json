@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-10",
-  "covers": "Nov 30–Dec 10, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 10. New: The Department of War reported Dec. 9 that Deputy Secretary Stephen A. Feinberg released an economic analysis of the fiscal 2027 military budget request and said Congress will either fund national defense or pay later for weakness. The same day's contracts release also set a $16.1 billion Air Force ceiling for advanced propulsion work; it was not filed because the acquisition subsection is already at four and it is not an enterprise software agreement. No new Secretary of War release dated Dec. 10 was opened. No new Golden Dome contract was opened. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-11",
+  "covers": "Nov 30–Dec 11, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 11. New: Breaking Defense reported Dec. 10 that Air Force Secretary Troy Meink said the Space Force is targeting on-orbit tests next year of Golden Dome space-based interceptors if fiscal 2027 funding is approved. The Department of War reported Dec. 10 that 18 states submitted nominations for the Next Great American Base. No new Secretary of War release dated Dec. 11 was opened. No Dec. 10 or Dec. 11 contracts release was opened on war.gov. The Dec. 1 Collaborative Combat Aircraft item was dropped so operations stays at four. Federal News Network's Dec. 10 personal-property rules, including a March 2027 CMMC Level 2 deadline for movers that handle sensitive information, were not filed. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -53,6 +53,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
+        }
+      ]
+    },
+    {
+      "id": "meink-sbi-2026-12-10",
+      "subsection": "goldendome",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Meink says Golden Dome space interceptors are targeting on-orbit tests next year",
+      "summary": "Breaking Defense reported Dec. 10 that Air Force Secretary Troy Meink told the Space Force Association's Spacepower conference that the Space Force will conduct on-orbit tests next year of prototype space-based interceptors for Golden Dome, if Congress approves fiscal 2027 funding. Meink said the program, aimed at shooting down ballistic missiles in boost phase, completed ground testing last month of rocket motors and guidance algorithms. He told reporters the Space Force has not chosen which of the 12 competing companies would fly in that test. Space acquisition lead Erich Hernandez-Barquero said those contractors are still going through four gates, from component tests to proving the prototypes fit the broader Golden Dome architecture.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
         }
       ]
     },
@@ -117,6 +131,20 @@
       ]
     },
     {
+      "id": "ngab-states-2026-12-10",
+      "subsection": "ops",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Eighteen states nominate sites for a Next Great American Base of up to 25,000 people",
+      "summary": "The Department of War reported Dec. 10 that 18 states submitted self-nominations for the Next Great American Base, and that the state nominations phase closed earlier this week. The department said Secretary Pete Hegseth announced the competition Sept. 30, with a goal of a new base for as many as 25,000 service members. Assistant Secretary Dale Marks said the department is excited to hear the states' vision. The department said Arkansas proposed Fort Chaffee as a working installation rather than a greenfield site, Mississippi anchored its bid on Camp Shelby, and Wyoming proposed two southern locations with as many as 300,000 acres.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/"
+        }
+      ]
+    },
+    {
       "id": "autowarcom-milestones-2026-12-03",
       "subsection": "ops",
       "date": "2026-12-03",
@@ -159,20 +187,6 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/"
-        }
-      ]
-    },
-    {
-      "id": "cca-vengeance-2026-12-01",
-      "subsection": "ops",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Air Force says a General Atomics combat drone fired an AIM-120 in November",
-      "summary": "DefenseScoop reported Dec. 1 that the Air Force said Monday a General Atomics YFQ-42A Vengeance Collaborative Combat Aircraft fired an AIM-120 from its internal weapons bay in November at Naval Air Weapons Station China Lake, at a digital target. DefenseScoop said the shot follows a July live-fire of Anduril's YFQ-44A Fury, which launched from under the wing. Air Force Chief of Staff Gen. Ken Wilsbach said each live fire moves the program closer to an operational capability. Both aircraft will join Emerald Flag this month, and DefenseScoop said the fiscal 2027 budget request includes $996.5 million for the program plus $150 million for advanced procurement.",
-      "sources": [
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/"
         }
       ]
     }

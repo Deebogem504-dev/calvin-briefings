@@ -3,49 +3,49 @@
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 9",
-      "headline": "CISA adds six exploited flaws, including Cisco email, F5, and .NET",
-      "item": "kev-six-2026-12-09",
+      "dateLabel": "Dec 10",
+      "headline": "CISA adds four exploited flaws, including Palo Alto, Windows, and Fortinet",
+      "item": "kev-four-2026-12-10",
       "href": "cyber.html#kev"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 10",
+      "headline": "Anthropic rates automated AI research risk uncertain and delays pretraining",
+      "item": "anthropic-risk-2026-12-10",
+      "href": "ai.html#anthropic"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 10",
+      "headline": "Meink: Golden Dome interceptors target on-orbit tests next year",
+      "item": "meink-sbi-2026-12-10",
+      "href": "dow.html#goldendome"
     },
     {
       "section": "budget",
       "label": "BUDGET",
       "dateLabel": "Dec 9",
-      "headline": "House passes the March 19 stopgap 344-74; the Senate has not",
+      "headline": "House stopgap still awaits the Senate; funding expires Dec. 11",
       "item": "house-cr-2026-12-09",
       "href": "budget.html#approps"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 9",
-      "headline": "Aberdeen awards a $6 billion L3Harris radio modification",
-      "item": "l3harris-radios-2026-12-09",
-      "href": "army.html#contracts"
-    },
-    {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 9",
-      "headline": "Feinberg: fund the 2027 request or pay later for weakness",
-      "item": "feinberg-budget-2026-12-09",
-      "href": "dow.html#secwar"
-    },
-    {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 8",
-      "headline": "Microsoft says the AI sector will not save itself",
-      "item": "microsoft-ai-safety-2026-12-08",
-      "href": "ai.html#policy"
+      "dateLabel": "Dec 10",
+      "headline": "Army pays $497,000 for Training Verse simulation tools",
+      "item": "training-verse-2026-12-10",
+      "href": "army.html#modernization"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 9",
-      "headline": "A CMMC assessor sues to restart Pentagon third-party audits",
-      "item": "cmmc-lawsuit-2026-12-09",
+      "dateLabel": "Dec 10",
+      "headline": "Davies defends the CMMC pause at her cyber-director hearing",
+      "item": "davies-ncd-2026-12-10",
       "href": "cyber.html#trends"
     }
   ]

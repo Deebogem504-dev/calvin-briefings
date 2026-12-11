@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-10",
-  "covers": "Dec 5–10, 2026",
-  "readFirst": "Covers Dec. 5–10. New: The House on Dec. 9 passed the stopgap 344-74. Breaking Defense said it would extend funding through March 19 if the Senate agrees, with the same defense anomalies as Tuesday's text, including $2 billion for Defense Department cybersecurity and artificial intelligence and $568 million for the Army's Maven Smart System, and that the Senate canceled a vote on a broader package. Funding expires Dec. 11. The Dec. 7 and Dec. 8 items that described an unfinished stopgap were dropped because the House has now passed a bill. No new Army or Department of War enterprise agreement was found.",
+  "compiled": "2026-12-11",
+  "covers": "Dec 5–11, 2026",
+  "readFirst": "Covers Dec. 5–11. New: DefenseScoop reported Dec. 10 that both chambers' fiscal 2027 defense policy texts would require a department-wide program to report unsafe and unintended military AI incidents. No report that the Senate had passed the House stopgap was opened this morning, and the House item still says funding expires Dec. 11. No new Army or Department of War enterprise agreement was found.",
   "subsections": [
     {
       "id": "approps",
@@ -61,6 +61,20 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-ai-incidents-2026-12-10",
+      "subsection": "ndaa",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Both NDAA texts would make the Pentagon report unsafe and unintended AI incidents",
+      "summary": "DefenseScoop reported Dec. 10 that both the House and Senate fiscal 2027 defense policy bills, released this week, include a provision requiring the Defense Department to stand up a department-wide program to report, track, analyze, and remediate covered artificial-intelligence incidents and deficiencies. DefenseScoop said the secretary would designate an official to lead it, and that annual reports to the congressional defense committees from 2027 through 2031 would have to count incidents that resulted in the death or bodily harm of a U.S. service member. DefenseScoop said Section 1542 of both texts calls for prompt reporting and does not keep a 72-hour deadline that an earlier Senate proposal would have set for contractors learning of an acute national-security risk, such as suspected theft of model weights. Hamza Chaudhry of the Future of Life Institute told DefenseScoop that if the House version wins, unclassified disclosure reports would not be made public.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
         }
       ]
     },

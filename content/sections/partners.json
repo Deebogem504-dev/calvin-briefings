@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-10",
-  "covers": "Dec 1–10, 2026",
-  "readFirst": "Covers Dec. 1–10. No new Red Hat press release dated Dec. 9 or Dec. 10 was opened, and no new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item. Microsoft's Dec. 8 call for legal authority to halt a frontier-model release is on the AI page. CISA's Dec. 9 additions for Cisco Secure Email Gateway and F5 BIG-IP are on the cyber page. VMware was quiet. No new Dell, Palo Alto, AWS, or Google Cloud announcement dated Dec. 9–10 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-11",
+  "covers": "Dec 1–11, 2026",
+  "readFirst": "Covers Dec. 1–11. New: Tom's Hardware reported Dec. 10 that Nvidia's quarterly filing says potential fines over Taiwan deliveries of controlled products to one customer are reasonably possible and could be material. Red Hat's Dec. 11 press release was a PureCS healthcare deployment in the Middle East, not an Army or Department of War deal, and was not filed. No new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item on this page. CISA's Dec. 10 Palo Alto PAN-OS addition is on the cyber page. VMware and F5 were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No new Dell, HPE, NetApp, Microsoft, AWS, or Google Cloud announcement dated Dec. 10–11 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "nvidia-export-fines-2026-12-10",
+      "subsection": "nvidia",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Tom's Hardware: Nvidia says Taiwan-delivery fines are reasonably possible and could be material",
+      "summary": "Tom's Hardware reported Dec. 10 that Nvidia's latest Form 10-Q says the company is still reviewing certain Taiwan deliveries of controlled products involving one customer. Tom's Hardware quoted the filing as saying that if those deliveries violated U.S. export rules, Nvidia will self-report and could face fines and penalties, and that potential fines are reasonably possible and could be material. The filing, as quoted, says Nvidia cannot estimate a possible loss or range of loss because the matter is early. Tom's Hardware said the filing does not name the customer.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+        }
+      ]
+    },
+    {
       "id": "nvidia-lawsuit-2026-12-07",
       "subsection": "nvidia",
       "date": "2026-12-07",
@@ -90,29 +104,11 @@
       "date": "2026-12-03",
       "dateLabel": "Dec 3",
       "headline": "Huang tells the Senate he does not believe Nvidia sold chips it knew would go to China",
-      "summary": "Jensen Huang's written statement to the Senate Banking Committee, dated Dec. 3, says it is his belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China. He wrote that he did not believe Megaspeed was diverting chips to China, that Nvidia will keep investigating and will cooperate with government inquiries, and that he never gave Alice Huang sensitive or confidential information and did not believe she was a Chinese intelligence asset. CNBC reported that the public hearing ran nearly three and a half hours and was his first public testimony since the board reinstated him as chief executive on Nov. 23. Huang wrote that Nvidia has created a chief compliance officer and a vice president for global intelligence, that the board has a National Security and Export Control Oversight Committee, and that he is elevating the chief security officer to report directly to him.",
+      "summary": "CNBC reported Dec. 3 that Jensen Huang's written statement to the Senate Banking Committee says it is his belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China, and that he did not believe Megaspeed was diverting chips to China. CNBC said he told the committee Nvidia will continue to investigate and cooperate with government inquiries on Megaspeed, and that he does not believe Alice Huang is a Chinese intelligence asset. CNBC said the public hearing ran nearly three and a half hours and was his first public testimony since the board reinstated him as chief executive on Nov. 23.",
       "sources": [
-        {
-          "name": "U.S. Senate",
-          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
-        },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
-        }
-      ]
-    },
-    {
-      "id": "huang-hearing-2026-12-02",
-      "subsection": "nvidia",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "House members say Huang admitted under oath that some Nvidia chips were diverted",
-      "summary": "Tom's Hardware reported Dec. 2 that the House Foreign Affairs Committee released takeaways from Jensen Huang's interview the day before. Ranking Member Gregory Meeks said Huang admitted under oath that some Nvidia chips had been diverted to China, which Meeks said reversed Huang's earlier denials, including a Computex 2025 statement that there was no evidence of AI chip diversion. Select Committee on China Chairman John Moolenaar said Huang did not have clarity on Megaspeed and said that at some point he found they were on an internal do-not-sell list. Meeks also said Huang stated that the administration solicited a White House ballroom donation from Nvidia, which Nvidia made shortly before the sale of H200 chips to China was allowed.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
         }
       ]
     },

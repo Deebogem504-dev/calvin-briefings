@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-10",
-  "covers": "Nov 30–Dec 10, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 10. New: The Department of War's Dec. 9 contracts release said Army Contracting Command at Aberdeen Proving Ground modified an L3Harris radio contract by $6.005 billion for foreign partners, and that Army Contracting Command at Detroit Arsenal awarded General Dynamics Land Systems a $5.354 billion contract for Abrams SEPv3 tanks. No new NETCOM or Army CIO release dated Dec. 10 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Nov. 30 CECOM low-code item and the Dec. 1 Security Assistance Command year-end sales item were dropped so the section stays at 12.",
+  "compiled": "2026-12-11",
+  "covers": "Nov 30–Dec 11, 2026",
+  "readFirst": "Covers Nov. 30–Dec. 11. New: DVIDS reported Dec. 10 that the Army awarded $497,000 on Dec. 2 to 10 organizations in the Training Verse prize challenge, including an AI modeling-and-simulation pipeline. No new NETCOM or Army CIO release dated Dec. 11 was opened. No Dec. 10 or Dec. 11 contracts release was opened on war.gov. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Dec. 1 cloud war-game item was dropped so the modernization subsection stays at four.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,20 @@
     }
   ],
   "items": [
+    {
+      "id": "training-verse-2026-12-10",
+      "subsection": "modernization",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 2–10",
+      "headline": "Army awards $497,000 to 10 Training Verse teams, including an AI simulation pipeline",
+      "summary": "DVIDS reported Dec. 10 that the Army awarded $497,000 in prizes to 10 organizations on Dec. 2 at I/ITSEC for the Army Training Verse challenge, run by Portfolio Acquisition Executive Command and Control / Counter Command and Control – Simulation, Training, Test and Threat with Central Florida Tech Grove. DVIDS said the effort drew 112 evaluated entries from 69 companies, and that 35 companies were invited to demonstrate. Emergency Response Simulations won $70,000 for an AI pipeline that DVIDS said generates simulation assets in roughly seven minutes, and Sabel Systems won $100,000 for a capstone that connects engineering and simulation tools. Chief technology officer Marwane Bahbaz said the Training Verse is meant to be a cloud-accessible, AI-enabled simulation enterprise.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
+        }
+      ]
+    },
     {
       "id": "obadal-landeuro-2026-12-04",
       "subsection": "modernization",
@@ -71,20 +85,6 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/580747/army-connects-training-modernization-overall-combat-readiness-itsec-2026"
-        }
-      ]
-    },
-    {
-      "id": "ngc-sim-2026-12-01",
-      "subsection": "modernization",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Brown says the Army's cloud war-game environment will be fully operational in July",
-      "summary": "Breaking Defense reported Dec. 1 that Lt. Gen. Edmond Brown, the acting commander of Transformation and Training Command, said Monday at I/ITSEC that Next Generation Constructive will be ready to run at full scale during Warfighter Exercise 27-4 in July. Brown said current simulations cannot adjudicate uncrewed swarms, cyber attacks, and electronic warfare, and that the new environment can generate up to tens of thousands of those scenarios across entire theaters. Breaking Defense said it is hosted on Army Enterprise Cloud Management Agency infrastructure, uses Palantir Foundry as its data fabric, and uses Battle Road Digital's Atom Engine for the simulation. The Program Manager Executive for Simulation, Training and Instrumentation, under the Program Acquisition Executive for Command and Control and Counter C2, handles the effort.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/"
         }
       ]
     },
