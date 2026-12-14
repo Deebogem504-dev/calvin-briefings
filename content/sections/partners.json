@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-11",
-  "covers": "Dec 1–11, 2026",
-  "readFirst": "Covers Dec. 1–11. New: Tom's Hardware reported Dec. 10 that Nvidia's quarterly filing says potential fines over Taiwan deliveries of controlled products to one customer are reasonably possible and could be material. Red Hat's Dec. 11 press release was a PureCS healthcare deployment in the Middle East, not an Army or Department of War deal, and was not filed. No new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item on this page. CISA's Dec. 10 Palo Alto PAN-OS addition is on the cyber page. VMware and F5 were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No new Dell, HPE, NetApp, Microsoft, AWS, or Google Cloud announcement dated Dec. 10–11 was opened. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: Dell published a Dec. 11 tech note on two servers with Nvidia Vera CPUs, and Palo Alto Networks said Dec. 10 that Prisma Access 7.0 is generally available. Red Hat's latest press release opened was the Dec. 11 PureCS healthcare deployment in the Middle East, not an Army or Department of War deal, and it was not filed. No Red Hat press release dated Dec. 12–14 was opened, and no new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item on this page. VMware and F5 were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No new Cisco, HPE, NetApp, Microsoft, AWS, or Google Cloud product announcement dated Dec. 12–14 was opened. WWT's Dec. 9 Cisco Live Protect post is on the WWT page. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,34 @@
   ],
   "items": [
     {
+      "id": "dell-vera-2026-12-11",
+      "subsection": "dell",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Dell adds Nvidia Vera CPUs in a liquid-cooled node and an air-cooled 2U server",
+      "summary": "Dell said Dec. 11 that it is bringing the Nvidia Vera CPU into two platforms: the liquid-cooled PowerEdge M9822, with two independent two-socket nodes in one chassis for rack-scale deployments, and the air-cooled Dell Server 8822, a 2U server on the Nvidia MGX design for standard 19-inch racks. Dell said each platform pairs two 88-core Vera CPUs, and that the Dell AI Factory with Nvidia is now used by more than 6,500 organizations. Dell said the Server 8822 is available now and the PowerEdge M9822 is expected in early 2027.",
+      "sources": [
+        {
+          "name": "Dell",
+          "url": "https://www.dell.com/en-us/infohub/articles/introducing-dell-poweredge-servers-with-nvidia-vera-cpus-for-agentic-ai-poweredge-m9822-and-poweredge-r8822"
+        }
+      ]
+    },
+    {
+      "id": "prisma-access-7-2026-12-10",
+      "subsection": "paloalto",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Palo Alto Networks makes Prisma Access 7.0 generally available",
+      "summary": "Palo Alto Networks said Dec. 10 that Prisma Access 7.0 is generally available. The company said a new Advanced Threat Prevention Plus subscription, Frontier Virtual Patching, is meant to deliver inline protections for unknown flaws before a CVE is published. It said the release expands post-quantum cryptography across service-connection and remote-network IPsec tunnels managed in Strata Cloud Manager, with GlobalProtect mobile-user support to follow. It also said Secure Agentless Access has achieved FedRAMP Moderate authorization.",
+      "sources": [
+        {
+          "name": "Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/blog/sase/announcing-prisma-access-7-0-quantum-safe-security-preemptive-zero-day-defense-and-hyper-scale-performance/"
+        }
+      ]
+    },
+    {
       "id": "nvidia-export-fines-2026-12-10",
       "subsection": "nvidia",
       "date": "2026-12-10",
@@ -85,48 +113,6 @@
       ]
     },
     {
-      "id": "nvidia-russia-2026-12-06",
-      "subsection": "nvidia",
-      "date": "2026-12-06",
-      "dateLabel": "Dec 6",
-      "headline": "Tom's Hardware: a Finnish investigation found $108 million in Nvidia parts routed to Russia",
-      "summary": "Tom's Hardware reported Dec. 6 that an investigation sponsored by Finland's public broadcaster Yle found at least $108 million worth of Nvidia parts had reached Russia despite sanctions, using customs data on chips for drones, missiles, satellites, and military artificial intelligence. Tom's Hardware said Ukraine's intelligence agency noted that at least nine Nvidia components have been found in artificial-intelligence drones and cruise missiles that struck Ukraine. It said the report does not directly implicate Nvidia, and that at least 300 companies in the United Arab Emirates, Thailand, Serbia, China, and Finland imported the chips, with most of the firms investigated carrying out only one export.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
-        }
-      ]
-    },
-    {
-      "id": "huang-senate-2026-12-03",
-      "subsection": "nvidia",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Huang tells the Senate he does not believe Nvidia sold chips it knew would go to China",
-      "summary": "CNBC reported Dec. 3 that Jensen Huang's written statement to the Senate Banking Committee says it is his belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China, and that he did not believe Megaspeed was diverting chips to China. CNBC said he told the committee Nvidia will continue to investigate and cooperate with government inquiries on Megaspeed, and that he does not believe Alice Huang is a Chinese intelligence asset. CNBC said the public hearing ran nearly three and a half hours and was his first public testimony since the board reinstated him as chief executive on Nov. 23.",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
-        }
-      ]
-    },
-    {
-      "id": "netapp-kernel-2026-12-04",
-      "subsection": "netapp",
-      "date": "2026-12-04",
-      "dateLabel": "Dec 4",
-      "headline": "NetApp warns a critical Linux kernel flaw in its products can bypass firewall rules",
-      "summary": "NetApp published advisory NTAP-20261204-0001 on Dec. 4, status interim, for CVE-2026-139281. NetApp scored the Linux kernel vulnerability 9.1 and said a remote attacker who exploits it could bypass firewall rules, which could disclose sensitive information or add or modify data. NetApp said it is aware of public discussion of the vulnerability and that it will update the advisory as more information is available. The advisory says it is the source for current information on affected Full Support products and versions.",
-      "sources": [
-        {
-          "name": "NetApp",
-          "url": "https://security.netapp.com/advisory/ntap-20261204-0001"
-        }
-      ]
-    },
-    {
       "id": "redhat-ai36-2026-12-08",
       "subsection": "other",
       "date": "2026-12-08",
@@ -137,76 +123,6 @@
         {
           "name": "Red Hat",
           "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
-        }
-      ]
-    },
-    {
-      "id": "redhat-forrester-2026-12-02",
-      "subsection": "other",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "Red Hat says Forrester named Ansible a leader in infrastructure automation",
-      "summary": "Red Hat said Dec. 2 that Forrester named it a Leader in The Forrester Wave for Infrastructure Automation Platforms, Q4 2026, for Red Hat Ansible Automation Platform. Red Hat said it received the highest possible score on 17 of 26 criteria and the top scores in both Current Offering and Strategy. Red Hat said Forrester's report notes that Red Hat excels in discovery, configuration, orchestration, integrations, governance, analytics, deployment flexibility, and community engagement, and that its roadmap advances trusted execution for agentic IT operations through stronger governance and policy validation. Forrester's profile, as quoted by Red Hat, says Red Hat is best for large hybrid enterprises that want one governed automation layer.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/red-hat-named-leader-forrester-wavetm-infrastructure-automation-platforms-q4-2026"
-        }
-      ]
-    },
-    {
-      "id": "redhat-lightwell-2026-12-01",
-      "subsection": "other",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Red Hat offers Lightwell open-source fixes through AWS Marketplace",
-      "summary": "Red Hat said Dec. 1 that Lightwell Network, a joint initiative with IBM, is available to enterprise customers through private offers on AWS Marketplace. Red Hat said customers can buy backported security fixes for vulnerable open-source dependencies, delivered from secured repositories with signed artifacts, software bills of materials, and provenance tracking. Gunnar Hellekson, vice president and general manager of Lightwell at Red Hat, said the listing is meant to put those fixes inside environments customers already run without waiting on a full upstream update. Red Hat said eligible customers can draw down AWS spend commitments for the subscriptions, subject to their AWS agreement.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/red-hat-accelerates-cloud-security-lightwell-network-aws-marketplace"
-        }
-      ]
-    },
-    {
-      "id": "hpe-central-2026-12-01",
-      "subsection": "hpe",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "HPE scores two Central On-Premises flaws at 10.0 and urges a patch",
-      "summary": "HPE Networking security bulletin HPESBNW05189, revision 1, released Dec. 1, says Central On-Premises versions 2.5.8.12 and earlier have multiple vulnerabilities, and that the fix is version 2.5.8.13 or later. HPE scored CVE-2026-137285 at CVSS 10.0 and said hard-coded credentials could let an unauthenticated attacker with network access log in over SSH and gain full administrative control. HPE scored CVE-2026-137286 at CVSS 10.0 and said hard-coded credentials could let an unauthenticated remote attacker obtain or modify sensitive information. HPE said it is not aware of public discussion or exploit code, and it recommended restricting the command-line and web management interfaces until customers patch.",
-      "sources": [
-        {
-          "name": "HPE",
-          "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-        }
-      ]
-    },
-    {
-      "id": "hpe-agentic-2026-12-01",
-      "subsection": "hpe",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "HPE adds governed model routing and token billing to its Nvidia AI factory",
-      "summary": "HPE said Dec. 1 at Nvidia GTC DC that HPE Private Cloud AI will route requests across local and frontier models with Nvidia NeMo Switchyard, applying access policies, budgets, and rate limits before a model is called. HPE said hybrid model routing is due in the first quarter of 2027, while chat-based agentic AIOps and token-based metering and billing are available now. HPE said the Alletra Storage MP X10000, using KIOXIA 245 TB drives, delivers nearly 100 petabytes of flash in two racks, and that X10000 enhancements are due in the first quarter of 2027. HPE said Principled Technologies testing it commissioned found one H200 GPU in Private Cloud AI delivered up to 14 times the tokens per dollar and up to 92 percent lower five-year inference cost than a leading public cloud.",
-      "sources": [
-        {
-          "name": "HPE",
-          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html"
-        }
-      ]
-    },
-    {
-      "id": "cisco-fedramp-2026-12-01",
-      "subsection": "cisco",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Cisco says AI Defense finished a FedRAMP Class C assessment",
-      "summary": "Cisco said Dec. 1 that Cisco AI Defense completed an independent FedRAMP Class C assessment and is in the final stages with the FedRAMP program office toward certification in February 2027. Cisco said Class C is the FedRAMP 20x level for services used across an agency or supporting important government services, and that FedRAMP considers it suitable for most Low and Moderate systems. Cisco said the software discovers models, agents, and Model Context Protocol servers, scans them for backdoors, red-teams them, and applies runtime guardrails. Cisco said it deploys on a Kubernetes cluster with an Nvidia GPU node and is validated on H100, L40S, and RTX 6000, and is upward-compatible with H200 and Blackwell B200.",
-      "sources": [
-        {
-          "name": "Cisco",
-          "url": "https://blogs.cisco.com/ai/cisco-ai-defense-completes-fedramp-class-c-assessment"
         }
       ]
     },

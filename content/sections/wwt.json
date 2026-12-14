@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-11",
-  "covers": "Nov 30–Dec 11, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 11. No new WWT post dated Dec. 10 or Dec. 11 was opened. The Dec. 7 PHP2Shell map remains the latest public post checked. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: WWT published a Dec. 9 post on Cisco Live Protect shields for Nexus 9000 switches. No WWT post dated Dec. 11, 12, 13, or 14 was opened. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "id": "wwt-live-protect-2026-12-09",
+      "subsection": "content",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "WWT walks through Cisco Live Protect shields on running Nexus 9000 switches",
+      "summary": "WWT published a Dec. 9 post on Cisco Live Protect, which applies a Cisco-validated shield to a running Nexus 9000 switch with no reload and no software upgrade. WWT said a shield can watch for exploit attempts in monitor mode or block them in protect mode, and that Cisco describes the shield as a temporary control until the switch is upgraded to a release that contains the fix. WWT said NX-OS builds in an enterprise Tetragon agent starting with release 10.6(1)F, and that the enforcement runs in the switch control-plane kernel so traffic keeps forwarding. WWT said it has deployed shields in its lab with Nexus Dashboard 4.3.1.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/cisco-live-protect-protecting-the-data-center-network-between-maintenance-windows"
+        }
+      ]
+    },
+    {
       "id": "wwt-php2shell-2026-12-07",
       "subsection": "content",
       "date": "2026-12-07",
@@ -39,48 +53,6 @@
         {
           "name": "WWT",
           "url": "https://www.wwt.com/blog/php2shell-breaking-the-chain-one-palo-alto-networks-control-at-a-time"
-        }
-      ]
-    },
-    {
-      "id": "wwt-lattice-2026-12-02",
-      "subsection": "content",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "WWT says Anthropic's lattice papers are not a reason to pause post-quantum migration",
-      "summary": "WWT published a Dec. 2 statement that its post-quantum migration guidance is unchanged: keep moving, because Anthropic's lattice research is theoretical and is not a reason for emergency action. WWT said Anthropic published four papers on Nov. 30, that the work used unreleased Claude models, and that the headline result is a theoretical quantum attack on structured lattices used by ML-KEM and ML-DSA. WWT said the Cryptography Incident Review Group called the scale of the attack galactic, and that Anthropic said the results do not have practical, real-world consequences for today's security systems. WWT said an NSA December 2026 advisory for national security systems, Immediate Actions to Push Toward Post-Quantum, leaves the approved algorithms unchanged.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/statement-on-anthropics-lattice-cryptography-research"
-        }
-      ]
-    },
-    {
-      "id": "wwt-ignite-sec-2026-12-01",
-      "subsection": "content",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "WWT says Microsoft's Ignite security stack treats agents as insiders",
-      "summary": "WWT published a Dec. 1 recap of Microsoft Ignite security announcements. WWT said Microsoft Perception is generally available, with blue-team agents for alert triage, attack investigation, detection authoring, and threat intelligence generally available, while the Web App Pen Test Agent and the Risk Reduction Agent remain in preview. WWT said core Integrated Security Operations Center capabilities in Defender are generally available, and that existing Sentinel customers with Microsoft 365 E5, E7, or Defender Suite licenses could opt in starting Nov. 17. WWT said Defender's local-agent discovery and Windows runtime protection for agents such as Claude Code and Codex CLI are generally available, and that vulnerability shielding is in preview.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/key-takeaways-from-microsoft-ignite-2026-security-learns-to-work-at-agent-speed"
-        }
-      ]
-    },
-    {
-      "id": "wwt-resilience-2026-11-30",
-      "subsection": "content",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "WWT says boards should price an hour of failure across their critical providers",
-      "summary": "WWT published a Nov. 30 essay arguing that cybersecurity is becoming an economic consideration in how organizations protect capital, and that shared dependence on a small set of technology foundations can take down firms that did not cause a failure. WWT said disruptions this fall in payments, travel, and cloud services included configuration errors and software faults as well as attacks. WWT pointed to an FBI November advisory on malicious use of the ARTEX framework as a sign that automated offensive tools can cut the time, resources, and expertise a sophisticated attack requires, and said Bridgewater Associates has begun treating AI-enabled cyber threats as macroeconomic risk. WWT said boards should know what share of revenue runs through their five most critical technology providers, what an hour of disruption costs, and how long recovery takes when it is tested rather than assumed.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/cyber-resilience-is-becoming-an-economic-imperative"
         }
       ]
     }

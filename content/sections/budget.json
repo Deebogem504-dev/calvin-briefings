@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-11",
-  "covers": "Dec 5–11, 2026",
-  "readFirst": "Covers Dec. 5–11. New: DefenseScoop reported Dec. 10 that both chambers' fiscal 2027 defense policy texts would require a department-wide program to report unsafe and unintended military AI incidents. No report that the Senate had passed the House stopgap was opened this morning, and the House item still says funding expires Dec. 11. No new Army or Department of War enterprise agreement was found.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: the White House said the president signed H.R. 1520 on Dec. 12, continuing most agency funding through March 19, 2027, after the Senate passed it 82-14 on Friday night. Stars and Stripes reported Dec. 10 that a House rule to open debate on the fiscal 2027 defense policy bill failed 197-224. No new reconciliation vehicle was opened. No new Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
   "subsections": [
     {
       "id": "approps",
@@ -27,18 +27,54 @@
     {
       "id": "house-cr-2026-12-09",
       "subsection": "approps",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "House passes the March 19 stopgap 344-74, and the Senate has not",
-      "summary": "The House Appropriations Committee said Dec. 9 that the House passed the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, by 344 to 74, extending funding through March 19, 2027, and including full-year Military Construction and Veterans Affairs and Legislative Branch bills. Breaking Defense said the vote would extend federal spending until March 19 if the Senate passes it, and that government funding expires Dec. 11. Breaking Defense said Senate leaders canceled a procedural vote on a broader package that would tie a continuing resolution to the defense policy bill and other measures, and that the Senate text carries the same defense anomalies: about $22 billion for Virginia-class, Columbia-class, and Ford-class shipbuilding, $2 billion for Defense Department artificial intelligence and cybersecurity, $1.1 billion for the Long Range Anti-Ship Missile, $967 million for the extended-range Joint Air-to-Surface Standoff Missile, $568 million for the Army's Maven Smart System, and $300 million for Air Force classified programs. Breaking Defense said neither version includes requested anomalies for the Trump-class battleship or Golden Dome, and that the Senate version does not extend the Defense Production Act.",
+      "date": "2026-12-13",
+      "dateLabel": "Dec 11–13",
+      "headline": "Trump signs the March 19 stopgap after the Senate passes it 82-14",
+      "summary": "The White House said Dec. 12 that the president signed H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, which provides full-year fiscal 2027 appropriations for the legislative branch, military construction, and veterans affairs, and continuing appropriations for other federal agencies through March 19, 2027. Federal News Network, citing the Associated Press, reported Dec. 13 that senators passed the short-term measure Friday night, hours before a midnight deadline, and that Trump told reporters there would be no shutdown. Air & Space Forces Magazine reported the Senate vote was 82-14, that efforts to restrict Iran-war funding did not succeed, and that the bill adds more than $2 billion for the Long-Range Anti-Ship Missile and the extended-range Joint Air-to-Surface Standoff Missile, $300 million for classified activities, and $2 billion across the Pentagon for cybersecurity and artificial intelligence.",
       "sources": [
         {
-          "name": "House Appropriations Committee",
-          "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
         },
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+        },
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-rule-2026-12-10",
+      "subsection": "ndaa",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "House blocks debate on the defense policy bill, 197-224",
+      "summary": "Stars and Stripes reported Dec. 10 that fourteen Republicans joined Democrats to defeat a procedural vote, 197-224, that would have opened debate on the $1.15 trillion defense policy bill and an extension of Section 702 of the Foreign Intelligence Surveillance Act. The House Clerk's roll call records the failure of H. Res. 1691, the rule for H.R. 11244, the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and H.R. 11245, the Foreign Intelligence Accountability Act. Stars and Stripes said the failed vote leaves the annual authorization in jeopardy, that the policy bill has become law every year for more than six decades, and that Republican leadership had not found a path forward in either chamber with only a few legislative days left.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
+        },
+        {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026351"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-ai-incidents-2026-12-10",
+      "subsection": "ndaa",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "headline": "Both NDAA texts would make the Pentagon report unsafe and unintended AI incidents",
+      "summary": "DefenseScoop reported Dec. 10 that both the House and Senate fiscal 2027 defense policy bills, released this week, include a provision requiring the Defense Department to stand up a department-wide program to report, track, analyze, and remediate covered artificial-intelligence incidents and deficiencies. DefenseScoop said the secretary would designate an official to lead it, and that annual reports to the congressional defense committees from 2027 through 2031 would have to count incidents that resulted in the death or bodily harm of a U.S. service member. DefenseScoop said Section 1542 of both texts calls for prompt reporting and does not keep a 72-hour deadline that an earlier Senate proposal would have set for contractors learning of an acute national-security risk, such as suspected theft of model weights. Hamza Chaudhry of the Future of Life Institute told DefenseScoop that if the House version wins, unclassified disclosure reports would not be made public.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
         }
       ]
     },
@@ -61,56 +97,6 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-ai-incidents-2026-12-10",
-      "subsection": "ndaa",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Both NDAA texts would make the Pentagon report unsafe and unintended AI incidents",
-      "summary": "DefenseScoop reported Dec. 10 that both the House and Senate fiscal 2027 defense policy bills, released this week, include a provision requiring the Defense Department to stand up a department-wide program to report, track, analyze, and remediate covered artificial-intelligence incidents and deficiencies. DefenseScoop said the secretary would designate an official to lead it, and that annual reports to the congressional defense committees from 2027 through 2031 would have to count incidents that resulted in the death or bodily harm of a U.S. service member. DefenseScoop said Section 1542 of both texts calls for prompt reporting and does not keep a 72-hour deadline that an earlier Senate proposal would have set for contractors learning of an acute national-security risk, such as suspected theft of model weights. Hamza Chaudhry of the Future of Life Institute told DefenseScoop that if the House version wins, unclassified disclosure reports would not be made public.",
-      "sources": [
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
-        }
-      ]
-    },
-    {
-      "id": "munitions-45b-2026-12-05",
-      "subsection": "approps",
-      "date": "2026-12-05",
-      "dateLabel": "Dec 5",
-      "headline": "Hurst says two years of critical munitions in the stopgap would be about $45 billion",
-      "summary": "Breaking Defense reported Dec. 5 that House defense appropriations chairman Ken Calvert said a continuing resolution through March is the focus, with some added defense funding, most likely for munitions, and possible limits on offensive operations against Iran. Pentagon comptroller Jules Hurst said that paying for fiscal 2026 and fiscal 2027 munitions together in that deal would be approximately $45 billion, for a list under the Munitions Acceleration Council. Rep. Jimmy Panetta said that figure was palatable. Calvert said he suspects the added defense funding will be less than $350 billion, and that Golden Dome, drones, F-35s, the industrial base, and shipbuilding could be left out. In a separate Breaking Defense report the same day, Sen. Ruben Gallego said he supports a stopgap into March with extra munitions money and no new funds for the Iran war.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
-        },
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
-        }
-      ]
-    },
-    {
-      "id": "reconciliation-stalled-2026-12-05",
-      "subsection": "reconciliation",
-      "date": "2026-12-05",
-      "dateLabel": "Dec 5",
-      "headline": "Vought still calls $1.5 trillion possible; Gallego says that figure is not realistic",
-      "summary": "Breaking Defense reported Dec. 5 that Office of Management and Budget director Russ Vought said a $1.5 trillion defense budget is possible, and that the fiscal 2027 budget is unlikely to be settled before 2027 starts. He said a Democratic takeover of Congress in 2027 takes reconciliation off the table as a Republican funding strategy. Sen. Ruben Gallego said a bipartisan $1.5 trillion budget next year is not realistic. In a second Breaking Defense report the same day, Rep. Ken Calvert said Republicans will have to fund leftover reconciliation priorities piecemeal, and that the Senate never took up a House package that included $60 billion for defense.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
-        },
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
         }
       ]
     }

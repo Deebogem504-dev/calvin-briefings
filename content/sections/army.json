@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-11",
-  "covers": "Nov 30–Dec 11, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 11. New: DVIDS reported Dec. 10 that the Army awarded $497,000 on Dec. 2 to 10 organizations in the Training Verse prize challenge, including an AI modeling-and-simulation pipeline. No new NETCOM or Army CIO release dated Dec. 11 was opened. No Dec. 10 or Dec. 11 contracts release was opened on war.gov. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Dec. 1 cloud war-game item was dropped so the modernization subsection stays at four.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: Breaking Defense reported Dec. 11 that the Army selected Oshkosh Defense for the Common Autonomous Multi-Domain Launcher-Medium mobility platform, with first vehicles due in the fourth quarter of fiscal 2027 and no dollar figure disclosed. The Department of War's Dec. 11 contracts release includes a $200 million Army award to D-Fend for counter-drone systems and a $27.8 million Adelphi award for spectrum sensing and radar research. No new NETCOM or Army CIO release dated Dec. 12–14 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -33,62 +33,6 @@
   ],
   "items": [
     {
-      "id": "training-verse-2026-12-10",
-      "subsection": "modernization",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 2–10",
-      "headline": "Army awards $497,000 to 10 Training Verse teams, including an AI simulation pipeline",
-      "summary": "DVIDS reported Dec. 10 that the Army awarded $497,000 in prizes to 10 organizations on Dec. 2 at I/ITSEC for the Army Training Verse challenge, run by Portfolio Acquisition Executive Command and Control / Counter Command and Control – Simulation, Training, Test and Threat with Central Florida Tech Grove. DVIDS said the effort drew 112 evaluated entries from 69 companies, and that 35 companies were invited to demonstrate. Emergency Response Simulations won $70,000 for an AI pipeline that DVIDS said generates simulation assets in roughly seven minutes, and Sabel Systems won $100,000 for a capstone that connects engineering and simulation tools. Chief technology officer Marwane Bahbaz said the Training Verse is meant to be a cloud-accessible, AI-enabled simulation enterprise.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
-        }
-      ]
-    },
-    {
-      "id": "obadal-landeuro-2026-12-04",
-      "subsection": "modernization",
-      "date": "2026-12-04",
-      "dateLabel": "Dec 4",
-      "headline": "Obadal says the Army fights with data, deep strike, autonomous close combat, and endurance",
-      "summary": "Army.mil reported Dec. 4 that Under Secretary of the Army Michael A. Obadal delivered the Day 2 keynote at LANDEURO 2026 in Wiesbaden. He said ground power is the most powerful non-nuclear lever for defending territory, infrastructure, and populations, and he described How the Army Fights as data convergence at machine speed, deep precision strike, close battle that pairs soldiers with autonomous platforms, and industrial endurance. He said the Army has fielded Fiscal Frontline and Weapon Systems 360 over the past year and consolidated 12 program executive offices into six capability portfolios. He highlighted industry prototypes of a next-generation precision-strike missile for existing HIMARS launchers, the Tactical Intelligence Targeting Access Node for fusing sensor data, and Infantry Last Tactical Mile contracts for autonomous resupply and casualty evacuation. Obadal said machines do not command people.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297246/under_secretary_obadal_outlines_how_the_army_fights_at_landeuro_2026"
-        }
-      ]
-    },
-    {
-      "id": "atec-ranges-2026-12-03",
-      "subsection": "modernization",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "ATEC says 150 companies want in on the permissive test ranges",
-      "summary": "Breaking Defense reported Dec. 3 that James Amato, technical director and deputy to the commander of Army Test and Evaluation Command, told I/ITSEC on Wednesday that the Permissive Test Range Initiative is off to a terrific start, with 150 companies indicating they want to participate. He said the Army has completed about two dozen test actions and is preparing 93 more, and that it is watching demand before adding ranges. Amato said the service is most interested in interceptors for counter-drone missions and long-range fires, that it has been getting vendors on ranges within 30 days, and that the next denied-environment test week is in February at Dugway Proving Ground. The first such period was in September at Camp Grayling.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/"
-        }
-      ]
-    },
-    {
-      "id": "iitsec-readiness-2026-12-04",
-      "subsection": "modernization",
-      "date": "2026-12-04",
-      "dateLabel": "Nov 30–Dec 4",
-      "headline": "Beeler says 2027 training work is about acceleration, including at Aberdeen Proving Ground-Orlando",
-      "summary": "DVIDS reported Dec. 4 that the Army was the lead service at I/ITSEC in Orlando from Nov. 30 to Dec. 3. Brig. Gen. Christine Beeler, program management executive for Simulation, Training, Test and Threat, said the systems the Army fields replicate real terrain, sensors, and shooters. DVIDS said Army Contracting Command Aberdeen Proving Ground-Orlando was among the organizations connecting modernization to readiness, and that a next-generation constructive simulation models logistics consumption, distribution, and risk. Beeler said leaders outlined a persistent training ecosystem that blends cloud-based simulations, digital twins, artificial intelligence, and secure interoperability with partner nations, and that 2027 is about acceleration, not conceptualization.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/580747/army-connects-training-modernization-overall-combat-readiness-itsec-2026"
-        }
-      ]
-    },
-    {
       "id": "taylor-landeuro-2026-12-07",
       "subsection": "leadership",
       "date": "2026-12-07",
@@ -103,44 +47,44 @@
       ]
     },
     {
-      "id": "recruiting-precision-2026-12-03",
-      "subsection": "leadership",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Davis says recruiting will target cyber, unmanned systems, and air defense",
-      "summary": "Defense News reported Dec. 3 that Lt. Gen. Johnny Davis, head of Army recruiting, said Wednesday at the Initial Military Training Leaders Forum that the service is shifting from volume to precision recruiting for high-priority jobs. He named precision fires, unmanned systems, air defense artillery, and cyber and electronic jobs among the hottest military occupational specialties. Davis said GOArmy.com will add more information on those jobs and a way for applicants to talk with someone in the field, and that the command is using artificial intelligence to provide more information before a recruit decides. Command Sgt. Maj. Joseph Wilson said artificial intelligence will also help match a recruit's interests to a specialty, though he did not name the tools.",
+      "id": "oshkosh-caml-2026-12-11",
+      "subsection": "modernization",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 10–11",
+      "headline": "Army selects Oshkosh to build the CAML-Medium autonomous launcher base",
+      "summary": "Breaking Defense reported Dec. 11 that the Army selected Oshkosh Defense to provide the autonomous mobility platform for the Common Autonomous Multi-Domain Launcher-Medium, which the company announced Thursday. Breaking Defense said the platform is the self-driving, optionally crewed vehicle base that transports, loads, and unloads separate munitions pallets, and that Oshkosh is integrating Forterra's AutoDrive, Raytheon's weapons systems manager, and Hiab's MULTILIFT load handling. Jeff Heggemeier, vice president and general manager, told Breaking Defense the first vehicles are scheduled for the fourth quarter of fiscal 2027. Oshkosh declined to give the value of the other-transaction agreement, and the Army's Portfolio Acquisition Executive for Fires did not comment by press time.",
       "sources": [
         {
-          "name": "Defense News",
-          "url": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/"
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
         }
       ]
     },
     {
-      "id": "a2r2-vigilant-2026-12-02",
-      "subsection": "leadership",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "Army Reserve invites eight allies to train at Vigilant Eagle in 2027",
-      "summary": "Army.mil reported Dec. 2 that Lt. Gen. Robert D. Harter, chief of Army Reserve, hosted the Allied Army Reserve Roundtable on Oct. 14 at the Association of the United States Army annual meeting, with senior reserve leaders from Australia, Estonia, France, Germany, Japan, the Philippines, Poland, and the United Kingdom. Harter invited the allies to observe or take part in Operation Vigilant Eagle, an Army Reserve exercise scheduled for summer 2027 in California that the article said will prepare thousands of reserve soldiers for a simulated large-scale combat operation spanning hundreds of miles. Army Reserve leaders said only 20 to 25 percent of the U.S. population is physically eligible to serve. The article said the initial discussion covered training ranges, physical fitness, medical, signal, cyber, and combat sustainment support.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297199/no_army_stands_ready_alone"
-        }
-      ]
-    },
-    {
-      "id": "dci-jblm-2026-12-01",
-      "subsection": "leadership",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Army says JBLM fielded counter-drone gear as it published an infrastructure guide",
-      "summary": "DVIDS reported Dec. 1 that the Army and six federal agencies released the Defense Critical Infrastructure Community Coordination Guide on Nov. 19 at Joint Base Lewis-McChord. Acting Army Secretary Adam Telle said power projection relies on civilian-owned energy, transportation, telecommunications, fuel, and port systems. The article said Joint Interagency Task Force 401 conducted its first fielding of counter-unmanned aircraft equipment under the Domestic Shield program at the base, pairing the gear with trained operators and local law enforcement. Lt. Gen. Matthew McFarlane, I Corps commander, asked commanders and Puget Sound utility, port, and government partners to keep using the guide.",
+      "id": "training-verse-2026-12-10",
+      "subsection": "modernization",
+      "date": "2026-12-10",
+      "dateLabel": "Dec 2–10",
+      "headline": "Army awards $497,000 to 10 Training Verse teams, including an AI simulation pipeline",
+      "summary": "DVIDS reported Dec. 10 that the Army awarded $497,000 in prizes to 10 organizations on Dec. 2 at I/ITSEC for the Army Training Verse challenge, run by Portfolio Acquisition Executive Command and Control / Counter Command and Control – Simulation, Training, Test and Threat with Central Florida Tech Grove. DVIDS said the effort drew 112 evaluated entries from 69 companies, and that 35 companies were invited to demonstrate. Emergency Response Simulations won $70,000 for an AI pipeline that DVIDS said generates simulation assets in roughly seven minutes, and Sabel Systems won $100,000 for a capstone that connects engineering and simulation tools. Chief technology officer Marwane Bahbaz said the Training Verse is meant to be a cloud-accessible, AI-enabled simulation enterprise.",
       "sources": [
         {
           "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/printable/580515"
+          "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
+        }
+      ]
+    },
+    {
+      "id": "dfend-cuas-2026-12-11",
+      "subsection": "contracts",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Detroit Arsenal awards D-Fend a $200 million counter-drone contract",
+      "summary": "The Department of War said Dec. 11 that D-Fend Solutions AD Inc. of McLean, Virginia, was awarded a $200,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said 76 bids were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 10, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A037).",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
         }
       ]
     },
@@ -187,17 +131,18 @@
       ]
     },
     {
-      "id": "flytrap-cema-2026-12-01",
+      "id": "ku-spectrum-2026-12-11",
       "subsection": "network",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "V Corps is folding Project FlyTrap sensor data into the corps network",
-      "summary": "Army.mil reported Dec. 1 that V Corps and the Defense Innovation Unit-Kentucky have formed a partnership so the 2nd Cavalry Regiment can run the latest Project FlyTrap iteration along NATO's eastern flank. The article said FlyTrap integrates mobile counter-unmanned aerial systems, electronic warfare, and unmanned aircraft inside battalion formations, and that Col. Kirk Daniels, the corps cyber-electromagnetic activities director, is feeding frontline sensor data into the higher-echelon common operational picture. Col. Timothy Price, the regiment commander, said counter-drone systems cannot stay tied to static defense. The regiment is preparing Phase II and multinational validation during Exercise SWORD 2027.",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Adelphi awards Kansas $27.8 million for spectrum sensing and MIMO radar",
+      "summary": "The Department of War said Dec. 11 that the University of Kansas Center for Research Inc. of Lawrence, Kansas, was awarded a $27,832,500 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for fundamental research and development supporting electromagnetic spectrum sensing, direction finding, and multiple-input, multiple-output radar. The department said one bid was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 10, 2031. Army Contracting Command, Adelphi, Maryland, is the contracting activity (W911QX-27-D-A002).",
       "sources": [
         {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297172/v_corps_2nd_cavalry_regiment_enable_maneuver_convergence_through_project_flytrap"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
         }
       ]
-    }  ]
+    }
+  ]
 }

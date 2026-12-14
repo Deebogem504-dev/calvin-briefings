@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-11",
-  "covers": "Nov 30–Dec 11, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 11. New: CISA on Dec. 10 added four exploited vulnerabilities, including Palo Alto PAN-OS, Windows IIS, JetBrains TeamCity, and Fortinet FortiAnalyzer and FortiManager. Federal News Network reported Dec. 10 that Kirsten Davies, at her national cyber director hearing, defended the CMMC pause; the committee was scheduled to vote Friday morning. The Dec. 7 Exchange webmail item was dropped because its Dec. 10 due date passed and it is no longer the current patching priority. The Dec. 9 additions, due Dec. 12, remain the shortest deadline. No CISA Known Exploited Vulnerabilities alert dated Dec. 11 was opened. No new Army network incident was opened.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: CISA on Dec. 11 added an exploited Vite flaw, CVE-2026-140097, due Dec. 14. Microsoft said the same day that the .NET NemesIIS flaw and a Windows IIS flaw are being exploited, including with the ARTEX framework, and that servers need the Dec. 8 and Dec. 10 patches plus a reboot. The Dec. 9 and Dec. 10 catalog items were removed after their shortest federal due dates, Dec. 12 and Dec. 13, passed. The Palo Alto PAN-OS flaw from that Dec. 10 batch remains due Dec. 24. CyberScoop reported the Senate homeland panel advanced Kirsten Davies and Michael LoSapio on 7-5 votes. Federal News Network reported a Friday memo giving agencies 90 days to assess internet-facing systems. No CISA Known Exploited Vulnerabilities alert dated Dec. 12, 13, or 14 was opened. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,16 +25,16 @@
   ],
   "items": [
     {
-      "id": "kev-four-2026-12-10",
+      "id": "kev-vite-2026-12-11",
       "subsection": "kev",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "CISA adds four exploited flaws, including Palo Alto PAN-OS, Windows, and Fortinet",
-      "summary": "CISA said Dec. 10 that it added four vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog sets a Dec. 13, 2026, due date for CVE-2026-105519 in Microsoft Windows, CVE-2026-136858 in JetBrains TeamCity, and CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager, and a Dec. 24 due date for CVE-2026-0342 in Palo Alto Networks PAN-OS. The catalog says an unauthenticated attacker can execute code through Windows IIS when an application uses ASP.NET Forms authentication and configuration-based access restrictions, can take over a TeamCity build agent, and can run administrative commands on the Fortinet products through crafted web requests. It says the PAN-OS flaw is in SAML authentication and can cause a denial of service or unauthorized requests to internal services, and that ransomware use is unknown for all four.",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "CISA adds an exploited Vite flaw, due today, that can inject code",
+      "summary": "CISA said Dec. 11 that it added one vulnerability to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-140097, a Vite improper encoding or escaping of output flaw. The catalog sets a Dec. 14, 2026, due date and says an unauthenticated remote attacker can inject code through crafted module identifiers, and that successful exploitation can result in arbitrary code execution. The catalog lists ransomware use as unknown. CISA said Binding Operational Directive 26-04 requires federal civilian agencies to prioritize cataloged flaws on publicly exposed assets that grant total control after exploitation.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
         },
         {
           "name": "CISA KEV catalog",
@@ -43,48 +43,16 @@
       ]
     },
     {
-      "id": "kev-six-2026-12-09",
-      "subsection": "kev",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "CISA adds six exploited flaws, including Cisco email, F5 BIG-IP, and .NET",
-      "summary": "CISA said Dec. 9 that it added six vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The catalog sets a Dec. 12, 2026, due date for CVE-2026-131530 in Cisco Secure Email Gateway, CVE-2026-145717 in F5 BIG-IP Access Policy Manager, CVE-2026-142748 in Microsoft .NET Framework, and CVE-2026-52910 in the Linux kernel, and a Dec. 23 due date for CVE-2026-144435 in F5 AI Guardrails and Red Team and for CVE-2026-23871 in WhatsApp. The catalog says an unauthenticated attacker can reach root-level command execution on the Cisco gateway through crafted SMTP headers, can execute code in the BIG-IP traffic microkernel when a virtual-desktop profile is configured, and can execute code on an affected ASP.NET application through a crafted request path. CISA said Binding Operational Directive 26-04 requires federal civilian agencies to prioritize cataloged flaws on publicly exposed assets that grant total control after exploitation.",
+      "id": "microsoft-iis-2026-12-11",
+      "subsection": "incidents",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Microsoft says attackers are exploiting ASP.NET and IIS flaws, including with ARTEX",
+      "summary": "Microsoft said Dec. 11 that it is tracking active exploitation of CVE-2026-142748, which it calls NemesIIS, a remote-code-execution flaw in the ASP.NET runtime compilation pipeline of .NET Framework, and of CVE-2026-105519, an IIS flaw that can let an unauthenticated attacker bypass access restrictions and, in some configurations, execute code. Microsoft said it patched the .NET flaw in the Dec. 8 security updates and the IIS flaw in an out-of-band update on Dec. 10, and that affected servers must be rebooted. Microsoft Threat Intelligence said it directly observed the ARTEX agentic offensive framework in many attacks exploiting the .NET flaw, and that it assesses attackers are highly likely to use such frameworks to speed exploitation of the IIS flaw.",
       "sources": [
         {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
-      "id": "davies-ncd-2026-12-10",
-      "subsection": "trends",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Davies defends the CMMC pause at her national cyber director hearing",
-      "summary": "Federal News Network reported Dec. 10 that Kirsten Davies, nominee for national cyber director and the Defense Department's chief information officer for nearly a year, told senators she would work with Congress on frontier-model safety testing and that mandatory reporting of AI agents breaking out of training networks is a great idea. She said she would characterize the CMMC pause differently from a claim that she made it easier to steal defense information: she called CMMC a pre-acquisition requirement certification and said the pause was meant to move from a point-in-time check-the-box exercise to a dynamic posture, and she wanted Secretary Pete Hegseth to have space to finish the review. She said two enterprise agreements she has announced saved $2.5 billion over the next five years, and that the Defense Department CIO does not have acquisition authority. Federal News Network said the committee was scheduled to vote on the nomination Friday morning.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/senators-press-davies-on-cyber-staffing-spending-amid-ai-concerns/"
-        }
-      ]
-    },
-    {
-      "id": "cmmc-lawsuit-2026-12-09",
-      "subsection": "trends",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "A CMMC assessor sues to stop the Pentagon's pause on third-party audits",
-      "summary": "Federal News Network reported Dec. 9 that Cybersec Investments, a CMMC Third Party Assessment Organization, sued the Defense Department in the U.S. District Court for the Eastern District of Virginia over the suspension of CMMC phase-two third-party assessments. The complaint alleges the suspension violates the Administrative Procedure Act and asks the court to prohibit the department from continuing to enforce it. Managing partner Fernando Machado said the firm is not seeking monetary damages and wants the program restored, and that the complaint puts lost revenue at $726,000 from 15 cancelled assessments. Federal News Network said DoD CIO Kirsten Davies directed the suspension in July for a review that was supposed to last 60 days, that the phase-two requirements had been set to take effect Nov. 10, and that the department declined to comment.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
         }
       ]
     },
@@ -103,6 +71,48 @@
       ]
     },
     {
+      "id": "trump-cyber-memo-2026-12-11",
+      "subsection": "trends",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Trump gives agencies 90 days to inventory and assess internet-facing systems",
+      "summary": "Federal News Network reported Dec. 11 that a national security memo released Friday evening directs agencies to keep an inventory of internet-facing information-technology and operational-technology systems and, within 90 days, assess them, set remediation timelines, and remove internet exposure where it is not operationally necessary. The memo also directs a roadmap to remove or replace end-of-life systems within one year, tells agencies to use artificial intelligence in cyber defense where possible, and gives CISA 90 days to plan zero-trust replacements for systems that cannot be patched. Nicholas Leiserson, president of the Center for Advancing Cybersecurity at the Institute for Security and Technology, told Federal News Network the memo is directionally correct and wholly insufficient because it identifies no funding and cyber staff are already thin.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+        }
+      ]
+    },
+    {
+      "id": "davies-committee-2026-12-11",
+      "subsection": "trends",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Senate panel advances Davies and LoSapio on party-line 7-5 votes",
+      "summary": "CyberScoop reported Dec. 11 that the Senate Homeland Security and Governmental Affairs Committee approved Kirsten Davies to be national cyber director and Michael LoSapio to be director of the Cybersecurity and Infrastructure Security Agency, each by a 7-5 party-line vote at a meeting called by Chairman Rand Paul. CyberScoop said LoSapio, whose background includes work at Palantir, already had holds from Sens. Thom Tillis and Ron Wyden that threaten to block a floor vote. CyberScoop said CISA has lacked a Senate-confirmed director since January 2025.",
+      "sources": [
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/"
+        }
+      ]
+    },
+    {
+      "id": "cmmc-lawsuit-2026-12-09",
+      "subsection": "trends",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9",
+      "headline": "A CMMC assessor sues to stop the Pentagon's pause on third-party audits",
+      "summary": "Federal News Network reported Dec. 9 that Cybersec Investments, a CMMC Third Party Assessment Organization, sued the Defense Department in the U.S. District Court for the Eastern District of Virginia over the suspension of CMMC phase-two third-party assessments. The complaint alleges the suspension violates the Administrative Procedure Act and asks the court to prohibit the department from continuing to enforce it. Managing partner Fernando Machado said the firm is not seeking monetary damages and wants the program restored, and that the complaint puts lost revenue at $726,000 from 15 cancelled assessments. Federal News Network said DoD CIO Kirsten Davies directed the suspension in July for a review that was supposed to last 60 days, that the phase-two requirements had been set to take effect Nov. 10, and that the department declined to comment.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
+        }
+      ]
+    },
+    {
       "id": "dow-cyber-jobs-2026-12-08",
       "subsection": "trends",
       "date": "2026-12-08",
@@ -113,20 +123,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagon-turns-to-data-to-fill-24000-vacant-cyber-jobs/"
-        }
-      ]
-    },
-    {
-      "id": "aof-cisa-2026-11-30",
-      "subsection": "trends",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "CISA says agentic attack frameworks have hit federal and critical infrastructure networks",
-      "summary": "CISA said Nov. 30 that it has observed attackers using agentic offensive frameworks, including ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to speed and scale intrusions. CISA said that as of November 2026 it had responded to numerous such incidents at federal civilian agencies, state and local governments, and critical infrastructure organizations. CISA said the frameworks do not change the techniques or the vulnerabilities attackers use. CISA told defenders to reduce internet-facing assets, patch highest-risk flaws, use phishing-resistant multifactor authentication, and watch for high-volume bursts and disabled security tools.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
         }
       ]
     }

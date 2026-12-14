@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-11",
-  "covers": "Nov 30–Dec 11, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 11. New: Tom's Hardware reported Dec. 10 that Cochise County's Planning and Zoning Commission voted 7-2 on Dec. 9 to give SpaceX provisional zoning approval for a six-gigawatt Colossus 3 data center. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 10 or Dec. 11 was opened.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: Tom's Hardware reported Dec. 12 that ERCOT found 286 of 429 data-center grid applications had no customer yet, and on Dec. 14 that Solidigm plans to show a 2.5-terabit, five-bit NAND device in February. The Army's Dec. 7 offer of land at nine posts remains the installation-level item. No separate Department of War data-center contract award dated Dec. 12–14 was opened. The networking and power subsections have no new item this edition.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "texas-phantom-dc-2026-12-12",
+      "subsection": "capacity",
+      "date": "2026-12-12",
+      "dateLabel": "Dec 12",
+      "headline": "Tom's Hardware: ERCOT says two-thirds of data-center grid requests have no customer",
+      "summary": "Tom's Hardware reported Dec. 12 that the Electric Reliability Council of Texas found 286 of 429 data centers requesting a grid connection did not yet have a customer, about two-thirds of the applications. Tom's Hardware said ERCOT reclassified 18 of 252 applications in the first batch, including a 400-megawatt project that paused construction because of the change. Tom's Hardware said the finding matches a Wood Mackenzie estimate that two-thirds of the electricity AI data centers have requested will not materialize, and that the gap makes the future load harder to forecast.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"
+        }
+      ]
+    },
     {
       "id": "colossus3-zoning-2026-12-10",
       "subsection": "capacity",
@@ -71,6 +85,20 @@
       ]
     },
     {
+      "id": "solidigm-plc-2026-12-14",
+      "subsection": "storage",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Tom's Hardware: Solidigm plans a 2.5-terabit, five-bit NAND chip for hyperscale SSDs",
+      "summary": "Tom's Hardware reported Dec. 14 that Solidigm plans to disclose a 2.5-terabit, 240-layer penta-level-cell NAND device at the International Solid-State Circuits Conference in February, for read-intensive hyperscale solid-state drives. Tom's Hardware said the chip stores five bits per cell, estimated the die at about 83 square millimeters and about 31 gigabits per square millimeter, and said that is about 20 percent more capacity per package than a 2-terabit device from Kioxia and SanDisk. Tom's Hardware said Solidigm has not published performance, endurance, or retention figures, and that the narrower voltage margins make the memory a poor fit for write-heavy workloads.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds"
+        }
+      ]
+    },
+    {
       "id": "nand-spot-2026-12-09",
       "subsection": "storage",
       "date": "2026-12-09",
@@ -81,104 +109,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
-        }
-      ]
-    },
-    {
-      "id": "micron-nand-2026-12-05",
-      "subsection": "storage",
-      "date": "2026-12-05",
-      "dateLabel": "Dec 5",
-      "headline": "Micron's CEO says the company is pretty much out of mobile NAND",
-      "summary": "Tom's Hardware reported Dec. 5 that Micron chief executive Sanjay Mehrotra told the UBS Global Technology and AI Conference that the company de-emphasized mobile NAND last year and is pretty much out of mobile NAND now. He said execution on data-center solid-state drives has been strong, that Micron has continued to gain share there, and that this is the high-growth, high-margin part of the NAND business. Tom's Hardware said the comments follow Micron's December 2025 decision to leave the Crucial retail client memory and storage business and shift wafer capacity toward strategic artificial-intelligence and data-center customers.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
-        }
-      ]
-    },
-    {
-      "id": "xai-gas-2026-12-05",
-      "subsection": "power",
-      "date": "2026-12-05",
-      "dateLabel": "Dec 5",
-      "headline": "Tom's Hardware: a pipeline feeding xAI's Colossus 2 vented 219 tonnes of gas",
-      "summary": "Tom's Hardware reported Dec. 5 that on Oct. 5 a compressor station at Lake Cormorant, a few miles from xAI's Colossus 2 data center, released an estimated 219 tonnes, or 12 million cubic feet, of natural gas in 20 minutes. Tom's Hardware said the compressor is operated by Texas Gas Transmission and feeds temporary truck-mounted turbines at the site, and that the release is only indirectly related to the data center. It said Data Desk, citing the Netherlands Space Research Organization, reported a plume 3.4 miles long. Tom's Hardware said the vent was triggered by a loss of pressure in the compressor's safety systems, and that Boardwalk said the system functioned as designed.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-grid-2026-12-03",
-      "subsection": "power",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Nvidia says flexible data centers could free about 100 gigawatts on the U.S. grid",
-      "summary": "Nvidia said Dec. 3 that Warren Barkley and Vladimir Troy told a GTC Washington session that the next generation of data centers can ease demand when the grid is strained and increase computing when power is available. Barkley said about 100 gigawatts of U.S. grid capacity could open up if data centers curtailed power 0.5 percent of the time, about 44 hours a year. Nvidia said that after its Eos data center in Santa Clara showed it could reduce demand on request, Silicon Valley Power offered to raise capacity 25 percent, from about 9 megawatts to 11 megawatts. Troy said systems designed to run on 45 degrees Celsius coolant can use dry coolers and ambient air instead of evaporative cooling, and that Switch is already deploying data centers that no longer use evaporative cooling.",
-      "sources": [
-        {
-          "name": "Nvidia",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
-        }
-      ]
-    },
-    {
-      "id": "amd-server-memory-2026-12-02",
-      "subsection": "storage",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "AMD's CTO says a weaker PC market will free memory for servers",
-      "summary": "Tom's Hardware reported Dec. 2 that AMD Chief Technology Officer Mark Papermaster, speaking with Chief Financial Officer Jean Hu at the UBS Global Technology and AI Conference, said rising memory prices will bring a decline across the client lineup. Papermaster said AMD is forecasting a sequential decline and a unit decline next year, and that the shift would free up more memory for servers. Tom's Hardware said Hu told the same conference that AMD expects to double data-center revenue next year and more than double revenue for data-center GPUs. Tom's Hardware said AMD's most recent earnings showed data-center revenue of $8.5 billion, more than double the $3.7 billion from client and gaming.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
-        }
-      ]
-    },
-    {
-      "id": "eero-enterprise-2026-12-01",
-      "subsection": "networking",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Amazon offers Eero Enterprise as a per-device Wi-Fi subscription",
-      "summary": "Tom's Hardware reported Dec. 1 that Amazon launched Eero Enterprise, combining existing Eero hardware, cloud management, and AI network tools under a per-device subscription that includes 24/7 support and a limited lifetime warranty. Tom's Hardware said the service covers the Eero PoE 7, Outdoor 7, Signal, and PoE Gateway, plus a new Layer 3 Eero Switch in 24- or 48-port models, with or without Power over Ethernet, and a new Eero Directional 7. The switch has 2.5 GbE access ports, two 10 GbE ports, and two SFP28 ports. Tom's Hardware said Amazon has been using the service at about a dozen fulfillment centers and roughly 1,000 access points, and that Whole Foods, Five Guys, and the Boston Celtics office and practice facility are also deployed.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks"
-        }
-      ]
-    },
-    {
-      "id": "ebs-adaptive-2026-11-30",
-      "subsection": "storage",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "AWS says new EBS volumes bill for data stored, not the size provisioned",
-      "summary": "AWS said Nov. 30 that Amazon EBS Adaptive Volumes charge for the data stored on a volume rather than the size provisioned, for both General Purpose and Provisioned IOPS types. AWS said gp3a volumes can cut storage cost by up to 50 percent versus gp3 for volumes over 250 GB, and that io2a volumes can cut cost by up to 25 percent versus io2, with the same performance and durability. AWS said gp3a does not include baseline IOPS and throughput, that storage is priced at the same per-gigabyte rates as gp3 and io2, and that a price up to 28 percent lower applies automatically once stored data passes 500 GB. AWS said customers can convert gp3 to gp3a and io2 to io2a with Elastic Volumes without downtime, and that Adaptive Volumes are available in most AWS regions.",
-      "sources": [
-        {
-          "name": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/"
-        }
-      ]
-    },
-    {
-      "id": "google-wallonia-2026-11-30",
-      "subsection": "power",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30",
-      "headline": "Tom's Hardware: Belgium orders Google to stop a data center built without a permit",
-      "summary": "Tom's Hardware reported Nov. 30 that Belgian authorities ordered Google to stop construction of its Wallonia data centers, saying work continued without a permit. Tom's Hardware said Google had applied to change the cooling system from air cooling to water cooling that would draw from the River Sambre, that the change was first approved, and that protests reversed the approval. It said Wallonia official Raphaël Stokis told RTBF that inspectors found the structural work almost finished even though the permit had been refused, and that he verbally told 300 workers to stop. Tom's Hardware said Wallonia government spokesperson Nicolas Yernaux told AFP that Google is committing a major offence.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland"
         }
       ]
     }

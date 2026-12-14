@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 10",
-      "headline": "CISA adds four exploited flaws, including Palo Alto, Windows, and Fortinet",
-      "item": "kev-four-2026-12-10",
-      "href": "cyber.html#kev"
-    },
-    {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 10",
-      "headline": "Anthropic rates automated AI research risk uncertain and delays pretraining",
-      "item": "anthropic-risk-2026-12-10",
-      "href": "ai.html#anthropic"
-    },
-    {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 10",
-      "headline": "Meink: Golden Dome interceptors target on-orbit tests next year",
-      "item": "meink-sbi-2026-12-10",
-      "href": "dow.html#goldendome"
-    },
-    {
       "section": "budget",
       "label": "BUDGET",
-      "dateLabel": "Dec 9",
-      "headline": "House stopgap still awaits the Senate; funding expires Dec. 11",
+      "dateLabel": "Dec 11–13",
+      "headline": "Trump signs the stopgap; most funding runs through March 19",
       "item": "house-cr-2026-12-09",
       "href": "budget.html#approps"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 10",
-      "headline": "Army pays $497,000 for Training Verse simulation tools",
-      "item": "training-verse-2026-12-10",
+      "dateLabel": "Dec 11",
+      "headline": "Army picks Oshkosh for the CAML-Medium autonomous launcher",
+      "item": "oshkosh-caml-2026-12-11",
       "href": "army.html#modernization"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 11",
+      "headline": "Anduril, Palantir, and SpaceX win the vehicle-orchestrator challenge",
+      "item": "avo-winners-2026-12-11",
+      "href": "dow.html#acquisition"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 10",
-      "headline": "Davies defends the CMMC pause at her cyber-director hearing",
-      "item": "davies-ncd-2026-12-10",
-      "href": "cyber.html#trends"
+      "dateLabel": "Dec 11",
+      "headline": "Microsoft says ASP.NET and IIS flaws are under active attack",
+      "item": "microsoft-iis-2026-12-11",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 11",
+      "headline": "OpenAI ships GPT-6.3 Astra with native audio, video, and a long run mode",
+      "item": "gpt-63-astra-2026-12-11",
+      "href": "ai.html#openai"
+    },
+    {
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 11",
+      "headline": "Dell puts Nvidia Vera CPUs in two new servers",
+      "item": "dell-vera-2026-12-11",
+      "href": "partners.html#dell"
     }
   ]
 }

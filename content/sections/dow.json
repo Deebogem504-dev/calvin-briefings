@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-11",
-  "covers": "Nov 30–Dec 11, 2026",
-  "readFirst": "Covers Nov. 30–Dec. 11. New: Breaking Defense reported Dec. 10 that Air Force Secretary Troy Meink said the Space Force is targeting on-orbit tests next year of Golden Dome space-based interceptors if fiscal 2027 funding is approved. The Department of War reported Dec. 10 that 18 states submitted nominations for the Next Great American Base. No new Secretary of War release dated Dec. 11 was opened. No Dec. 10 or Dec. 11 contracts release was opened on war.gov. The Dec. 1 Collaborative Combat Aircraft item was dropped so operations stays at four. Federal News Network's Dec. 10 personal-property rules, including a March 2027 CMMC Level 2 deadline for movers that handle sensitive information, were not filed. The Nov. 30 Salesforce vehicle remains the latest enterprise award in this file. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-14",
+  "covers": "Dec 7–14, 2026",
+  "readFirst": "Covers Dec. 7–14. New: the Department of War said Dec. 11 that Anduril, Palantir, and SpaceX won the Autonomous Vehicle Orchestrator prize challenge. Air & Space Forces Magazine reported Dec. 11 that the Senate-passed stopgap leaves out the Pentagon's requested $5 billion Golden Dome anomaly; the White House said the president signed that bill on Dec. 12. No new Secretary of War release dated Dec. 12–14 was opened. No contracts release dated Dec. 12 or Dec. 14 was opened; the Dec. 11 list is the latest. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -43,6 +43,20 @@
       ]
     },
     {
+      "id": "avo-winners-2026-12-11",
+      "subsection": "acquisition",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11",
+      "headline": "Anduril, Palantir, and SpaceX win the autonomous vehicle orchestrator challenge",
+      "summary": "The Department of War said Dec. 11 that Anduril Industries, Palantir Technologies, and SpaceX won the Autonomous Vehicle Orchestrator prize challenge, with software meant to let one operator command a mixed fleet of unmanned vehicles across domains. Senior Chief Petty Officer Max Strasiser, chief operating officer for Project Agincourt, said the orchestrator reverses the old model in which several people were needed for one unmanned system, using voice, text, and agentic planning tools. The Defense Innovation Unit launched the challenge in January 2026, received more than 200 submissions, and ran live and simulation tests with unmanned surface vessels. The department said the awards are meant to keep that pace, and that next steps are cheaper integration of new unmanned systems, scaling across air, surface, and ground, and moving the prototype toward production.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
+        }
+      ]
+    },
+    {
       "id": "adl-essm-2026-12-08",
       "subsection": "acquisition",
       "date": "2026-12-08",
@@ -53,6 +67,24 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
+        }
+      ]
+    },
+    {
+      "id": "golden-dome-cr-2026-12-12",
+      "subsection": "goldendome",
+      "date": "2026-12-12",
+      "dateLabel": "Dec 11–12",
+      "headline": "The signed stopgap leaves out the $5 billion Golden Dome request",
+      "summary": "Air & Space Forces Magazine reported Dec. 11 that the Senate approved the stopgap 82-14 about three hours before funding would have run out, and that the bill does not include the Pentagon's request for a $5 billion anomaly for Golden Dome. The magazine said Golden Dome's funding to date has come almost entirely through the reconciliation law, that the fiscal 2026 appropriation the stopgap extends included no program funds, and that without the anomaly the program still has what remains of the $24 billion from that law, though leaders have warned of delays. The White House said the president signed that bill, H.R. 1520, on Dec. 12.",
+      "sources": [
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
+        },
+        {
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
         }
       ]
     },
@@ -71,66 +103,6 @@
       ]
     },
     {
-      "id": "golden-dome-livefire-2026-12-05",
-      "subsection": "goldendome",
-      "date": "2026-12-05",
-      "dateLabel": "Dec 5",
-      "headline": "Hegseth says Golden Dome has already had a live-fire command-and-control test",
-      "summary": "Secretary of War Pete Hegseth said Dec. 5 at the Reagan National Defense Forum in Simi Valley that the War Department is developing Golden Dome for America, modernizing nuclear forces and strategy, and deterring and defending against cyber threats. He said the department has already conducted a live-fire event that successfully demonstrated key aspects of the shield's command-and-control and integration of other key capabilities. The Department of War's news story on the same remarks said he also urged Congress to pass the president's $1.5 trillion War Department funding bill so the industrial base can deliver what warfighters need.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/"
-        },
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
-        }
-      ]
-    },
-    {
-      "id": "battery-standards-2026-12-02",
-      "subsection": "acquisition",
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "headline": "Seven countries sign a non-binding pact on common military battery standards",
-      "summary": "The Department of War said Dec. 2 that it and Australia, Canada, France, Japan, New Zealand, the Republic of Korea, and the United Kingdom signed a non-binding statement of intent on advanced battery technologies for the warfighter. The department said the countries will explore common battery standards, shared supply-chain risk assessments, access to trusted suppliers, and ways to streamline development, certification, and fielding of energy-storage systems. Deputy Assistant Secretary of War for Defense Continuity and Mission Assurance Brett Armstrong said the effort supports priorities to accelerate capability delivery and guarantee access to materials, energy, and industrial capacity. The department said the International Capability and Energy Security Forum, founded in 2023, was the venue for the document.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/"
-        }
-      ]
-    },
-    {
-      "id": "pfd-autonomy-2026-12-01",
-      "subsection": "acquisition",
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "headline": "Seventeen nations worked an autonomy assurance clinic with the Super Intelligence Office",
-      "summary": "The Department of War Super Intelligence Office said Dec. 1 that it co-hosted the 14th Artificial Intelligence Partnership for Defense with the United Kingdom's Ministry of Defence in London, with 17 allied and partner nations. The office said this meeting was a hands-on technical and assurance clinic on super-intelligence-driven autonomy and uncrewed systems, rather than the briefings used at earlier meetings. It said the session identified pathways for mutual recognition of test data, compatible assurance cases, and technical interoperability. Cameron Stanley, the department's chief super intelligence officer, said the shared work is meant to build confidence to employ the technology.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/printable/580470"
-        }
-      ]
-    },
-    {
-      "id": "salesforce-dow-ea-2026-11-30",
-      "subsection": "acquisition",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 25–30",
-      "headline": "Navy awards a $413.8 million Salesforce vehicle for every DoW component except the Army",
-      "summary": "GovConWire reported Nov. 30 that the Department of War said Friday that Naval Information Warfare Command awarded Carahsoft Technology a potential five-year, $413.8 million contract on Wednesday, Nov. 25, for Salesforce commercial products and services. GovConWire said the single-award, firm-fixed-price, indefinite-delivery/indefinite-quantity contract has a five-year base ordering period and no options, uses one master end-user license agreement, sets minimum discounts off Salesforce federal price lists, and caps year-over-year increases on software and renewal costs. The Department of War will mandate the vehicle under Defense Federal Acquisition Regulation Supplement Subpart 208.74. GovConWire said every Department of War component may order except the Army, which awarded its own Salesforce contract on Jan. 26, and that the command received two offers after soliciting other than full and open competition.",
-      "sources": [
-        {
-          "name": "GovConWire",
-          "url": "https://www.govconwire.com/articles/carahsoft-414m-navy-salesforce-dow-enterprise-idiq-award"
-        }
-      ]
-    },
-    {
       "id": "ngab-states-2026-12-10",
       "subsection": "ops",
       "date": "2026-12-10",
@@ -141,52 +113,6 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/"
-        }
-      ]
-    },
-    {
-      "id": "autowarcom-milestones-2026-12-03",
-      "subsection": "ops",
-      "date": "2026-12-03",
-      "dateLabel": "Nov 30–Dec 3",
-      "headline": "Project Agincourt sets Dec. 4 and Dec. 31 deadlines for a new warfare command",
-      "summary": "A Department of War memorandum dated Nov. 30 directs Project Agincourt to reach initial operational capability for U.S. Autonomous Warfare Command by Oct. 1, 2027. Chief Executive Officer Owen West and Chief Operating Officer Max Strasiser wrote that the mission is to lead the department in autonomous warfare by integrating the Joint Force and industry to build and sustain scalable, cost-effective unmanned capabilities. The memo sets Dec. 4, 2026, to send implementation guidance to the Joint Force and to direct the services on robotics career fields and ratings, and Dec. 31, 2026, to confer with Congress on proposed acquisition and service-like authorities. DefenseScoop reported Dec. 2 that the memorandum says if legislation is not forthcoming, the defense secretary can delegate available authorities, and that the commander is to be nominated to the president by Jan. 7, 2027.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://media.defense.gov/2026/Dec/03/2004040318/-1/-1/1/ESTABLISHING-THE-PATHWAY-TO-U.S.-AUTONOMOUS-WARFARE-COMMAND.PDF"
-        },
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/"
-        }
-      ]
-    },
-    {
-      "id": "warren-dji-2026-12-06",
-      "subsection": "ops",
-      "date": "2026-12-06",
-      "dateLabel": "Dec 6",
-      "headline": "Tom's Hardware: F.E. Warren ordered seven DJI drones for counter-drone training",
-      "summary": "Tom's Hardware reported Dec. 6, citing Defence Blog, that F.E. Warren Air Force Base, which hosts Minuteman III missiles of the 90th Missile Wing, ordered seven DJI drones for the Security Operations Squadron's counter-small-unmanned-aircraft training. Tom's Hardware said the order covers two Air 3s, two Mini 5 Pro Fly More Combos, one Mavic 4 Pro, and two Avata 2 first-person-view kits. It said the Air Force cited DJI's roughly 80 to 85 percent share of the drone market and distinct radio signatures, and quoted contracting officer Patrick Enriquez calling them the exact devices adversaries are most likely to employ. Tom's Hardware said the Air Force will install software called RIZER to override stock firmware and air-gap the drones, and that an independent cyber audit found no malware or backdoors.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training"
-        }
-      ]
-    },
-    {
-      "id": "nato-30-2026-12-03",
-      "subsection": "ops",
-      "date": "2026-12-03",
-      "dateLabel": "Dec 3",
-      "headline": "Colby says NATO is moving toward a more European model of self-defense",
-      "summary": "The Department of War reported Dec. 3 that Undersecretary of War for Policy Elbridge Colby posted remarks ahead of a NATO foreign affairs ministers meeting in Brussels, saying NATO is moving quickly toward NATO 3.0, a model that relies more on European self-defense. Colby called the shift a historic success and said the War Department is leaning forward to promote it. The article quoted NATO Secretary General Mark Rutte's Nov. 23 speech saying the alliance is over-dependent on the United States, and that Germany plans to invest 3.5 percent of gross domestic product on core defense as early as 2029. Rutte said demand for defense equipment still far exceeds supply in Europe, the United States, and Canada.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/"
         }
       ]
     }
