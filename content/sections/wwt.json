@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: WWT published a Dec. 9 post on Cisco Live Protect shields for Nexus 9000 switches. No WWT post dated Dec. 11, 12, 13, or 14 was opened. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: WWT published a Dec. 14 post on protecting model weights, retrieval stores, and agent memory under its ARMOR framework. Other WWT posts dated Dec. 14, on agentic IT operations, a CrowdStrike-Zscaler opinion, and a DDN and NVIDIA academy session, were opened and not filed. No WWT post dated Dec. 15 was opened. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-armor-2026-12-14",
+      "subsection": "content",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "WWT says model weights and agent memory need their own recovery plan",
+      "summary": "WWT published a Dec. 14 post arguing that model weights, training lineage, retrieval stores, and agent memory often sit outside traditional backup policies. WWT said its ARMOR framework treats restore-only assets, including fine-tuned weights and agent memory, as needing immutable copies, and rebuildable assets, including retrieval stores, as needing the recipe preserved as well. WWT said poisoning can persist through backup cycles without looking like ransomware, and it cited OWASP guidance that data version control should allow a rollback when poisoning is detected. WWT said a restored model should be tested against preserved evaluation sets before it returns to production.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/ai-infrastructure-is-a-new-data-protection-problem-and-most-organizations-havent-noticed"
+        }
+      ]
+    },
     {
       "id": "wwt-live-protect-2026-12-09",
       "subsection": "content",

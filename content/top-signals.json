@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "budget",
-      "label": "BUDGET",
-      "dateLabel": "Dec 11–13",
-      "headline": "Trump signs the stopgap; most funding runs through March 19",
-      "item": "house-cr-2026-12-09",
-      "href": "budget.html#approps"
-    },
-    {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 11",
-      "headline": "Army picks Oshkosh for the CAML-Medium autonomous launcher",
-      "item": "oshkosh-caml-2026-12-11",
-      "href": "army.html#modernization"
+      "dateLabel": "Dec 14",
+      "headline": "Senate set to leave without confirming LaNeve as Army chief",
+      "item": "laneve-nomination-2026-12-14",
+      "href": "army.html#leadership"
     },
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 11",
-      "headline": "Anduril, Palantir, and SpaceX win the vehicle-orchestrator challenge",
-      "item": "avo-winners-2026-12-11",
-      "href": "dow.html#acquisition"
-    },
-    {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 11",
-      "headline": "Microsoft says ASP.NET and IIS flaws are under active attack",
-      "item": "microsoft-iis-2026-12-11",
-      "href": "cyber.html#incidents"
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 15",
+      "headline": "House splits the defense bill from FISA for a Tuesday retry",
+      "item": "ndaa-rules-2026-12-15",
+      "href": "budget.html#ndaa"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 11",
-      "headline": "OpenAI ships GPT-6.3 Astra with native audio, video, and a long run mode",
-      "item": "gpt-63-astra-2026-12-11",
+      "dateLabel": "Dec 14",
+      "headline": "OpenAI’s Skydive runs a Mac from speech, more than 10× faster",
+      "item": "skydive-2026-12-14",
       "href": "ai.html#openai"
+    },
+    {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 14",
+      "headline": "CISA updates NemesIIS guidance; catalog lists ransomware use",
+      "item": "microsoft-iis-2026-12-11",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "tech",
+      "label": "TECH",
+      "dateLabel": "Dec 15",
+      "headline": "Commerce licenses quantum gear and backside-power chip tools",
+      "item": "bis-quantum-2026-12-15",
+      "href": "tech.html#quantum"
     },
     {
       "section": "partners",
       "label": "PARTNERS",
-      "dateLabel": "Dec 11",
-      "headline": "Dell puts Nvidia Vera CPUs in two new servers",
-      "item": "dell-vera-2026-12-11",
-      "href": "partners.html#dell"
+      "dateLabel": "Dec 14",
+      "headline": "Red Hat used edge software on uncrewed systems at REPMUS",
+      "item": "redhat-repmus-2026-12-14",
+      "href": "partners.html#other"
     }
   ]
 }

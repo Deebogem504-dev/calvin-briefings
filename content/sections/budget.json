@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: the White House said the president signed H.R. 1520 on Dec. 12, continuing most agency funding through March 19, 2027, after the Senate passed it 82-14 on Friday night. Stars and Stripes reported Dec. 10 that a House rule to open debate on the fiscal 2027 defense policy bill failed 197-224. No new reconciliation vehicle was opened. No new Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: Roll Call reported Dec. 15 that the House Rules Committee approved separate rules for the defense policy bill and a Section 702 bill, 8-3 and 7-4, with floor votes possible Tuesday. The signed stopgap through March 19 remains the appropriations item. No new reconciliation vehicle was opened. No newly reported Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
   "subsections": [
     {
       "id": "approps",
@@ -43,6 +43,20 @@
         {
           "name": "Air & Space Forces Magazine",
           "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-rules-2026-12-15",
+      "subsection": "ndaa",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "House splits the defense bill from FISA and may vote Tuesday",
+      "summary": "Roll Call reported Dec. 15 that the House will try again to pass the fiscal 2027 defense policy bill and a separate Section 702 reauthorization, this time under two rules, with votes possible Tuesday. Roll Call said the House Rules Committee on Monday approved the defense-bill rule 8-3 and the Foreign Intelligence Surveillance Act rule 7-4, and that no floor amendments will be allowed. House Armed Services Chairman Mike Rogers said he felt much better about the defense bill once the surveillance bill was no longer in the same rule. Roll Call said there is still no House-Senate agreement on the defense bill, and that Senate Majority Leader John Thune said the Senate intends to have a vote on it.",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
         }
       ]
     },

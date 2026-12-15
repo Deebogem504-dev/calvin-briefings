@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: Dell published a Dec. 11 tech note on two servers with Nvidia Vera CPUs, and Palo Alto Networks said Dec. 10 that Prisma Access 7.0 is generally available. Red Hat's latest press release opened was the Dec. 11 PureCS healthcare deployment in the Middle East, not an Army or Department of War deal, and it was not filed. No Red Hat press release dated Dec. 12–14 was opened, and no new Red Hat deal with the Army or the Department of War was found. Red Hat's Dec. 8 AI 3.6 release remains the latest Red Hat item on this page. VMware and F5 were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No new Cisco, HPE, NetApp, Microsoft, AWS, or Google Cloud product announcement dated Dec. 12–14 was opened. WWT's Dec. 9 Cisco Live Protect post is on the WWT page. No new Army or Department of War enterprise agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: Red Hat published a Dec. 14 account of using Red Hat Edge Manager and Device Edge on uncrewed systems at NATO’s REPMUS exercise, and a Dec. 14 press release on OpenShift for Frankfurt’s public health authority. No Red Hat deal with the Army or the Department of War was found. No new Cisco, Dell, HPE, NetApp, Nvidia, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 14–15 was opened. F5 and VMware were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -109,6 +109,34 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges"
+        }
+      ]
+    },
+    {
+      "id": "redhat-repmus-2026-12-14",
+      "subsection": "other",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Red Hat says edge software updated uncrewed systems during REPMUS",
+      "summary": "Red Hat said in a Dec. 14 post that it and IBM took part in NATO’s REPMUS exercise in Portugal in September 2026, with more than 5,000 people, and used Red Hat Edge Manager and Red Hat Device Edge to manage uncrewed systems as one fleet. Red Hat said an object-identification application was written on site from a high-level description and deployed to an uncrewed surface vessel in minutes, using IBM Bob, Red Hat Device Edge, and Red Hat Edge Manager. Red Hat said an operator updated an NVIDIA Jetson operating system remotely, with an automatic rollback if the update failed, and swapped applications on a vessel that was underway. Red Hat said the same team took part in Exercise Heimdall 2026 in Norway in February.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/innovating-speed-relevance"
+        }
+      ]
+    },
+    {
+      "id": "redhat-frankfurt-2026-12-14",
+      "subsection": "other",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Red Hat OpenShift hosts a shared health platform for authorities in Hesse",
+      "summary": "Red Hat said Dec. 14 that the Public Health Authority Frankfurt am Main is using Red Hat OpenShift, managed by VSHN on Exoscale, as the platform for GA-Lotse, a cloud-native system for public health authorities in the German state of Hesse. Red Hat said the platform launched three months after the contract was awarded, gives each municipality its own instance, and separates medical records from personal identifiers. Red Hat said a preschool health application on the platform manages more than 7,000 health checks and 45,000 dental screenings a year. Red Hat said the authority is the first public health authority in Germany to publish a platform’s source code to public repositories, including opencode.de.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/about/press-releases/public-health-authority-frankfurt-am-main-establishes-sovereign-cloud-native-blueprint-public-administration-red-hat-and-vshn"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: the Department of War said Dec. 11 that Anduril, Palantir, and SpaceX won the Autonomous Vehicle Orchestrator prize challenge. Air & Space Forces Magazine reported Dec. 11 that the Senate-passed stopgap leaves out the Pentagon's requested $5 billion Golden Dome anomaly; the White House said the president signed that bill on Dec. 12. No new Secretary of War release dated Dec. 12–14 was opened. No contracts release dated Dec. 12 or Dec. 14 was opened; the Dec. 11 list is the latest. No new Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: the Department of War’s Dec. 14 contracts list awards Lockheed Martin a $96.6 million modification for Aegis foreign-military-sales sustainment. No secretary release, speech, or transcript dated Dec. 14 or Dec. 15 was posted on war.gov. No contracts list for Dec. 15 was posted by this morning; the department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 14–15 was opened. South Korean reporting said Defense Minister Kang Shin-chul was scheduled to meet Secretary Pete Hegseth on Dec. 15; no readout was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -39,6 +39,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+        }
+      ]
+    },
+    {
+      "id": "aegis-fms-2026-12-14",
+      "subsection": "acquisition",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Lockheed gets $96.6 million to sustain Aegis systems sold abroad",
+      "summary": "The Department of War said Dec. 14 that Lockheed Martin Rotary and Mission Systems of Moorestown, New Jersey, is awarded a $96,645,465 cost-plus-incentive-fee modification to contract N0002423C5123 to exercise options for in-service Aegis foreign military sales combat-system baseline sustainment. The department said the work is for several countries, will be performed in Moorestown, and is expected to be completed by Dec. 31, 2027. It said foreign military sales funds for Japan, Australia, Korea, and Norway will be obligated at award and will not expire at the end of the fiscal year. The Portfolio Acquisition Executive Mission Systems, Washington, D.C., is the contracting activity.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
         }
       ]
     },

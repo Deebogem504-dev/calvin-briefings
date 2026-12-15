@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: Tom's Hardware reported Dec. 13 on a video at Airshow China 2026 of a simulated 400-drone assault met by 610 interceptor drones. No new quantum paper, advanced-compute award, or space test dated Dec. 7–14 was opened. Air Force Secretary Troy Meink's remarks on Golden Dome space-based interceptor tests, and the stopgap's omission of a $5 billion Golden Dome anomaly, are on the Department of War page. The quantum, compute, and space subsections are empty.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: a Bureau of Industry and Security interim final rule effective Dec. 15 puts a worldwide license requirement on selected quantum equipment and on software and technology for backside power delivery. No new autonomy test or space launch dated Dec. 14–15 was opened. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -39,6 +39,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense"
+        }
+      ]
+    },
+    {
+      "id": "bis-quantum-2026-12-15",
+      "subsection": "quantum",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Commerce requires licenses for quantum gear and backside-power chip tools",
+      "summary": "The Federal Register published an interim final rule on Dec. 15 in which the Bureau of Industry and Security implements a worldwide licensing requirement on selected quantum and semiconductor commodities, software, and technology. The bureau named large-scale helium refrigeration systems, cryogenic electronic-computer design-automation software, ultra-stable resonator cavities, and backside power delivery software and technology. The rule adds four new Export Control Classification Numbers, is effective Dec. 15, 2026, and says license applications will be reviewed case by case. Comments are due Feb. 16, 2027.",
+      "sources": [
+        {
+          "name": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
         }
       ]
     }

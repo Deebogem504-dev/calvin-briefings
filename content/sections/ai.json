@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: OpenAI's API changelog lists GPT-6.3 Astra on Dec. 11, with native audio and video and a persistent mode that can run for more than a day. Google DeepMind published CANOS grid-congestion models the same day. Tom's Hardware reported Dec. 13 that deleted GitHub lines indicate Baidu trained a model on chips consistent with Nvidia B300s. Federal News Network reported Dec. 11 that Quantifind won a contract of up to $41.3 million to help DCSA screen contractors for foreign ties. No new Anthropic risk update dated Dec. 11–14 was opened. The open-and-local subsection is empty. Red Hat's Dec. 11 press release was a Middle East healthcare deployment, not an Army or Department of War deal, and was not filed.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: OpenAI said Dec. 14 that Skydive, in the ChatGPT Mac app, acts on the desktop more than 10 times faster than its existing computer-use feature. Google said the same day that a proactive Gemini agent is rolling out free in the United States, Canada, Australia, and South Korea. CBS News reported that Anthropic chief executive Dario Amodei told 60 Minutes the chance of AI wiping out humanity is much lower than 10 percent. No new open-model release dated Dec. 14–15 was opened. The open-and-local subsection is empty. Red Hat’s Dec. 14 items are on the Partners page.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,20 @@
   ],
   "items": [
     {
+      "id": "amodei-60-minutes-2026-12-13",
+      "subsection": "anthropic",
+      "date": "2026-12-13",
+      "dateLabel": "Dec 13",
+      "headline": "Amodei tells 60 Minutes the chance AI wipes out humanity is much lower than 10 percent",
+      "summary": "CBS News reported that Anthropic chief executive Dario Amodei told 60 Minutes correspondent Ross Douthat, in an interview aired Dec. 13, that the risk of AI wiping out humanity is much lower than 10 percent, the figure CBS said one Anthropic researcher cited earlier this year. Amodei said probabilities are not the right way to think about the risk, and that the industry’s job is to make sure each step has very close to a zero percent chance of causing a catastrophe of that kind. He told Douthat that regulations are needed so AI does not slip beyond human control, and that he wants a speed limit so humans can track what is happening. CBS said the interview was at Anthropic’s San Francisco headquarters.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
+        }
+      ]
+    },
+    {
       "id": "anthropic-risk-2026-12-10",
       "subsection": "anthropic",
       "date": "2026-12-10",
@@ -51,6 +65,20 @@
         {
           "name": "Anthropic",
           "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "id": "skydive-2026-12-14",
+      "subsection": "openai",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "OpenAI ships Skydive, a Mac control mode it says is more than 10 times faster",
+      "summary": "OpenAI said Dec. 14 that Skydive, in the ChatGPT desktop app for macOS, turns spoken or typed instructions into actions on the computer at speeds it described as more than 10 times faster than ChatGPT’s existing computer-use capabilities. OpenAI said it is rolling out to Pro users outside the European Economic Area, the United Kingdom, and Switzerland, and to Business Premium users globally, and that a live video feed of the desktop is sent to the model and is not stored. OpenAI said safeguards can block a response or stop an action in real time, and that Skydive pauses before sending a message or permanently deleting files. On the OSWorld 2.1 benchmark, OpenAI said tasks took about 2 minutes, compared with 11 minutes for the earlier computer-use feature using the same model.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
         }
       ]
     },
@@ -83,6 +111,20 @@
         {
           "name": "Fortune",
           "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-agent-2026-12-14",
+      "subsection": "google",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Google rolls out a free Gemini agent that keeps working after you hang up",
+      "summary": "Google said Dec. 14 that a new Gemini agent handles tasks across apps and the web in one continuous conversation, starting at no cost in the United States, Canada, Australia, and South Korea. Google said the agent can surface a morning rundown of priorities and calendar conflicts, and that sending a message or completing a purchase needs a voice or one-tap approval. Google said new agentic capabilities in Gemini Live, powered by a Gemini 4 Live model, are rolling out globally on Android and iOS in more than 70 languages, and that a task can keep running after the user hangs up. Google said background web work runs in hardware-isolated virtual machines on Google Cloud.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
         }
       ]
     },

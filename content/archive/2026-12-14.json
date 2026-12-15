@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-14",
+  "title": "December 14, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 11–13",
+      "headline": "Trump signs the stopgap; most funding runs through March 19",
+      "sources": [
+        {
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+        },
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+        },
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 11",
+      "headline": "Army picks Oshkosh for the CAML-Medium autonomous launcher",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 11",
+      "headline": "Anduril, Palantir, and SpaceX win the vehicle-orchestrator challenge",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 11",
+      "headline": "Microsoft says ASP.NET and IIS flaws are under active attack",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 11",
+      "headline": "OpenAI ships GPT-6.3 Astra with native audio, video, and a long run mode",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI API changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 11",
+      "headline": "Dell puts Nvidia Vera CPUs in two new servers",
+      "sources": [
+        {
+          "name": "Dell",
+          "url": "https://www.dell.com/en-us/infohub/articles/introducing-dell-poweredge-servers-with-nvidia-vera-cpus-for-agentic-ai-poweredge-m9822-and-poweredge-r8822"
+        }
+      ]
+    }
+  ]
+}

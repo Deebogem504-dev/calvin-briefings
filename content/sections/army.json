@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: Breaking Defense reported Dec. 11 that the Army selected Oshkosh Defense for the Common Autonomous Multi-Domain Launcher-Medium mobility platform, with first vehicles due in the fourth quarter of fiscal 2027 and no dollar figure disclosed. The Department of War's Dec. 11 contracts release includes a $200 million Army award to D-Fend for counter-drone systems and a $27.8 million Adelphi award for spectrum sensing and radar research. No new NETCOM or Army CIO release dated Dec. 12–14 was opened. No new Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: The Washington Post reported that Gen. Christopher LaNeve’s nomination to be Army chief of staff will fail because lawmakers are leaving for the year without a confirmation hearing. The Department of War’s Dec. 14 contracts release includes a $21.1 million Aberdeen Proving Ground award to BAE Systems for NavStrike-M and M-Code anti-jam receivers for Poland. No new NETCOM or Army CIO release dated Dec. 14–15 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A DVIDS release on a Fort Stewart court-martial was opened and was not filed as a network or acquisition item. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,20 @@
     }
   ],
   "items": [
+    {
+      "id": "laneve-nomination-2026-12-14",
+      "subsection": "leadership",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Senate is set to leave without a hearing on LaNeve as Army chief",
+      "summary": "The Washington Post reported that the nomination of a four-star general selected by President Donald Trump to lead the U.S. Army will fail, which the paper called a significant political setback, as lawmakers prepare to break for the year without holding a confirmation hearing, according to officials familiar with the matter. The Post said Gen. Christopher LaNeve was selected to become the Army’s next chief of staff after Defense Secretary Pete Hegseth fired Gen. Randy George from the service’s top job in April without any public explanation. The Post said LaNeve had moved from a three-star position in South Korea last year.",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/"
+        }
+      ]
+    },
     {
       "id": "taylor-landeuro-2026-12-07",
       "subsection": "leadership",
@@ -71,6 +85,20 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
+        }
+      ]
+    },
+    {
+      "id": "bae-navstrike-2026-12-14",
+      "subsection": "contracts",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Aberdeen awards BAE $21.1 million for Polish NavStrike and M-Code kits",
+      "summary": "The Department of War said Dec. 14 that BAE Systems Information and Electronic Systems Integration Inc. of Cedar Rapids, Iowa, was awarded a $21,144,490 firm-fixed-price contract for NavStrike-M units, Strategic Anti-Jam Beamforming Receiver-M-Code units, and associated integration kits. The department said one bid was solicited and one was received, that work will be performed in Cedar Rapids, and that the estimated completion date is Sept. 14, 2027. Fiscal 2010 Foreign Military Sales funds for Poland, in the amount of $21,144,490, were obligated at award. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity (W91CRB-27-C-A018).",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
         }
       ]
     },

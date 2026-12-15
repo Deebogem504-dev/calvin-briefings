@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-14",
-  "covers": "Dec 7–14, 2026",
-  "readFirst": "Covers Dec. 7–14. New: CISA on Dec. 11 added an exploited Vite flaw, CVE-2026-140097, due Dec. 14. Microsoft said the same day that the .NET NemesIIS flaw and a Windows IIS flaw are being exploited, including with the ARTEX framework, and that servers need the Dec. 8 and Dec. 10 patches plus a reboot. The Dec. 9 and Dec. 10 catalog items were removed after their shortest federal due dates, Dec. 12 and Dec. 13, passed. The Palo Alto PAN-OS flaw from that Dec. 10 batch remains due Dec. 24. CyberScoop reported the Senate homeland panel advanced Kirsten Davies and Michael LoSapio on 7-5 votes. Federal News Network reported a Friday memo giving agencies 90 days to assess internet-facing systems. No CISA Known Exploited Vulnerabilities alert dated Dec. 12, 13, or 14 was opened. No new Army network incident was opened.",
+  "compiled": "2026-12-15",
+  "covers": "Dec 7–15, 2026",
+  "readFirst": "Covers Dec. 7–15. New: CISA revised its ASP.NET and IIS alert on Dec. 14, adding Microsoft guidance and steps to take if a server is compromised, and the Known Exploited Vulnerabilities catalog lists ransomware use as known for NemesIIS, CVE-2026-142748. The Vite flaw added Dec. 11, due Dec. 14, was removed after that due date passed with no new exploitation report. No new CISA Known Exploited Vulnerabilities alert dated Dec. 12, 13, 14, or 15 was opened; the catalog version opened this morning was still 2026.12.11. The Palo Alto PAN-OS flaw from the Dec. 10 batch remains due Dec. 24 and is not restated here. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,31 +25,21 @@
   ],
   "items": [
     {
-      "id": "kev-vite-2026-12-11",
-      "subsection": "kev",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "CISA adds an exploited Vite flaw, due today, that can inject code",
-      "summary": "CISA said Dec. 11 that it added one vulnerability to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-140097, a Vite improper encoding or escaping of output flaw. The catalog sets a Dec. 14, 2026, due date and says an unauthenticated remote attacker can inject code through crafted module identifiers, and that successful exploitation can result in arbitrary code execution. The catalog lists ransomware use as unknown. CISA said Binding Operational Directive 26-04 requires federal civilian agencies to prioritize cataloged flaws on publicly exposed assets that grant total control after exploitation.",
+      "id": "microsoft-iis-2026-12-11",
+      "subsection": "incidents",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 11–14",
+      "headline": "CISA updates the NemesIIS alert and the catalog lists ransomware use as known",
+      "summary": "CISA said Dec. 14 that it updated its alert on critical ASP.NET and IIS vulnerabilities to include new Microsoft guidance on exploitation and steps to take if a system is compromised. CISA said CVE-2026-142748, called NemesIIS, can allow unauthenticated remote code execution through a crafted HTTP request, and that CVE-2026-105519 can let an unauthenticated attacker bypass application restrictions and execute code. CISA told organizations to apply the Dec. 8 .NET Framework updates and the Dec. 10 Windows updates, restart affected systems, and then rotate ASP.NET machine keys on internet-facing or potentially exposed IIS servers. The Known Exploited Vulnerabilities catalog, version 2026.12.11, lists ransomware campaign use as known for CVE-2026-142748 and unknown for CVE-2026-105519.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
         },
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
-      "id": "microsoft-iis-2026-12-11",
-      "subsection": "incidents",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Microsoft says attackers are exploiting ASP.NET and IIS flaws, including with ARTEX",
-      "summary": "Microsoft said Dec. 11 that it is tracking active exploitation of CVE-2026-142748, which it calls NemesIIS, a remote-code-execution flaw in the ASP.NET runtime compilation pipeline of .NET Framework, and of CVE-2026-105519, an IIS flaw that can let an unauthenticated attacker bypass access restrictions and, in some configurations, execute code. Microsoft said it patched the .NET flaw in the Dec. 8 security updates and the IIS flaw in an out-of-band update on Dec. 10, and that affected servers must be rebooted. Microsoft Threat Intelligence said it directly observed the ARTEX agentic offensive framework in many attacks exploiting the .NET flaw, and that it assesses attackers are highly likely to use such frameworks to speed exploitation of the IIS flaw.",
-      "sources": [
+        },
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
