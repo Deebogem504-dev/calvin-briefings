@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: CISA revised its ASP.NET and IIS alert on Dec. 14, adding Microsoft guidance and steps to take if a server is compromised, and the Known Exploited Vulnerabilities catalog lists ransomware use as known for NemesIIS, CVE-2026-142748. The Vite flaw added Dec. 11, due Dec. 14, was removed after that due date passed with no new exploitation report. No new CISA Known Exploited Vulnerabilities alert dated Dec. 12, 13, 14, or 15 was opened; the catalog version opened this morning was still 2026.12.11. The Palo Alto PAN-OS flaw from the Dec. 10 batch remains due Dec. 24 and is not restated here. No new Army network incident was opened.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: CISA added VMware vCenter CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 to the Known Exploited Vulnerabilities catalog on Dec. 15, both due Dec. 18. The NemesIIS item was removed after its Dec. 12 due date passed and these two flaws became the current patching priority. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,24 +25,24 @@
   ],
   "items": [
     {
-      "id": "microsoft-iis-2026-12-11",
-      "subsection": "incidents",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 11–14",
-      "headline": "CISA updates the NemesIIS alert and the catalog lists ransomware use as known",
-      "summary": "CISA said Dec. 14 that it updated its alert on critical ASP.NET and IIS vulnerabilities to include new Microsoft guidance on exploitation and steps to take if a system is compromised. CISA said CVE-2026-142748, called NemesIIS, can allow unauthenticated remote code execution through a crafted HTTP request, and that CVE-2026-105519 can let an unauthenticated attacker bypass application restrictions and execute code. CISA told organizations to apply the Dec. 8 .NET Framework updates and the Dec. 10 Windows updates, restart affected systems, and then rotate ASP.NET machine keys on internet-facing or potentially exposed IIS servers. The Known Exploited Vulnerabilities catalog, version 2026.12.11, lists ransomware campaign use as known for CVE-2026-142748 and unknown for CVE-2026-105519.",
+      "id": "vcenter-onlyoffice-kev-2026-12-15",
+      "subsection": "kev",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "CISA adds exploited vCenter and ONLYOFFICE flaws, both due Dec. 18",
+      "summary": "CISA said Dec. 15 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog, catalog version 2026.12.15, and the catalog sets a due date of Dec. 18 for both. CVE-2026-123903 is an improper-authentication flaw in VMware vCenter Server’s directory service that the catalog says lets an unauthenticated remote attacker with network access bypass authentication and perform privileged directory operations. CVE-2026-142119 is an ONLYOFFICE Workspace flaw on Linux deployments running Mono that the catalog says lets an unauthenticated remote attacker execute commands as the ONLYOFFICE service account because the authentication page does not validate ViewState integrity. The catalog lists ransomware use as unknown for both. The Register reported that Hive Pro described an AI-assisted intrusion against an unpatched, internet-facing vCenter appliance in Japan that created an administrator account and stole the SAML token-signing private key.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         },
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
         },
         {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
         }
       ]
     },

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-15",
+  "title": "December 15, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 14",
+      "headline": "Senate set to leave without confirming LaNeve as Army chief",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 15",
+      "headline": "House splits the defense bill from FISA for a Tuesday retry",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 14",
+      "headline": "OpenAI’s Skydive runs a Mac from speech, more than 10× faster",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 14",
+      "headline": "CISA updates NemesIIS guidance; catalog lists ransomware use",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        }
+      ]
+    },
+    {
+      "label": "TECH",
+      "dateLabel": "Dec 15",
+      "headline": "Commerce licenses quantum gear and backside-power chip tools",
+      "sources": [
+        {
+          "name": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 14",
+      "headline": "Red Hat used edge software on uncrewed systems at REPMUS",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/innovating-speed-relevance"
+        }
+      ]
+    }
+  ]
+}

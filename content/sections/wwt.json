@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: WWT published a Dec. 14 post on protecting model weights, retrieval stores, and agent memory under its ARMOR framework. Other WWT posts dated Dec. 14, on agentic IT operations, a CrowdStrike-Zscaler opinion, and a DDN and NVIDIA academy session, were opened and not filed. No WWT post dated Dec. 15 was opened. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: Crogl said Dec. 15 that it is partnering with WWT on the Army’s Project Griffin autonomous cyber-defense effort. No WWT blog post dated Dec. 15 or Dec. 16 was opened. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "crogl-griffin-2026-12-15",
+      "subsection": "content",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Crogl says it will pair with WWT on the Army’s Project Griffin",
+      "summary": "Crogl said Dec. 15 that it is partnering with World Wide Technology on the Army’s Project Griffin, which Crogl described as an effort to accelerate autonomous cyber defense. Crogl said it and WWT will build API- and MCP-based integrations that connect AI agents to the security tools and data Army cyber defenders use, and that WWT is one of two companies selected after a competition that drew 108 submissions and 10 finalists. Crogl said Army requirements call for autonomous defensive actions only within limits set by human operators, and for a complete automated audit trail. Crogl said the work follows its selection for the Air Force AI-EESOC program, also with WWT, supporting the 33rd Cyberspace Operations Squadron.",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421616/0/en/crogl-expands-u-s-military-cyber-defense-work-through-army-s-project-griffin.html"
+        }
+      ]
+    },
     {
       "id": "wwt-armor-2026-12-14",
       "subsection": "content",

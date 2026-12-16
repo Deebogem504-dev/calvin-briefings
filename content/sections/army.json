@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: The Washington Post reported that Gen. Christopher LaNeve’s nomination to be Army chief of staff will fail because lawmakers are leaving for the year without a confirmation hearing. The Department of War’s Dec. 14 contracts release includes a $21.1 million Aberdeen Proving Ground award to BAE Systems for NavStrike-M and M-Code anti-jam receivers for Poland. No new NETCOM or Army CIO release dated Dec. 14–15 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A DVIDS release on a Fort Stewart court-martial was opened and was not filed as a network or acquisition item. The week-ahead subsection is empty.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: Senate Armed Services Chairman Roger Wicker said Dec. 15 that the Senate still does not have the votes to confirm Gen. Christopher LaNeve. U.S. Army Western Hemisphere Command launched a 90-day autonomous surface-vessel resupply mission from Charleston the same day. Leidos said it has a $95 million contract for ALPS Mobile prototypes. Brent Ingraham told Defense One the Army now produces a foreign-military-sales letter of agreement in about 60 days. No new NETCOM or Army CIO release dated Dec. 15–16 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -35,14 +35,28 @@
     {
       "id": "laneve-nomination-2026-12-14",
       "subsection": "leadership",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Senate is set to leave without a hearing on LaNeve as Army chief",
-      "summary": "The Washington Post reported that the nomination of a four-star general selected by President Donald Trump to lead the U.S. Army will fail, which the paper called a significant political setback, as lawmakers prepare to break for the year without holding a confirmation hearing, according to officials familiar with the matter. The Post said Gen. Christopher LaNeve was selected to become the Army’s next chief of staff after Defense Secretary Pete Hegseth fired Gen. Randy George from the service’s top job in April without any public explanation. The Post said LaNeve had moved from a three-star position in South Korea last year.",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 14–15",
+      "headline": "Wicker says the Senate still lacks the votes to confirm LaNeve",
+      "summary": "Breaking Defense reported Dec. 15 that Senate Armed Services Committee Chairman Roger Wicker said the Senate still does not have the votes to confirm Gen. Christopher LaNeve as Army chief of staff, and that a markup would not be helpful. A congressional aide told Breaking Defense the nomination, which the White House sent Nov. 16, has stalled. An Army official told Breaking Defense the stall is routine end-of-Congress business and that the service expects the White House to renominate LaNeve in the 120th Congress. Pentagon spokesman Sean Parnell told Breaking Defense the department will keep working with Congress on LaNeve for Army chief of staff.",
       "sources": [
         {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/"
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/"
+        }
+      ]
+    },
+    {
+      "id": "ingraham-fms-2026-12-15",
+      "subsection": "leadership",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Ingraham says Army foreign-sales offers now take about 60 days",
+      "summary": "Defense One reported Dec. 15 that Brent Ingraham, the Army’s assistant secretary for acquisition, logistics, and technology, said the service now produces a letter of agreement for a foreign weapons sale in about 60 days, down from six to 18 months before a night-court audit that started over the summer. Ingraham said the Army averages 50 to 70 foreign military sales requests a month, and that it is pricing standard configurations so partners can buy the version the Army buys. He said notification to Congress and the State Department is still outside his control. Defense One said the Army is using a live data tool based on Army Vantage so a buyer can see where a case has stopped.",
+      "sources": [
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/"
         }
       ]
     },
@@ -57,6 +71,20 @@
         {
           "name": "U.S. Army Europe and Africa",
           "url": "https://www.europeafrica.army.mil/ArticleViewPressRelease/Article/4669774/news-the-future-of-landpower-is-not-a-platform-lt-gen-taylor-closes-landeuro-wi/"
+        }
+      ]
+    },
+    {
+      "id": "asv-charleston-2026-12-15",
+      "subsection": "modernization",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Western Hemisphere Command starts a 90-day autonomous resupply voyage",
+      "summary": "U.S. Army Western Hemisphere Command said Dec. 15 that it launched a 90-day maritime sustainment mission from the Port of Charleston, calling it the Army’s first operational use of an autonomous surface vessel for theater resupply in support of U.S. Southern Command. Over six voyages the vessel will carry Class I, II, IV, and IX supplies to seaports serving Soto Cano Air Base in Honduras, Naval Station Guantanamo Bay, and Panama. The command said a rotating four-person team stays aboard, a captain guides port approaches, and a remote operations center watches the vessel at sea. It said the command will collect data on cost, reliability, throughput, and responsiveness to inform doctrine and Department of War procurement decisions in fiscal 2027 and 2028.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/581517/us-army-launches-autonomous-surface-vessel"
         }
       ]
     },
@@ -85,6 +113,20 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
+        }
+      ]
+    },
+    {
+      "id": "leidos-alps-2026-12-15",
+      "subsection": "contracts",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Leidos says it has a $95 million contract for mobile ALPS prototypes",
+      "summary": "Leidos said Dec. 15 that it will develop Army Long Range Persistent Surveillance Mobile prototypes under a contract valued at $95 million, adapting passive sensing to a platform meant to deploy faster. Leidos said ALPS systems have provided 360-degree persistent surveillance of airborne threats since 2018, and that ALPS Mobile is meant to support Army air and missile defense forces. Matt Becker, vice president of Leidos Defense Sensors, said the mobility is meant to give the Army greater tactical agility. The announcement did not name the contracting office, the number of prototypes, or a delivery date.",
+      "sources": [
+        {
+          "name": "Leidos",
+          "url": "https://www.leidos.com/insights/leidos-develop-mobile-long-range-surveillance-system-us-army"
         }
       ]
     },
@@ -123,20 +165,6 @@
       "dateLabel": "Dec 9",
       "headline": "Aberdeen awards L3Harris a $6.005 billion radio modification for foreign partners",
       "summary": "The Department of War said Dec. 9 that L3Harris Global Communications Inc. of Rochester, New York, received a $6,005,000,000 modification (P00020) to contract W91CRB-21-D-5003 for radios, communications equipment, ancillary and spare parts, and related services for numerous foreign partners. The department said the modification brings the contract's cumulative face value to $9,800,000,000, that work locations and funding will be set with each order, and that the estimated completion date is June 9, 2031. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
-        }
-      ]
-    },
-    {
-      "id": "abrams-sepv3-2026-12-09",
-      "subsection": "contracts",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "Detroit Arsenal awards General Dynamics a $5.354 billion Abrams SEPv3 contract",
-      "summary": "The Department of War said Dec. 9 that General Dynamics Land Systems Inc. of Sterling Heights, Michigan, was awarded a $5,354,000,000 fixed-price-incentive, indefinite-delivery/indefinite-quantity contract for production of Abrams System Enhancement Package Version Three tanks. The department said one bid was solicited and one was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 8, 2036. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A021).",
       "sources": [
         {
           "name": "Department of War",

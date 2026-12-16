@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. No new data-center, networking, power, or storage item dated Dec. 15 was filed. Tom’s Hardware’s Dec. 15 story was a consumer solid-state-drive endurance post and was not filed. No separate Department of War data-center contract award dated Dec. 14–15 was opened. The Dec. 14 Solidigm NAND item remains the latest storage note. The networking and power subsections have no new item this edition.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: the Army said Dec. 15 that proposals for commercial power plants and data centers on land at nine installations are now due at 5 p.m. EST on Feb. 2, 2027. No new networking or power item dated Dec. 15–16 was opened. Tom’s Hardware’s Dec. 15 items were a consumer inference-heat appliance, a DeepSeek model note filed on the AI page, and an Nvidia China-shipment note filed on the Partners page. The Dec. 14 Solidigm NAND item remains the latest storage note. The networking and power subsections are empty.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,24 @@
     }
   ],
   "items": [
+    {
+      "id": "army-land-dc-2026-12-07",
+      "subsection": "capacity",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 7–15",
+      "headline": "Army extends power-and-data-center land proposals to Feb. 2, 2027",
+      "summary": "The Army said Dec. 15 that it extended the deadline for proposals under solicitation DACA27-1-27-0015900, for commercial power generation and data centers on Army land, to 5 p.m. EST on Feb. 2, 2027. The Army said the solicitation covers nine installations and offers long-term leases to design, finance, and operate on-site commercial power plants, with an option to add commercial data centers. Federal News Network reported Dec. 7 that the Army will not consider data centers alone, and that it wants backup power within one hour of a grid outage for at least 14 consecutive days. The Army said site tours remain scheduled in January at Sierra Army Depot, Tooele Army Depot, and Joint Base Lewis-McChord.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297472/rfp_extended_proposals_for_commercial_power_generation_facilities_and_data_centers_on_army_land_now_due_feb_2_2027"
+        },
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+        }
+      ]
+    },
     {
       "id": "texas-phantom-dc-2026-12-12",
       "subsection": "capacity",
@@ -53,20 +71,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
-        }
-      ]
-    },
-    {
-      "id": "army-land-dc-2026-12-07",
-      "subsection": "capacity",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7",
-      "headline": "Army offers land at nine posts for private power plants and data centers",
-      "summary": "Federal News Network reported Dec. 7 that the Army is offering land at nine installations for companies to finance, develop, and operate commercial power generation, and that it prefers projects that also include data centers and will not consider data centers alone. The installations are Fort Bragg, Fort Hood, Blue Grass Army Depot, Pine Bluff Arsenal, Tooele Army Depot, Sierra Army Depot, Fort McCoy, Fort Rucker, and Joint Base Lewis-McChord. Federal News Network said the Army wants backup power within one hour of a grid outage for at least 14 consecutive days, that projects must be financially viable without Army funding, and that power and data-center capacity will be sold to third parties. It said the Army prefers hardened campuses for top-secret workloads or hyperscale facilities, and that cooling must avoid aquifer draws.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
         }
       ]
     },

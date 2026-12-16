@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: Red Hat published a Dec. 14 account of using Red Hat Edge Manager and Device Edge on uncrewed systems at NATO’s REPMUS exercise, and a Dec. 14 press release on OpenShift for Frankfurt’s public health authority. No Red Hat deal with the Army or the Department of War was found. No new Cisco, Dell, HPE, NetApp, Nvidia, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 14–15 was opened. F5 and VMware were quiet; the Dec. 7 Intel erratum remains the F5, Intel, and VMware item. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: Tom’s Hardware reported Dec. 15 that Nvidia paused shipments to China of some AI chips that are still allowed under U.S. export rules. CISA’s addition of the exploited vCenter flaw is the VMware item; F5 was quiet, and the Dec. 7 Intel erratum remains. No new Red Hat press release dated Dec. 15 or Dec. 16 was on the Red Hat newsroom, and no new Red Hat deal with the Army or the Department of War was found. No new Cisco, Dell, HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 15–16 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "cisco",
@@ -85,6 +85,20 @@
       ]
     },
     {
+      "id": "nvidia-china-pause-2026-12-15",
+      "subsection": "nvidia",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Tom's Hardware: Nvidia pauses some China AI-chip shipments still allowed by export rules",
+      "summary": "Tom's Hardware reported Dec. 15, citing Reuters, that Nvidia has stopped shipments to China of the L20, RTX Pro 5000, and RTX Pro 6000D, chips Tom's Hardware said are still allowed under U.S. export rules, and that it is unknown how long the pause lasts. Tom's Hardware said shipments of RTX Pro 5500 servers with 256 GPUs were canceled because they would exceed Washington’s performance limits. Tom's Hardware said Reuters reported Nvidia’s revenue from customers headquartered in China and Hong Kong was $11.05 billion in the third quarter, a 372 percent jump from the same quarter last year. Tom's Hardware said the pause puts orders from ByteDance, Alibaba, and Tencent at risk, which it said collectively bought more than three million cards for at least $35 billion.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        }
+      ]
+    },
+    {
       "id": "nvidia-export-fines-2026-12-10",
       "subsection": "nvidia",
       "date": "2026-12-10",
@@ -151,6 +165,28 @@
         {
           "name": "Red Hat",
           "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+        }
+      ]
+    },
+    {
+      "id": "vcenter-kev-2026-12-15",
+      "subsection": "quiet",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "CISA lists an exploited vCenter authentication bypass, due Dec. 18",
+      "summary": "CISA said Dec. 15 that it added CVE-2026-123903, an improper-authentication flaw in Broadcom VMware vCenter Server, to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 18. The catalog says an unauthenticated attacker with network access to VMware Directory Service can bypass authentication and perform privileged directory operations, including creating an administrator account. Broadcom’s VMSA-2026-0011 rates the issue critical, with a maximum CVSS score of 9.8, and lists fixed vCenter versions 9.1.2, 9.0.2.0300, and 8.0 U3m, with no workaround. The Register reported that Hive Pro described exploitation of an unpatched internet-facing vCenter appliance in Japan.",
+      "sources": [
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Broadcom",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/securityadvisories/0/39626"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
         }
       ]
     },

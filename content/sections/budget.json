@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: Roll Call reported Dec. 15 that the House Rules Committee approved separate rules for the defense policy bill and a Section 702 bill, 8-3 and 7-4, with floor votes possible Tuesday. The signed stopgap through March 19 remains the appropriations item. No new reconciliation vehicle was opened. No newly reported Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: the House rule for the fiscal 2027 defense policy bill failed Dec. 15, 212-216, after the bill was split from the Section 702 measure. The signed stopgap through March 19 remains the appropriations item. No new reconciliation vehicle was opened. No newly reported Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
   "subsections": [
     {
       "id": "approps",
@@ -47,16 +47,20 @@
       ]
     },
     {
-      "id": "ndaa-rules-2026-12-15",
+      "id": "ndaa-rule-fail-2026-12-15",
       "subsection": "ndaa",
       "date": "2026-12-15",
       "dateLabel": "Dec 15",
-      "headline": "House splits the defense bill from FISA and may vote Tuesday",
-      "summary": "Roll Call reported Dec. 15 that the House will try again to pass the fiscal 2027 defense policy bill and a separate Section 702 reauthorization, this time under two rules, with votes possible Tuesday. Roll Call said the House Rules Committee on Monday approved the defense-bill rule 8-3 and the Foreign Intelligence Surveillance Act rule 7-4, and that no floor amendments will be allowed. House Armed Services Chairman Mike Rogers said he felt much better about the defense bill once the surveillance bill was no longer in the same rule. Roll Call said there is still no House-Senate agreement on the defense bill, and that Senate Majority Leader John Thune said the Senate intends to have a vote on it.",
+      "headline": "House rule for the defense policy bill fails, 212-216",
+      "summary": "The House Clerk recorded that H. Res. 1699 failed on Dec. 15, 212-216, so the House did not agree to a rule that would have opened debate on H.R. 11244, the fiscal 2027 defense policy bill. Roll Call reported that Republican Reps. Thomas Massie, Tim Burchett, Warren Davidson, and Victoria Spartz voted with every Democrat against the rule, and that the rule covered only the defense bill after it was split from a Section 702 bill. Roll Call said House leaders also pulled a separate Section 702 rule from the schedule the same day. Incoming House Armed Services Chairman Adam Smith told Roll Call a path for the authorization in this Congress seems increasingly unlikely.",
       "sources": [
         {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026359"
+        },
+        {
           "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
         }
       ]
     },

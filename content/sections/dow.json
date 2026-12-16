@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: the Department of War’s Dec. 14 contracts list awards Lockheed Martin a $96.6 million modification for Aegis foreign-military-sales sustainment. No secretary release, speech, or transcript dated Dec. 14 or Dec. 15 was posted on war.gov. No contracts list for Dec. 15 was posted by this morning; the department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 14–15 was opened. South Korean reporting said Defense Minister Kang Shin-chul was scheduled to meet Secretary Pete Hegseth on Dec. 15; no readout was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: Secretary Pete Hegseth spoke Dec. 15 at the Project Agincourt Industry Day in Reston, and the department announced the DFAS myPay mobile app the same day. DefenseScoop reported that four vendors won the Drone Dominance Gauntlet 2.5 bomber competition. No contracts release for Dec. 15 or Dec. 16 was found on war.gov this morning. The department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 15–16 was opened. No readout of a meeting between Secretary Hegseth and South Korean Defense Minister Kang Shin-chul was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -29,6 +29,34 @@
   ],
   "items": [
     {
+      "id": "hegseth-agincourt-2026-12-15",
+      "subsection": "secwar",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Hegseth says the first drone gauntlet produced orders for 30,000 aircraft",
+      "summary": "The Department of War reported Dec. 15 that Secretary Pete Hegseth told the Project Agincourt Industry Day in Reston, Virginia, that nations lagging in autonomy, robotics, and super intelligence will continue to lag. Hegseth said the first gauntlet resulted in orders for 30,000 drones after testing by the operators who would carry them into combat, and he named eight product lines: short-range, mid-range, and long-range strike, low-cost intelligence, surveillance and reconnaissance, drone boats, underwater drones, ground drones, and systems to fight other uncrewed systems. Project Agincourt chief executive Owen West said the effort is on a path to deliver a standalone command in 10 months. Hegseth said that a year ago the nation made a $1 billion bet challenging companies to build hundreds of thousands of affordable drones and robotic systems.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
+        }
+      ]
+    },
+    {
+      "id": "mypay-app-2026-12-15",
+      "subsection": "secwar",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "The War Department ships a free myPay app for phones",
+      "summary": "The Department of War said Dec. 15 that it launched a free DFAS myPay app on the Apple App Store and Google Play so servicemembers, reservists, retirees, annuitants, and federal civilian employees paid by DFAS can view leave and earnings statements, retired pay statements, and tax forms on a phone. The department said users previously could reach myPay only through the web portal on a computer, and that the app does not replace that portal. Under Secretary Jules W. Hurst III said the launch was directed by Secretary Pete Hegseth and supports the Warrior Pay Modernization initiatives. The department said DFAS serves approximately 6.6 million customers.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/"
+        }
+      ]
+    },
+    {
       "id": "feinberg-budget-2026-12-09",
       "subsection": "secwar",
       "date": "2026-12-09",
@@ -39,6 +67,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-bomber-2026-12-15",
+      "subsection": "acquisition",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Four vendors win the reusable drone-bomber gauntlet at Camp Grayling",
+      "summary": "DefenseScoop reported Dec. 15 that Achiever UA, KrateoSky, Swarm Defense, and UA Defense Tech won the Drone Dominance Program’s Gauntlet 2.5, a competition for reusable bomber drones held last month at Camp Grayling, Michigan, according to a Department of War announcement issued Monday. DefenseScoop said the request for solutions sought aircraft that troops can carry or move on light vehicles, with a mission range of 15 to 30 kilometers and the ability to carry multiple warheads. DefenseScoop said the department previously disclosed plans to award about $32 million in initial prototype orders and to buy up to 1,200 prototype systems and logistics packages for that phase. The other finalists were Areya Corporation, Grim Tech, Meta Bureau US, and UFORCE USA Services.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/"
         }
       ]
     },

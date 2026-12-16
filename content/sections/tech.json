@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-15",
-  "covers": "Dec 7–15, 2026",
-  "readFirst": "Covers Dec. 7–15. New: a Bureau of Industry and Security interim final rule effective Dec. 15 puts a worldwide license requirement on selected quantum equipment and on software and technology for backside power delivery. No new autonomy test or space launch dated Dec. 14–15 was opened. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
+  "compiled": "2026-12-16",
+  "covers": "Dec 7–16, 2026",
+  "readFirst": "Covers Dec. 7–16. New: Breaking Defense reported Dec. 15 that General Atomics is spending its own money to reopen the MQ-9A Reaper line. The Bureau of Industry and Security rule effective Dec. 15 remains the quantum item. No new advanced-compute or space-launch item dated Dec. 15–16 was opened. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "reaper-restart-2026-12-15",
+      "subsection": "autonomy",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "General Atomics reopens the Reaper line with its own money",
+      "summary": "Breaking Defense reported Dec. 15 that General Atomics Aeronautical Systems is investing its own funds to reopen the MQ-9A Reaper production line in San Diego, which the company said closed last year for lack of demand. Breaking Defense said the company estimates up to $250 million of its own investment and another $350 million in at-risk forecast expenditures to rebuild the supply chain. Spokesperson C. Mark Brinkley said the line is open and is building the existing Block 5, and that a proposed Block 10 and the company’s Wildfire candidate for the Massed Modular Aircraft program are separate efforts. Breaking Defense said military officials have described a Reaper as costing up to $50 million depending on payload, and have set a goal of about $10 million for the Massed Modular Aircraft air vehicle without mission equipment.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/"
+        }
+      ]
+    },
     {
       "id": "china-swarm-2026-12-13",
       "subsection": "autonomy",

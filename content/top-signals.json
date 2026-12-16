@@ -3,8 +3,8 @@
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 14",
-      "headline": "Senate set to leave without confirming LaNeve as Army chief",
+      "dateLabel": "Dec 14–15",
+      "headline": "Wicker says the Senate still lacks votes to confirm LaNeve",
       "item": "laneve-nomination-2026-12-14",
       "href": "army.html#leadership"
     },
@@ -12,41 +12,41 @@
       "section": "budget",
       "label": "BUDGET",
       "dateLabel": "Dec 15",
-      "headline": "House splits the defense bill from FISA for a Tuesday retry",
-      "item": "ndaa-rules-2026-12-15",
+      "headline": "House rule for the defense policy bill fails, 212-216",
+      "item": "ndaa-rule-fail-2026-12-15",
       "href": "budget.html#ndaa"
     },
     {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 14",
-      "headline": "OpenAI’s Skydive runs a Mac from speech, more than 10× faster",
-      "item": "skydive-2026-12-14",
-      "href": "ai.html#openai"
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 15",
+      "headline": "Hegseth says the first drone gauntlet ordered 30,000 aircraft",
+      "item": "hegseth-agincourt-2026-12-15",
+      "href": "dow.html#secwar"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 14",
-      "headline": "CISA updates NemesIIS guidance; catalog lists ransomware use",
-      "item": "microsoft-iis-2026-12-11",
-      "href": "cyber.html#incidents"
-    },
-    {
-      "section": "tech",
-      "label": "TECH",
       "dateLabel": "Dec 15",
-      "headline": "Commerce licenses quantum gear and backside-power chip tools",
-      "item": "bis-quantum-2026-12-15",
-      "href": "tech.html#quantum"
+      "headline": "CISA adds exploited vCenter and ONLYOFFICE flaws, due Dec. 18",
+      "item": "vcenter-onlyoffice-kev-2026-12-15",
+      "href": "cyber.html#kev"
     },
     {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 14",
-      "headline": "Red Hat used edge software on uncrewed systems at REPMUS",
-      "item": "redhat-repmus-2026-12-14",
-      "href": "partners.html#other"
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 15",
+      "headline": "OpenAI says GPT-6 Cyber finished a live NGINX exploit a script could not",
+      "item": "weird-machine-2026-12-15",
+      "href": "ai.html#openai"
+    },
+    {
+      "section": "wwt",
+      "label": "WWT",
+      "dateLabel": "Dec 15",
+      "headline": "Crogl says it will pair with WWT on Army Project Griffin",
+      "item": "crogl-griffin-2026-12-15",
+      "href": "wwt.html#content"
     }
   ]
 }
