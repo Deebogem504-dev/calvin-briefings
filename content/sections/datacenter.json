@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: the Army said Dec. 15 that proposals for commercial power plants and data centers on land at nine installations are now due at 5 p.m. EST on Feb. 2, 2027. No new networking or power item dated Dec. 15–16 was opened. Tom’s Hardware’s Dec. 15 items were a consumer inference-heat appliance, a DeepSeek model note filed on the AI page, and an Nvidia China-shipment note filed on the Partners page. The Dec. 14 Solidigm NAND item remains the latest storage note. The networking and power subsections are empty.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: Tom’s Hardware reported Dec. 16 that Toronto’s city council voted 22-2 for a one-year moratorium on data centers of about 54,000 square feet or more, which the city can extend for another year. Cisco’s Dec. 16 post on quantum-safe MDS storage switches is on the Partners page. No new power item dated Dec. 16–17 was opened. The power subsection is empty. The Dec. 14 Solidigm NAND item remains the latest storage note.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "toronto-dc-ban-2026-12-16",
+      "subsection": "capacity",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Tom's Hardware: Toronto votes 22-2 for a one-year data-center moratorium",
+      "summary": "Tom’s Hardware reported Dec. 16, citing CBC, that Toronto’s city council voted for a one-year moratorium on data centers so the city can study effects on the electricity grid and water supply, and that the pause could be extended for another year. Tom’s Hardware said the vote was 22-2, that the moratorium targets projects of about 54,000 square feet or more, and that it does not cover projects for public utilities, hospitals, and higher education. Tom’s Hardware said Toronto is the third Canadian city with a temporary ban, after Oakville and Mississauga. Ontario Energy Minister Stephen Lecce and Economic Development Minister Vic Fedeli, in a letter to Mayor Olivia Chow, called the decision short-sighted.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
+        }
+      ]
+    },
     {
       "id": "army-land-dc-2026-12-07",
       "subsection": "capacity",
@@ -71,20 +85,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
-        }
-      ]
-    },
-    {
-      "id": "dc-capacity-2026-12-08",
-      "subsection": "capacity",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "Tom's Hardware: announced U.S. data-center projects could top 100 gigawatts by 2028",
-      "summary": "Tom's Hardware reported Dec. 8, citing Andreessen Horowitz's Charts of the Week, that active and under-construction U.S. data-center projects could take capacity above 100 gigawatts by 2028, which it described as at least a doubling. Tom's Hardware said including projects that could be delayed by moratoriums, supply-chain shortages, or grid connections could raise that figure to 150 gigawatts, and that proposed and scheduled projects with no delays would quadruple capacity to more than 200 gigawatts. It said more than 300 local bans and moratoriums have affected only three U.S. projects, holding up 2.3 gigawatts, against 38 gigawatts expected to come online next year. It said the Dodge Momentum Index rose 25.8 percent year over year, a jump it attributed primarily to data centers.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
         }
       ]
     },

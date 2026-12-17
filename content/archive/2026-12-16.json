@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "title": "December 16, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 14–15",
+      "headline": "Wicker says the Senate still lacks votes to confirm LaNeve",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 15",
+      "headline": "House rule for the defense policy bill fails, 212-216",
+      "sources": [
+        {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026359"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 15",
+      "headline": "Hegseth says the first drone gauntlet ordered 30,000 aircraft",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 15",
+      "headline": "CISA adds exploited vCenter and ONLYOFFICE flaws, due Dec. 18",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 15",
+      "headline": "OpenAI says GPT-6 Cyber finished a live NGINX exploit a script could not",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        }
+      ]
+    },
+    {
+      "label": "WWT",
+      "dateLabel": "Dec 15",
+      "headline": "Crogl says it will pair with WWT on Army Project Griffin",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421616/0/en/crogl-expands-u-s-military-cyber-defense-work-through-army-s-project-griffin.html"
+        }
+      ]
+    }
+  ]
+}

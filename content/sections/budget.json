@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: the House rule for the fiscal 2027 defense policy bill failed Dec. 15, 212-216, after the bill was split from the Section 702 measure. The signed stopgap through March 19 remains the appropriations item. No new reconciliation vehicle was opened. No newly reported Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: the House on Dec. 16 failed, 205-216, to suspend the rules and pass the fiscal 2027 defense policy bill, the third rejection this month. The Washington Post reported Dec. 15 that the administration is asking Congress for about $50 billion in additional AI-related funding for the Defense Department. The signed stopgap through March 19 remains in force. No new reconciliation vehicle was opened. No newly reported Army or Department of War enterprise agreement was found. The reconciliation subsection is empty.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "pentagon-ai-50b-2026-12-15",
+      "subsection": "approps",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "The Post says the Pentagon wants about $50 billion more for AI",
+      "summary": "The Washington Post reported Dec. 15 that shortages of computing power and funding, and broader security concerns, are obstacles as the government integrates artificial intelligence into classified military and intelligence networks. The Post said the Trump administration is asking Congress for about $50 billion in additional AI-related funding for the Defense Department, according to two current and two former U.S. officials. The Post said the entire U.S. intelligence budget for the fiscal year that ended Sept. 30 was $109 billion.",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+        }
+      ]
+    },
     {
       "id": "house-cr-2026-12-09",
       "subsection": "approps",
@@ -43,6 +57,24 @@
         {
           "name": "Air & Space Forces Magazine",
           "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-suspend-2026-12-16",
+      "subsection": "ndaa",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "House fails to pass the defense policy bill under suspension, 205-216",
+      "summary": "The House Clerk recorded that the motion to suspend the rules and pass H.R. 11244, the fiscal 2027 defense policy bill, failed on Dec. 16, 205-216, with 11 members not voting. A two-thirds vote was required. Republicans voted 200-15 in favor, Democrats 4-201 against, and the one independent voted yes. Roll Call reported this was the third time this month the House failed to advance the $1.15 trillion bill, after rule votes failed on Dec. 10 and Dec. 15, and that Speaker Mike Johnson told reporters members are on 72 hours’ notice to return before Jan. 3. Roll Call said Sen. Patty Murray told reporters that talks on a supplemental tied to Iran-war limits are over.",
+      "sources": [
+        {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026366"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
         }
       ]
     },
@@ -93,28 +125,6 @@
         {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-fy27-2026-12-09",
-      "subsection": "ndaa",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 8–9",
-      "headline": "Defense policy texts drop a War rename, then the House and Senate split",
-      "summary": "Breaking Defense reported Dec. 8 that the House Armed Services Committee released a roughly 4,100-page fiscal 2027 defense policy bill that retains the Pentagon's $1.14 trillion base topline, rolls back a Department of War rename, does not restrict Iran operations, and establishes Autonomous Warfare Combatant Command. Stars and Stripes reported that the House text and a shorter Senate version both omit a statutory name change and do not stop the administration from using the name. Ranking member Adam Smith said he will not vote for the $1.141 trillion bill unless an Iran limit is added to the authorization or to a package that includes it. Breaking Defense reported Dec. 9 that the chambers are now advancing separate bills: Smith said armed-services leaders had an agreement, then House Republican leadership added items and the Senate filed an entirely different bill, and Chairman Mike Rogers said almost half of the House bill's 4,100 pages were outside the armed services committees' jurisdiction.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
-        },
-        {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/us/2026-12-09/war-department-name-change-ndaa-23708260.html"
-        },
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
         }
       ]
     }

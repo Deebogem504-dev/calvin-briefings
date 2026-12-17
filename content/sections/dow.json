@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: Secretary Pete Hegseth spoke Dec. 15 at the Project Agincourt Industry Day in Reston, and the department announced the DFAS myPay mobile app the same day. DefenseScoop reported that four vendors won the Drone Dominance Gauntlet 2.5 bomber competition. No contracts release for Dec. 15 or Dec. 16 was found on war.gov this morning. The department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 15–16 was opened. No readout of a meeting between Secretary Hegseth and South Korean Defense Minister Kang Shin-chul was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: U.S. Forces Korea published on Dec. 16 a joint statement from Secretary Pete Hegseth’s Dec. 15 meeting at the Pentagon with South Korean Defense Minister Kang Shin-chul. The two looked ahead to the 58th Security Consultative Meeting in the United States in early 2027, including a target year for wartime operational-control transition. No Dec. 17 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 16–17 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -155,6 +155,20 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+        }
+      ]
+    },
+    {
+      "id": "hegseth-kang-2026-12-16",
+      "subsection": "ops",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 15–16",
+      "headline": "Hegseth and Kang set an early-2027 meeting to name a wartime OPCON year",
+      "summary": "U.S. Forces Korea published a Dec. 16 joint statement from the Department of War on the Dec. 15 meeting at the Pentagon between Secretary of War Pete Hegseth and Republic of Korea Minister of National Defense Kang Shin-chul. The statement said the two discussed the security situation on the Korean Peninsula and the regional environment and affirmed a shared commitment to keep the alliance relevant to today’s threats. They looked forward to the 58th Security Consultative Meeting, to be hosted in the United States in early 2027, to advance modernization of the alliance, including announcing the target year of wartime operational control transition.",
+      "sources": [
+        {
+          "name": "U.S. Forces Korea",
+          "url": "https://www.usfk.mil/Media/Newsroom/News/Article/4680053/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/"
         }
       ]
     },

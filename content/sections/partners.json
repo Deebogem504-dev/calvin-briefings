@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: Tom’s Hardware reported Dec. 15 that Nvidia paused shipments to China of some AI chips that are still allowed under U.S. export rules. CISA’s addition of the exploited vCenter flaw is the VMware item; F5 was quiet, and the Dec. 7 Intel erratum remains. No new Red Hat press release dated Dec. 15 or Dec. 16 was on the Red Hat newsroom, and no new Red Hat deal with the Army or the Department of War was found. No new Cisco, Dell, HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 15–16 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: CISA added exploited flaws in Cisco Secure Firewall ASA and Threat Defense and in F5 BIG-IP on Dec. 16, both due Dec. 19. Cisco the same day described a post-quantum hardware foundation for MDS 9700 and upcoming 64G storage switches, aimed at the NSA’s Jan. 1, 2027 CNSA 2.0 acquisition date. The VMware vCenter item remains. Intel had no new item. Red Hat’s Dec. 16 newsroom item was an EMEA digital-sovereignty study, not an Army or Department of War deal, so it was not added. No new Dell, HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 16–17 was opened. No newly reported Army or Department of War enterprise software agreement was found. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was indexed by aggregators, but the SAM.gov notice did not load, so it was not added.",
   "subsections": [
     {
       "id": "cisco",
@@ -56,6 +56,38 @@
     }
   ],
   "items": [
+    {
+      "id": "cisco-asa-kev-2026-12-16",
+      "subsection": "cisco",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "CISA lists an exploited Cisco firewall flaw that can run remote code",
+      "summary": "CISA said Dec. 16 that it added CVE-2026-131524 to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 19. The catalog says Cisco Secure Firewall ASA Software and Secure Firewall Threat Defense Software contain a heap-based buffer overflow that could allow an unauthenticated remote attacker to execute arbitrary code on an affected device. CISA lists known ransomware use as unknown.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "id": "cisco-mds-pqc-2026-12-16",
+      "subsection": "cisco",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Cisco says new MDS supervisors are built for post-quantum storage networks",
+      "summary": "Cisco said Dec. 16 that MDS 9700 switches with Supervisor-4A, and upcoming post-quantum MDS 64G fabric switches, are designed with a hardware foundation for post-quantum cryptography across supported Fibre Channel modules. Cisco said later NX-OS releases will add the software in stages, including quantum-resistant secure boot and image signing, then SSH and TLS, and later FC-SP-3 and IPsec-protected FCIP. Cisco said the NSA’s CNSA 2.0 timeline calls for new national-security-system acquisitions to meet those algorithm requirements beginning Jan. 1, 2027, and that supporting the algorithms does not by itself establish compliance.",
+      "sources": [
+        {
+          "name": "Cisco",
+          "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches"
+        }
+      ]
+    },
     {
       "id": "dell-vera-2026-12-11",
       "subsection": "dell",
@@ -113,20 +145,6 @@
       ]
     },
     {
-      "id": "nvidia-lawsuit-2026-12-07",
-      "subsection": "nvidia",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7",
-      "headline": "Tom's Hardware: an investor sued Nvidia's board over Huang's 11-day reinstatement",
-      "summary": "Tom's Hardware reported Dec. 7, citing Bloomberg, that Nvidia investor Rob Jennis filed a Delaware Chancery Court complaint against the board over Jensen Huang's reinstatement as chief executive. Tom's Hardware said the complaint focuses on the 11-day reinstatement while an external law firm was still investigating, and that the complaint says the board acted on a presidential endorsement and that Huang lied to the board for a year. Tom's Hardware said the complaint alleges that reinstating him before that investigation finished shows the board acts at his direction.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges"
-        }
-      ]
-    },
-    {
       "id": "redhat-repmus-2026-12-14",
       "subsection": "other",
       "date": "2026-12-14",
@@ -165,6 +183,24 @@
         {
           "name": "Red Hat",
           "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+        }
+      ]
+    },
+    {
+      "id": "f5-bigip-kev-2026-12-16",
+      "subsection": "quiet",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "CISA lists an exploited F5 BIG-IP flaw that can run commands",
+      "summary": "CISA said Dec. 16 that it added CVE-2026-41225, an F5 BIG-IP flaw in iControl REST, to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 19. The catalog says a highly privileged, authenticated attacker with at least the Manager role could create configuration objects that run arbitrary commands. CISA lists known ransomware use as unknown.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
         }
       ]
     },

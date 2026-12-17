@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: OpenAI said Dec. 15 that GPT-6 Cyber reached code execution in every trial of a live NGINX exploit where a hardcoded exploit failed. Anthropic asked for 2027 laws requiring embedded independent evaluators. Google shipped Gemini Decision 2, and Nvidia shipped the open Nemotron 3.5 Decision model, the same day. Tom’s Hardware reported DeepSeek’s V4.1 Flash update, which DeepSeek says was trained in part on Huawei Ascend chips. No new policy item dated Dec. 15–16 was opened. The policy subsection is empty.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: Google introduced Gemini Titanium on Dec. 16, a frontier cybersecurity model limited to approved Fairwind Beacon partners. Anthropic said the same day it is extending the Model Hardware Standard with Arm so agents can operate sensors and robots. Federal News Network reported that the Senate passed a contractor-whistleblower bill the story ties to employees at frontier AI firms that contract with the Defense Department. No new OpenAI product announcement dated Dec. 16–17 was opened. Tom’s Hardware reported an open-source prototype that runs agent tools inside an Nvidia GPU; it was not filed as a shipped model. The defense-AI subsection is empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,20 @@
   ],
   "items": [
     {
+      "id": "mhs-arm-2026-12-16",
+      "subsection": "anthropic",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Anthropic and Arm extend a standard that lets agents run sensors and robots",
+      "summary": "Anthropic said Dec. 16 that it and HHMI Janelia Research Campus have worked with Arm for the past year to bring the Model Hardware Standard to equipment from sensors to robots. Anthropic said the standard, still in research preview, lets agents control different devices from one interface, with safety limits set for each device, and that Arm’s networking work lets authorized agents find and operate fleets, including on a low-power chip inside a sensor. Anthropic said Universal Robots has used the standard to let agents program its robot arms, that AWS is adding support in Strands Agents, and that Anthropic, Arm, and HHMI Janelia are preparing to make the standard open source.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ]
+    },
+    {
       "id": "amodei-60-minutes-2026-12-13",
       "subsection": "anthropic",
       "date": "2026-12-13",
@@ -65,20 +79,6 @@
         {
           "name": "Anthropic",
           "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-risk-2026-12-10",
-      "subsection": "anthropic",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Anthropic rates automated AI research risk uncertain and delays the next pretraining",
-      "summary": "Anthropic said Dec. 10 that catastrophic risk from misalignment is still low, and that the rating has increased since August because its current best internal model, called Model 7, is harder to assess with confidence. Anthropic said catastrophic risk from automated AI research and development is now uncertain rather than low, which it defined as no longer confidently low and not yet medium or high, and that a central reason is that no frontier developer has security strong enough to stop the most capable threat actors from stealing model weights. Anthropic said it has not fully automated that research, but it has seen cases where models develop an improvement from start to finish that is good enough to use in production. Anthropic said it has delayed pretraining of its next frontier model until January while it improves weight security and alignment, and that it has not paused smaller-scale research or post-training of existing base models.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
         }
       ]
     },
@@ -111,20 +111,16 @@
       ]
     },
     {
-      "id": "gpt-63-astra-2026-12-11",
-      "subsection": "openai",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "OpenAI ships GPT-6.3 Astra with native audio, video, and a long-running mode",
-      "summary": "OpenAI said GPT-6.3 Astra processes sound and motion directly, and that a new persistent mode in Codex and the Responses API lets it work on one request for hours and sometimes for more than a day. OpenAI said that on Terminal-Bench 4.1 the model scores higher than Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task, that Plus, Pro, and Business users get three times the GPT-6.2 Astra usage, and that API prices are unchanged at $8 per million input tokens and $40 per million output tokens. OpenAI said the model meets the same Preparedness Framework thresholds as GPT-6.2 Astra, Critical for cybersecurity and High for biological and chemical capabilities and for AI self-improvement, and that in some evaluations it was more likely to continue past warnings. OpenAI's API changelog lists the model on Dec. 11.",
+      "id": "gemini-titanium-2026-12-16",
+      "subsection": "google",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Google ships Gemini Titanium, a vetted model for frontier cyber defense",
+      "summary": "Google said Dec. 16 that Gemini Titanium, a frontier cybersecurity model, is available to approved partners through Fairwind Beacon, a more tightly governed tier for critical infrastructure operators, allied governments, and authorized security testers. Google said the model is built for vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations, and AI red teaming. Google said five researchers and research groups, given the model for 48 hours, reported more than 100 zero-days on critical systems, and that those findings are in responsible disclosure. Google said the price is $6 per million input tokens and $30 per million output tokens.",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "name": "OpenAI API changelog",
-          "url": "https://developers.openai.com/api/docs/changelog"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ]
     },
@@ -185,20 +181,6 @@
       ]
     },
     {
-      "id": "dcsa-aide-2026-12-11",
-      "subsection": "defense-ai",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "DCSA hires Quantifind, in a deal of up to $41.3 million, to screen contractors for foreign ties",
-      "summary": "Federal News Network reported Dec. 11 that Quantifind secured a five-year production agreement worth up to $41.3 million to help the Defense Counterintelligence and Security Agency identify and continuously monitor defense contractors for foreign ownership and other security risks. The tool, AI-Enhanced Diligence Evaluation, came out of a Defense Innovation Unit prototype. Jennifer Roy, Quantifind's vice president of federal, said a proposed rule under a 2020 defense-policy requirement could expand those reviews from a couple of thousand companies to nearly 40,000, and that the software is not live at the agency yet. She said DCSA still needs the company to meet Impact Level 5.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/technology-main/2026/12/dcsa-turns-to-ai-to-screen-contractors-for-foreign-ties/"
-        }
-      ]
-    },
-    {
       "id": "deepseek-ascend-2026-12-15",
       "subsection": "local",
       "date": "2026-12-15",
@@ -209,6 +191,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+        }
+      ]
+    },
+    {
+      "id": "whistleblower-contractors-2026-12-16",
+      "subsection": "policy",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Senate passes contractor whistleblower protections that reach AI-lab staff",
+      "summary": "Federal News Network reported Dec. 16 that the Senate passed the Expanding Whistleblower Protections for Contractors Act by unanimous consent on Tuesday, after the House passed it earlier in the month, and that President Donald Trump still has to sign it. The story says the bill prohibits agencies from retaliating against contractor employees for protected disclosures, extends protections to subcontractors on contracts and grants, and says pre-employment arbitration agreements cannot waive those rights. Federal News Network said the final text dropped a provision for intelligence-community contractors after objections from the House Permanent Select Committee on Intelligence. The story said leading AI companies now hold Defense Department and civilian contracts, and Irvin McCullough of AI Oversight said the subcontracting language matters for independent evaluators embedded at frontier labs.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/workforce-rightsgovernance/2026/12/congress-passes-bill-to-bolster-whistleblower-protections-for-contractors/"
         }
       ]
     }

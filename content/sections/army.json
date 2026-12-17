@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: Senate Armed Services Chairman Roger Wicker said Dec. 15 that the Senate still does not have the votes to confirm Gen. Christopher LaNeve. U.S. Army Western Hemisphere Command launched a 90-day autonomous surface-vessel resupply mission from Charleston the same day. Leidos said it has a $95 million contract for ALPS Mobile prototypes. Brent Ingraham told Defense One the Army now produces a foreign-military-sales letter of agreement in about 60 days. No new NETCOM or Army CIO release dated Dec. 15–16 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: the Army said Dec. 16 that Lockheed Martin Rotary and Mission Systems has an other-transaction agreement, with a ceiling of $90 million, to serve as deployment manager as Next Generation Command and Control scales to I Corps. No new NETCOM or Army CIO release dated Dec. 16–17 was opened. No Dec. 17 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was indexed by aggregators, but the SAM.gov notice did not load, so it was not added. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -57,20 +57,6 @@
         {
           "name": "Defense One",
           "url": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/"
-        }
-      ]
-    },
-    {
-      "id": "taylor-landeuro-2026-12-07",
-      "subsection": "leadership",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 4–7",
-      "headline": "Taylor says landpower is a formation, and counter-drone protection is every echelon's job",
-      "summary": "U.S. Army Europe and Africa reported Dec. 7 that Lt. Gen. Curtis Taylor, deputy commander of U.S. European Command, closed LANDEURO 2026 on Friday, Dec. 4, in Wiesbaden. Speaking for Gen. Alexus G. Grynkewich, he said land forces stand between an aggressor and the people and territory the alliance has sworn to defend, and that the future of landpower is not a platform but a formation. Under the Fight Tonight imperative, he named three priorities: trusted interoperable cross-border networks that use artificial intelligence to enhance, not replace, commanders' judgment; counter-drone protection as a command responsibility at every echelon; and deeper munitions reserves, because the factory floor is part of deterrence.",
-      "sources": [
-        {
-          "name": "U.S. Army Europe and Africa",
-          "url": "https://www.europeafrica.army.mil/ArticleViewPressRelease/Article/4669774/news-the-future-of-landpower-is-not-a-platform-lt-gen-taylor-closes-landeuro-wi/"
         }
       ]
     },
@@ -169,6 +155,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ngc2-lockheed-2026-12-16",
+      "subsection": "network",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Army names Lockheed the deployment manager for a $90 million NGC2 award",
+      "summary": "The Army said Dec. 16 from Aberdeen Proving Ground that it has an other-transaction agreement with Lockheed Martin Rotary and Mission Systems, with a ceiling of $90 million, to serve as deployment manager for Next Generation Command and Control. The Army said Lockheed will manage delivery and scaling of the NGC2 full stack of applications, data, infrastructure, and transport to additional formations, and that I Corps headquarters and subordinate formations are next. The Army said the data-layer baseline set in June is led by Anduril Industries with Palantir and Raft, that more than 60 companies contribute across the stack, and that Lockheed led the 25th Infantry Division prototyping effort. Brig. Gen. Shane Taylor, portfolio management executive for Command and Control Information Network, said the prototyping phase produced a baseline of initial capabilities and that I Corps will mature it.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
         }
       ]
     },

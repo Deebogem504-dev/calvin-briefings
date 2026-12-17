@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: Breaking Defense reported Dec. 15 that General Atomics is spending its own money to reopen the MQ-9A Reaper line. The Bureau of Industry and Security rule effective Dec. 15 remains the quantum item. No new advanced-compute or space-launch item dated Dec. 15–16 was opened. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. No new quantum, autonomy, advanced-compute, or space item dated Dec. 16–17 was added. Tom’s Hardware reported Dec. 16 an open-source prototype that runs AI-agent tools inside an Nvidia GPU; it was not filed as a fielded compute program. General Atomics’ Reaper restart and the Dec. 15 Commerce rule on quantum gear and backside-power chip tools remain. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",

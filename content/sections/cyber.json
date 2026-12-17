@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-16",
-  "covers": "Dec 7–16, 2026",
-  "readFirst": "Covers Dec. 7–16. New: CISA added VMware vCenter CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 to the Known Exploited Vulnerabilities catalog on Dec. 15, both due Dec. 18. The NemesIIS item was removed after its Dec. 12 due date passed and these two flaws became the current patching priority. No new Army network incident was opened.",
+  "compiled": "2026-12-17",
+  "covers": "Dec 7–17, 2026",
+  "readFirst": "Covers Dec. 7–17. New: CISA added 22 vulnerabilities to the Known Exploited Vulnerabilities catalog on Dec. 16. Eighteen are due Dec. 19, including unauthenticated flaws in Cisco Secure Firewall ASA and Threat Defense, Fortinet FortiWeb, and Windows HTTP.sys, plus an authenticated F5 BIG-IP flaw. Four are due Dec. 30. The Dec. 15 vCenter and ONLYOFFICE item was removed because this batch is the current patching priority; the vCenter due date of Dec. 18 has not passed, and that VMware item remains on the Partners page. Federal News Network reported Dec. 16 that the Air Force is reviewing hundreds of logistics systems after the Cloud One breach. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,24 +25,34 @@
   ],
   "items": [
     {
-      "id": "vcenter-onlyoffice-kev-2026-12-15",
+      "id": "kev-batch-2026-12-16",
       "subsection": "kev",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "CISA adds exploited vCenter and ONLYOFFICE flaws, both due Dec. 18",
-      "summary": "CISA said Dec. 15 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog, catalog version 2026.12.15, and the catalog sets a due date of Dec. 18 for both. CVE-2026-123903 is an improper-authentication flaw in VMware vCenter Server’s directory service that the catalog says lets an unauthenticated remote attacker with network access bypass authentication and perform privileged directory operations. CVE-2026-142119 is an ONLYOFFICE Workspace flaw on Linux deployments running Mono that the catalog says lets an unauthenticated remote attacker execute commands as the ONLYOFFICE service account because the authentication page does not validate ViewState integrity. The catalog lists ransomware use as unknown for both. The Register reported that Hive Pro described an AI-assisted intrusion against an unpatched, internet-facing vCenter appliance in Japan that created an administrator account and stole the SAML token-signing private key.",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "CISA adds 22 exploited flaws, with Cisco, F5, and FortiWeb due Dec. 19",
+      "summary": "CISA said Dec. 16 that it added 22 vulnerabilities to the Known Exploited Vulnerabilities catalog, version 2026.12.16, based on evidence of active exploitation. The catalog sets Dec. 19 as the due date for 18 of them and Dec. 30 for four: Google Chromium CVE-2024-3157, Grafana CVE-2025-4123, Adobe Experience Manager CVE-2025-54249, and Liferay CVE-2024-25608. Among the Dec. 19 entries, CISA says CVE-2026-131524 could let an unauthenticated remote attacker execute code on Cisco Secure Firewall ASA and Threat Defense, CVE-2026-142383 could let an unauthenticated attacker run FortiWeb requests as an administrator, and CVE-2026-41225 could let a highly privileged authenticated F5 BIG-IP user run commands through iControl REST. CISA also lists two Veeam Service Provider Console flaws and Windows HTTP.sys CVE-2026-145705, and it lists ransomware use as unknown for the additions.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
         },
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        },
+        }
+      ]
+    },
+    {
+      "id": "cloud-one-ato-2026-12-16",
+      "subsection": "incidents",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Air Force reviews hundreds of logistics systems after the Cloud One breach",
+      "summary": "Federal News Network reported Dec. 16 that James Kelly, who oversees cyber and technology for the Air Force’s logistics, engineering, and force protection branch, said hundreds of systems in his portfolio are under review as the service renews their authority to operate after Cloud One was hacked earlier this year. Kelly said Cloud One hosts critical Air Force logistics applications and other programs used across the Defense Department. He declined to discuss the breach, which Federal News Network said Reuters first reported in November, and he said the logistics community acted early so operational disruption stayed minimal. Federal News Network said the service also restricted access to Platform One, hosted on Cloud One, after discovering Chinese-made code, and that the Air Force declined to comment on recovery steps.",
+      "sources": [
         {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/air-force-steps-up-logistics-it-reviews-after-cloud-breach/"
         }
       ]
     },
