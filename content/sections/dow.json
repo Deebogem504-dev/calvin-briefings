@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-17",
-  "covers": "Dec 7–17, 2026",
-  "readFirst": "Covers Dec. 7–17. New: U.S. Forces Korea published on Dec. 16 a joint statement from Secretary Pete Hegseth’s Dec. 15 meeting at the Pentagon with South Korean Defense Minister Kang Shin-chul. The two looked ahead to the 58th Security Consultative Meeting in the United States in early 2027, including a target year for wartime operational-control transition. No Dec. 17 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. No new Golden Dome development dated Dec. 16–17 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-18",
+  "covers": "Dec 8–18, 2026",
+  "readFirst": "Covers Dec. 8–18. New: the Department of War reported Dec. 17 that Secretary Pete Hegseth told industry leaders the department wants demand signals that last beyond a first contract. No Dec. 18 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. The Dec. 17 Dzyne counter-drone award is on the Army page. No new Golden Dome development dated Dec. 17–18 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "hegseth-demand-2026-12-17",
+      "subsection": "secwar",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Hegseth tells industry a factory needs a demand signal past the first contract",
+      "summary": "The Department of War reported Dec. 17 that Secretary Pete Hegseth told industry leaders the department wants warfighters and engineers to develop systems together, with demand signals that give the industrial base stability beyond a first contract. Hegseth said a company that builds a factory needs a steady demand signal, or at least the chance to compete, and that a product that works will be bought without a Washington lobbying office. The department said a McKinsey study of 150 defense suppliers found that 60 percent cited the absence of multiyear demand forecasting, and that suppliers said they are not at maximum capacity because demand signals are poor. The story also said NATO has issued an aggregated demand signal meant to align industry with alliance priorities through 2035.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/"
+        }
+      ]
+    },
     {
       "id": "hegseth-agincourt-2026-12-15",
       "subsection": "secwar",

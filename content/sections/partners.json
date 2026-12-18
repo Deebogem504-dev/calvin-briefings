@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-17",
-  "covers": "Dec 7–17, 2026",
-  "readFirst": "Covers Dec. 7–17. New: CISA added exploited flaws in Cisco Secure Firewall ASA and Threat Defense and in F5 BIG-IP on Dec. 16, both due Dec. 19. Cisco the same day described a post-quantum hardware foundation for MDS 9700 and upcoming 64G storage switches, aimed at the NSA’s Jan. 1, 2027 CNSA 2.0 acquisition date. The VMware vCenter item remains. Intel had no new item. Red Hat’s Dec. 16 newsroom item was an EMEA digital-sovereignty study, not an Army or Department of War deal, so it was not added. No new Dell, HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud product announcement dated Dec. 16–17 was opened. No newly reported Army or Department of War enterprise software agreement was found. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was indexed by aggregators, but the SAM.gov notice did not load, so it was not added.",
+  "compiled": "2026-12-18",
+  "covers": "Dec 10–18, 2026",
+  "readFirst": "Covers Dec. 10–18. New: Red Hat’s Friday Five on Dec. 18 said it launched a no-cost post-quantum cryptography readiness review. A Dec. 16 Red Hat overview says the review produces a baseline inventory and a migration plan, and that current Red Hat Enterprise Linux, OpenShift, and Ansible releases include post-quantum features that vary by product and version. Tom’s Hardware reported Dec. 17 that Commerce Secretary Howard Lutnick told senators smuggled Nvidia chips likely went through a packager such as Dell or Supermicro. CISA’s Dec. 16 Cisco and F5 flaws remain due Dec. 19, and the vCenter flaw is due Dec. 18. Intel had no new item. No new HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud announcement dated Dec. 17–18 was opened. No newly reported Army or Department of War enterprise software agreement was found. The Dec. 15 Aberdeen Red Hat consulting justification still did not load on SAM.gov.",
   "subsections": [
     {
       "id": "cisco",
@@ -117,6 +117,20 @@
       ]
     },
     {
+      "id": "lutnick-megaspeed-2026-12-17",
+      "subsection": "nvidia",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Lutnick says smuggled Nvidia chips likely moved through Dell or Supermicro",
+      "summary": "Tom’s Hardware reported Dec. 17 that Commerce Secretary Howard Lutnick told the Senate Banking Committee it is unlikely smuggled chips went directly from Nvidia to Megaspeed. Lutnick said they likely went to a company that packaged them, such as Dell or Supermicro, which then sold the integrated computers onward, and that the diversion to catch is a later buyer moving a few systems out of a larger order. Sen. Mike Crapo asked whether Dell or Supermicro would be the smuggler, and Lutnick said no, the sale continues through other companies. Tom’s Hardware said Dell and Supermicro are among the companies that package Nvidia chips into servers.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed"
+        }
+      ]
+    },
+    {
       "id": "nvidia-china-pause-2026-12-15",
       "subsection": "nvidia",
       "date": "2026-12-15",
@@ -173,16 +187,20 @@
       ]
     },
     {
-      "id": "redhat-ai36-2026-12-08",
+      "id": "redhat-pqc-2026-12-18",
       "subsection": "other",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "Red Hat AI 3.6 puts agents in isolated sandboxes and is due later this month",
-      "summary": "Red Hat said Dec. 8 that Red Hat AI 3.6 extends its enterprise AI platform with OpenShell, a technology preview that runs existing agent frameworks inside isolated execution environments, and that MCP Gateway is generally available to screen tool traffic and validate access. Red Hat said batch inference and prefill-decode disaggregation are generally available through llm-d, including on OpenShift with NVIDIA over InfiniBand, and that a technology preview can publish models across a fleet of OpenShift clusters under a common endpoint. Red Hat said the release is expected to be generally available later this month and that the capabilities are also available in the Red Hat AI Factory with NVIDIA, with day-zero support for NVIDIA Vera Rubin and ConnectX-9. Joe Fernandes, vice president and general manager of Red Hat's AI business unit, said the release is meant to give teams isolated sandboxes, identity delegation, and guardrails without a proprietary stack.",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 16–18",
+      "headline": "Red Hat launches a no-cost post-quantum readiness review",
+      "summary": "Red Hat’s Friday Five on Dec. 18 said the company launched a no-cost Post-Quantum Cryptography Readiness Review through Red Hat Consulting, to inventory cryptographic dependencies, assess a Red Hat estate, and produce a prioritized migration plan. A Red Hat overview dated Dec. 16 says the no-charge review gives leaders a baseline inventory, an analysis of product readiness, and a migration and upgrade plan. That overview says current Red Hat Enterprise Linux, OpenShift, and Ansible Automation Platform releases include post-quantum capabilities that vary by product, version, and component, and that Red Hat is pairing the work with IBM. It also says Red Hat Consulting validates NIST-standardized algorithms during those migrations.",
       "sources": [
         {
           "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+          "url": "https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat"
+        },
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/resources/navigate-quantum-safe-cryptography-overview"
         }
       ]
     },
@@ -223,20 +241,6 @@
         {
           "name": "The Register",
           "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-        }
-      ]
-    },
-    {
-      "id": "intel-ht-nofix-2026-12-07",
-      "subsection": "quiet",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7",
-      "headline": "Tom's Hardware: Intel lists a Hyper-Threading erratum as No Fix, including on Xeon",
-      "summary": "Tom's Hardware reported Dec. 7 that Intel lists a Hyper-Threading erratum as No Fix for 12th, 13th, and 14th Gen Core CPUs, meaning Intel has no plans for a silicon or microcode fix, though a BIOS update may mitigate it. Tom's Hardware said one thread can abnormally delay the other on the same core so system software may not behave as expected, and that Intel has not named a BIOS or microcode update. Tom's Hardware said the same issue is documented for server parts, including 4th Gen Xeon Scalable as SPR130, 5th Gen Xeon Scalable as EMR124, and Xeon 6900, 6700, and 6500 P-cores as GNR77.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it"
         }
       ]
     }

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-17",
+  "title": "December 17, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 16",
+      "headline": "Army names Lockheed the $90 million NGC2 deployment manager",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 16",
+      "headline": "House fails to pass the defense policy bill, 205-216",
+      "sources": [
+        {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026366"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 16",
+      "headline": "CISA adds 22 exploited flaws, including Cisco and F5, due Dec. 19",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 16",
+      "headline": "Google ships Gemini Titanium for vetted cyber defense",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 15–16",
+      "headline": "Hegseth and Kang tee up a wartime OPCON target year",
+      "sources": [
+        {
+          "name": "U.S. Forces Korea",
+          "url": "https://www.usfk.mil/Media/Newsroom/News/Article/4680053/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 16",
+      "headline": "CISA says an exploited Cisco firewall flaw can run remote code",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    }
+  ]
+}

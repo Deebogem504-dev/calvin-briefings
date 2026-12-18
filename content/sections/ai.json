@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-17",
-  "covers": "Dec 7–17, 2026",
-  "readFirst": "Covers Dec. 7–17. New: Google introduced Gemini Titanium on Dec. 16, a frontier cybersecurity model limited to approved Fairwind Beacon partners. Anthropic said the same day it is extending the Model Hardware Standard with Arm so agents can operate sensors and robots. Federal News Network reported that the Senate passed a contractor-whistleblower bill the story ties to employees at frontier AI firms that contract with the Defense Department. No new OpenAI product announcement dated Dec. 16–17 was opened. Tom’s Hardware reported an open-source prototype that runs agent tools inside an Nvidia GPU; it was not filed as a shipped model. The defense-AI subsection is empty.",
+  "compiled": "2026-12-18",
+  "covers": "Dec 14–18, 2026",
+  "readFirst": "Covers Dec. 14–18. New: Anthropic published Claude Conjectures on Dec. 17, an open catalog of biology leads with grants of up to $100 million. Google released EmbeddingGemma for Biomedicine the same day for private, on-premises retrieval. Federal News Network reported that senators want a larger budget for NIST’s center that tests frontier models, including for cybersecurity. No new OpenAI product announcement dated Dec. 17–18 was opened. Tom’s Hardware reported Commerce Secretary Howard Lutnick’s Senate testimony on Nvidia chip shipments; that item is on the Partners page. The defense-AI subsection is empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,20 @@
   ],
   "items": [
     {
+      "id": "claude-conjectures-2026-12-17",
+      "subsection": "anthropic",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 17–18",
+      "headline": "Anthropic opens a biology catalog and up to $100 million in test grants",
+      "summary": "Anthropic said Dec. 17 that it is sharing several hundred biology conjectures, curated from tens of thousands of candidate findings its scientists and Claude agents drew from public genomics data, and that it is offering up to $100 million in grants to test them. Anthropic said each accepted project gets $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits, and that it will start reviewing applications in the first week of January. Anthropic said a conjecture is a claim with strong evidence that has not been confirmed by experiment, and that its own lab has preliminary evidence for four of them. An update on Dec. 18 clarified that the cash award is in addition to the Claude credits.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ]
+    },
+    {
       "id": "mhs-arm-2026-12-16",
       "subsection": "anthropic",
       "date": "2026-12-16",
@@ -51,20 +65,6 @@
         {
           "name": "Anthropic",
           "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-        }
-      ]
-    },
-    {
-      "id": "amodei-60-minutes-2026-12-13",
-      "subsection": "anthropic",
-      "date": "2026-12-13",
-      "dateLabel": "Dec 13",
-      "headline": "Amodei tells 60 Minutes the chance AI wipes out humanity is much lower than 10 percent",
-      "summary": "CBS News reported that Anthropic chief executive Dario Amodei told 60 Minutes correspondent Ross Douthat, in an interview aired Dec. 13, that the risk of AI wiping out humanity is much lower than 10 percent, the figure CBS said one Anthropic researcher cited earlier this year. Amodei said probabilities are not the right way to think about the risk, and that the industry’s job is to make sure each step has very close to a zero percent chance of causing a catastrophe of that kind. He told Douthat that regulations are needed so AI does not slip beyond human control, and that he wants a speed limit so humans can track what is happening. CBS said the interview was at Anthropic’s San Francisco headquarters.",
-      "sources": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
         }
       ]
     },
@@ -111,6 +111,20 @@
       ]
     },
     {
+      "id": "embeddinggemma-biomed-2026-12-17",
+      "subsection": "google",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Google releases an open biomedical embedding model for on-premises search",
+      "summary": "Google said Dec. 17 that EmbeddingGemma for Biomedicine is an open model that maps medical images, clinical text, and single-cell gene-expression profiles into one embedding space for private search, classification, and retrieval. Google said it can run on a local workstation, a hospital server, or fully offline, and that pairing it with MedGemma 2 supports on-premises retrieval without sending records outside the organization. Google said a text-only load is 270 million parameters and a text-and-image load is 440 million, both in a 768-dimension space. Google said the model is on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF terms.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ]
+    },
+    {
       "id": "gemini-titanium-2026-12-16",
       "subsection": "google",
       "date": "2026-12-16",
@@ -139,20 +153,6 @@
       ]
     },
     {
-      "id": "gemini-agent-2026-12-14",
-      "subsection": "google",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Google rolls out a free Gemini agent that keeps working after you hang up",
-      "summary": "Google said Dec. 14 that a new Gemini agent handles tasks across apps and the web in one continuous conversation, starting at no cost in the United States, Canada, Australia, and South Korea. Google said the agent can surface a morning rundown of priorities and calendar conflicts, and that sending a message or completing a purchase needs a voice or one-tap approval. Google said new agentic capabilities in Gemini Live, powered by a Gemini 4 Live model, are rolling out globally on Android and iOS in more than 70 languages, and that a task can keep running after the user hangs up. Google said background web work runs in hardware-isolated virtual machines on Google Cloud.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-        }
-      ]
-    },
-    {
       "id": "nemotron-decision-2026-12-15",
       "subsection": "nvidia",
       "date": "2026-12-15",
@@ -167,20 +167,6 @@
       ]
     },
     {
-      "id": "baidu-b300-2026-12-13",
-      "subsection": "nvidia",
-      "date": "2026-12-13",
-      "dateLabel": "Dec 13",
-      "headline": "Tom's Hardware: deleted GitHub lines point to Baidu training on B300-class chips",
-      "summary": "Tom's Hardware reported Dec. 13 that deleted lines in public GitHub posts from a developer on Baidu's PaddlePaddle framework indicated training of ERNIE-5.5-Omni-Flash on 768 servers of chips labeled B30Z, which at eight chips a server is 6,144 processors. Tom's Hardware said B30Z is not an Nvidia product name, that one deleted line tagged the chips SM 10.3, a compute version it said Nvidia gives to the B300 and GB300, and that Baidu documentation lists B30Z at 275 GB of memory per chip, close to the B300's 288 GB. Tom's Hardware said the posts do not show where the chips are located, that renting Blackwell servers abroad has been a legal path, and that the record is not proof of a violation.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
-        }
-      ]
-    },
-    {
       "id": "deepseek-ascend-2026-12-15",
       "subsection": "local",
       "date": "2026-12-15",
@@ -191,6 +177,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+        }
+      ]
+    },
+    {
+      "id": "nist-caissi-2026-12-17",
+      "subsection": "policy",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Senators press for a larger budget at NIST’s frontier-model testing center",
+      "summary": "Federal News Network reported Dec. 17 that NIST director Arvind Raman, acting head of the Center for Advancing Innovation and Standards for Super Intelligence, told a Senate Appropriations subcommittee the center has tested 44 models so far this year, including 33 in the past six months. Raman said staff grew from 23 at the end of fiscal 2025 to 47, and that spending on computing power for the tests is 20 times the 2025 level. Federal News Network said the subcommittee’s fiscal 2027 mark would raise the center’s budget from $11 million to $25 million, and that the administration requested $27 million. Ranking member Chris Van Hollen said even that sum leaves the center outgunned, and he pointed to the United Kingdom AI Security Institute’s $84 million budget.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/"
         }
       ]
     },

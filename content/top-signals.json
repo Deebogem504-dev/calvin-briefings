@@ -3,50 +3,50 @@
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 16",
-      "headline": "Army names Lockheed the $90 million NGC2 deployment manager",
-      "item": "ngc2-lockheed-2026-12-16",
-      "href": "army.html#network"
+      "dateLabel": "Dec 17",
+      "headline": "AP: LaNeve’s Army chief nomination was pulled from the Senate list",
+      "item": "laneve-pulled-2026-12-17",
+      "href": "army.html#leadership"
     },
     {
       "section": "budget",
       "label": "BUDGET",
       "dateLabel": "Dec 16",
-      "headline": "House fails to pass the defense policy bill, 205-216",
+      "headline": "House still short on the defense bill, 205-216",
       "item": "ndaa-suspend-2026-12-16",
       "href": "budget.html#ndaa"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 16",
-      "headline": "CISA adds 22 exploited flaws, including Cisco and F5, due Dec. 19",
-      "item": "kev-batch-2026-12-16",
+      "dateLabel": "Dec 17",
+      "headline": "CISA adds Barracuda, PingAM, and Drupal flaws, due Dec. 20",
+      "item": "kev-three-2026-12-17",
       "href": "cyber.html#kev"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 16",
-      "headline": "Google ships Gemini Titanium for vetted cyber defense",
-      "item": "gemini-titanium-2026-12-16",
-      "href": "ai.html#google"
+      "dateLabel": "Dec 17",
+      "headline": "Senators look at raising NIST’s frontier-model testing budget",
+      "item": "nist-caissi-2026-12-17",
+      "href": "ai.html#policy"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 15–16",
-      "headline": "Hegseth and Kang tee up a wartime OPCON target year",
-      "item": "hegseth-kang-2026-12-16",
-      "href": "dow.html#ops"
+      "dateLabel": "Dec 17",
+      "headline": "Hegseth tells industry to expect a longer demand signal",
+      "item": "hegseth-demand-2026-12-17",
+      "href": "dow.html#secwar"
     },
     {
       "section": "partners",
       "label": "PARTNERS",
-      "dateLabel": "Dec 16",
-      "headline": "CISA says an exploited Cisco firewall flaw can run remote code",
-      "item": "cisco-asa-kev-2026-12-16",
-      "href": "partners.html#cisco"
+      "dateLabel": "Dec 16–18",
+      "headline": "Red Hat offers a no-cost post-quantum readiness review",
+      "item": "redhat-pqc-2026-12-18",
+      "href": "partners.html#other"
     }
   ]
 }

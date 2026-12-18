@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-17",
-  "covers": "Dec 7–17, 2026",
-  "readFirst": "Covers Dec. 7–17. New: the Army said Dec. 16 that Lockheed Martin Rotary and Mission Systems has an other-transaction agreement, with a ceiling of $90 million, to serve as deployment manager as Next Generation Command and Control scales to I Corps. No new NETCOM or Army CIO release dated Dec. 16–17 was opened. No Dec. 17 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was indexed by aggregators, but the SAM.gov notice did not load, so it was not added. The week-ahead subsection is empty.",
+  "compiled": "2026-12-18",
+  "covers": "Dec 10–18, 2026",
+  "readFirst": "Covers Dec. 10–18. New: the Associated Press reported Dec. 17 that Gen. Christopher LaNeve’s nomination for Army chief of staff was pulled this week from a Senate Armed Services Committee list. Brent Ingraham told Defense One the common tactical truck was not awarded because there is no budget or NDAA. The Army awarded Dzyne a $500 million counter-drone contract, and Red River Army Depot broke ground on a component rebuild shop of about $276 million. No new NETCOM or Army CIO release dated Dec. 17–18 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was still only on aggregator pages; the SAM.gov notice did not load. The Army’s Dec. 17 high-cut helmet announcement was not added. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -33,16 +33,16 @@
   ],
   "items": [
     {
-      "id": "laneve-nomination-2026-12-14",
+      "id": "laneve-pulled-2026-12-17",
       "subsection": "leadership",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 14–15",
-      "headline": "Wicker says the Senate still lacks the votes to confirm LaNeve",
-      "summary": "Breaking Defense reported Dec. 15 that Senate Armed Services Committee Chairman Roger Wicker said the Senate still does not have the votes to confirm Gen. Christopher LaNeve as Army chief of staff, and that a markup would not be helpful. A congressional aide told Breaking Defense the nomination, which the White House sent Nov. 16, has stalled. An Army official told Breaking Defense the stall is routine end-of-Congress business and that the service expects the White House to renominate LaNeve in the 120th Congress. Pentagon spokesman Sean Parnell told Breaking Defense the department will keep working with Congress on LaNeve for Army chief of staff.",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "AP says LaNeve’s Army chief nomination was pulled from the Senate list",
+      "summary": "Federal News Network reported Dec. 17, citing the Associated Press, that two people familiar with the matter said President Donald Trump’s nominations of Gen. Christopher LaNeve for Army chief of staff and Lt. Gen. Patrick Frank to lead U.S. Northern Command are unlikely to pass before Republicans cede Senate control. The story said LaNeve’s nomination was pulled this week from a list before the Senate Armed Services Committee, and that Frank lacks the votes on the committee to proceed. Chief Pentagon spokesman Sean Parnell said Thursday that the department will keep working with Congress, including on LaNeve for Army chief of staff, and he referred to an eventual nominee for secretary of the Army. The story said confirmation of acting Navy Secretary Hung Cao is also far from guaranteed because he needs a waiver from both chambers.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/"
         }
       ]
     },
@@ -61,16 +61,48 @@
       ]
     },
     {
+      "id": "ingraham-ctt-2026-12-17",
+      "subsection": "modernization",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Ingraham says the common tactical truck was not awarded under the stopgap",
+      "summary": "Defense One reported Dec. 17 that Brent Ingraham, the Army’s acquisition executive, said 155mm shell production is now healthy at current funding levels, and that the earlier benchmark of 100,000 rounds a month is irrelevant. He said the Army needs enough shells to fight the way it needs to fight, and should not raise production without the funding or the need to sustain it. Ingraham said the common tactical truck, down-selected earlier this year after a commercial solutions opening, was a new start the Army would have awarded around Oct. 1 if it had a budget and a defense authorization. He said that project is not awarded, and that it will be awarded once a budget allows a new start.",
+      "sources": [
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/"
+        }
+      ]
+    },
+    {
+      "id": "redriver-rebuild-2026-12-17",
+      "subsection": "modernization",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 16–17",
+      "headline": "Red River breaks ground on a component rebuild shop of about $276 million",
+      "summary": "DVIDS reported Dec. 17 that Red River Army Depot broke ground Dec. 16 on a Component Rebuild Shop of about 236,500 square feet, a combined investment of about $276 million in construction and equipment. Brig. Gen. Beth A. Behn, commanding general of Army Tank-automotive and Armaments Command, said the project is a commitment to the depot’s organic industrial base. DVIDS said the construction contract is nearly $197 million, with more than $79 million in supporting equipment, and that the shop will rebuild engines, transmissions, axles, and power packs. DVIDS said completion is projected for November 2029.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/581734/building-future-red-river-breaks-ground-component-rebuild-shop"
+        }
+      ]
+    },
+    {
       "id": "asv-charleston-2026-12-15",
       "subsection": "modernization",
       "date": "2026-12-15",
       "dateLabel": "Dec 15",
       "headline": "Western Hemisphere Command starts a 90-day autonomous resupply voyage",
-      "summary": "U.S. Army Western Hemisphere Command said Dec. 15 that it launched a 90-day maritime sustainment mission from the Port of Charleston, calling it the Army’s first operational use of an autonomous surface vessel for theater resupply in support of U.S. Southern Command. Over six voyages the vessel will carry Class I, II, IV, and IX supplies to seaports serving Soto Cano Air Base in Honduras, Naval Station Guantanamo Bay, and Panama. The command said a rotating four-person team stays aboard, a captain guides port approaches, and a remote operations center watches the vessel at sea. It said the command will collect data on cost, reliability, throughput, and responsiveness to inform doctrine and Department of War procurement decisions in fiscal 2027 and 2028.",
+      "summary": "U.S. Army Western Hemisphere Command said Dec. 15 that it launched a 90-day maritime sustainment mission from the Port of Charleston, calling it the Army’s first operational use of an autonomous surface vessel for theater resupply in support of U.S. Southern Command. Defense One reported Dec. 17 that the vessel is Saronic’s 180-foot Marauder, and that the company said it can carry about 150 metric tons, about four 40-foot shipping containers. Over six voyages the vessel will carry Class I, II, IV, and IX supplies to seaports serving Soto Cano Air Base in Honduras, Naval Station Guantanamo Bay, and Panama. The command said a rotating four-person team stays aboard and that it will collect data on cost, reliability, throughput, and responsiveness for Department of War procurement decisions in fiscal 2027 and 2028.",
       "sources": [
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/581517/us-army-launches-autonomous-surface-vessel"
+        },
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/"
         }
       ]
     },
@@ -89,16 +121,16 @@
       ]
     },
     {
-      "id": "training-verse-2026-12-10",
-      "subsection": "modernization",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 2–10",
-      "headline": "Army awards $497,000 to 10 Training Verse teams, including an AI simulation pipeline",
-      "summary": "DVIDS reported Dec. 10 that the Army awarded $497,000 in prizes to 10 organizations on Dec. 2 at I/ITSEC for the Army Training Verse challenge, run by Portfolio Acquisition Executive Command and Control / Counter Command and Control – Simulation, Training, Test and Threat with Central Florida Tech Grove. DVIDS said the effort drew 112 evaluated entries from 69 companies, and that 35 companies were invited to demonstrate. Emergency Response Simulations won $70,000 for an AI pipeline that DVIDS said generates simulation assets in roughly seven minutes, and Sabel Systems won $100,000 for a capstone that connects engineering and simulation tools. Chief technology officer Marwane Bahbaz said the Training Verse is meant to be a cloud-accessible, AI-enabled simulation enterprise.",
+      "id": "dzyne-cuas-2026-12-17",
+      "subsection": "contracts",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Detroit Arsenal awards Dzyne $500 million for commercial counter-drone systems",
+      "summary": "The Department of War said Dec. 17 that Dzyne Technologies LLC of Fairfax, Virginia, was awarded a $500,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said bids were solicited via the internet and 76 were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 16, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A042).",
       "sources": [
         {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/581204/army-awards-497000-10-winners-army-training-verse-innovation-prize-challenge"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/"
         }
       ]
     },
@@ -145,20 +177,6 @@
       ]
     },
     {
-      "id": "l3harris-radios-2026-12-09",
-      "subsection": "contracts",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "Aberdeen awards L3Harris a $6.005 billion radio modification for foreign partners",
-      "summary": "The Department of War said Dec. 9 that L3Harris Global Communications Inc. of Rochester, New York, received a $6,005,000,000 modification (P00020) to contract W91CRB-21-D-5003 for radios, communications equipment, ancillary and spare parts, and related services for numerous foreign partners. The department said the modification brings the contract's cumulative face value to $9,800,000,000, that work locations and funding will be set with each order, and that the estimated completion date is June 9, 2031. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
-        }
-      ]
-    },
-    {
       "id": "ngc2-lockheed-2026-12-16",
       "subsection": "network",
       "date": "2026-12-16",
@@ -169,20 +187,6 @@
         {
           "name": "Army.mil",
           "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
-        }
-      ]
-    },
-    {
-      "id": "aitr-centcom-2026-12-08",
-      "subsection": "network",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "C5ISR Center says CENTCOM units tested edge AI that hands drone tracks to TAK and NGC2",
-      "summary": "Breaking Defense reported Dec. 8 that Army C5ISR Center officials said U.S. forces in the Middle East field-tested Aided Target Recognition, an edge-computer aid for shooting down small drones. Joshua Moore, the center's assistant manager for mission equipment, said the 2026 prototypes processed feeds from multiple types of unmanned aircraft for CENTCOM units and that soldier feedback was positive. Engineer Nolan White said even master gunners struggled to track incoming drones without the aid, and that the center is connecting detections to the Tactical Assault Kit and Next Generation Command and Control so a unit can hand off a track it cannot defeat itself. Senior scientific-technical manager Jason Miller said the models run on small, low-power devices added to existing optical and infrared sensors, not as a replacement for longer-range radar, and the Army declined to identify the units, dates, or threats.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/"
         }
       ]
     },

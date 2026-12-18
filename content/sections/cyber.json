@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-17",
-  "covers": "Dec 7–17, 2026",
-  "readFirst": "Covers Dec. 7–17. New: CISA added 22 vulnerabilities to the Known Exploited Vulnerabilities catalog on Dec. 16. Eighteen are due Dec. 19, including unauthenticated flaws in Cisco Secure Firewall ASA and Threat Defense, Fortinet FortiWeb, and Windows HTTP.sys, plus an authenticated F5 BIG-IP flaw. Four are due Dec. 30. The Dec. 15 vCenter and ONLYOFFICE item was removed because this batch is the current patching priority; the vCenter due date of Dec. 18 has not passed, and that VMware item remains on the Partners page. Federal News Network reported Dec. 16 that the Air Force is reviewing hundreds of logistics systems after the Cloud One breach. No new Army network incident was opened.",
+  "compiled": "2026-12-18",
+  "covers": "Dec 8–18, 2026",
+  "readFirst": "Covers Dec. 8–18. New: CISA added three exploited vulnerabilities on Dec. 17, due Dec. 20, in Barracuda Email Security Gateway, Ping Identity PingAM, and Drupal Core. The Dec. 16 batch of 22 remains because eighteen of those flaws, including Cisco and F5, are due Dec. 19. DVIDS reported the Army National Guard won the SANS Services Cup held Dec. 16–17. No Dec. 18 KEV alert was posted. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kev-three-2026-12-17",
+      "subsection": "kev",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "CISA adds Barracuda, PingAM, and Drupal flaws, all due Dec. 20",
+      "summary": "CISA said Dec. 17 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog, based on evidence of active exploitation. The catalog sets Dec. 20 as the due date for all three and lists ransomware use as unknown. It says CVE-2026-151754 could let an unauthenticated remote attacker with access to the Barracuda Email Security Gateway web interface run operating-system commands, with root-level access possible. It says CVE-2026-133146 could let an attacker register a reserved username on default, unhardened self-hosted PingAM and gain temporary elevated access, and CVE-2026-154269 could let an unauthenticated attacker read restricted Drupal Core JSON:API data.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
     {
       "id": "kev-batch-2026-12-16",
       "subsection": "kev",
@@ -71,6 +89,20 @@
       ]
     },
     {
+      "id": "sans-cup-2026-12-17",
+      "subsection": "trends",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 16–17",
+      "headline": "Army National Guard wins the SANS Services Cup for a second year",
+      "summary": "DVIDS reported that 10 Department of War teams competed Dec. 16–17 in the 11th Annual SANS Services Cup, a live cyber-range event at the Grand Hyatt in Washington during the SANS Cyber Defense Initiative. DVIDS said the Army National Guard won with 10,650 points, its second straight title, ahead of the Coast Guard at 10,348, the Air National Guard at 10,233, the Air Force at 10,030, and Space Force at 9,950. DVIDS said those five teams will represent the United States at the International Services Cup in July. Gen. Steven S. Nordhaus, chief of the National Guard Bureau, presented the trophy.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion"
+        }
+      ]
+    },
+    {
       "id": "trump-cyber-memo-2026-12-11",
       "subsection": "trends",
       "date": "2026-12-11",
@@ -109,20 +141,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
-        }
-      ]
-    },
-    {
-      "id": "dow-cyber-jobs-2026-12-08",
-      "subsection": "trends",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "Pentagon CIO's office says about 24,000 military and civilian cyber jobs are vacant",
-      "summary": "Federal News Network reported Dec. 8 that the Defense Department CIO's Workforce Innovation Directorate is using the War Data Platform to fill about 24,000 vacant military and civilian cyber jobs, about 13 percent of authorized billets, spread evenly across the department. Alfredo Rodriguez, the deputy director, said the cyber workforce is about 233,000 troops, civilians, and contractors, that contractors are 30 percent of it, and that the Deferred Resignation Program shrank the department-wide cyber workforce by about 10 percent, though Federal News Network said it is unclear whether that figure is civilians alone. He said more than half of cyber personnel work in information technology, 5 percent in offensive and defensive operations, and 2 percent in data and artificial intelligence, and that average Defense Department cyber pay is about $93,000 compared with an industry average of about $150,900. Rodriguez said a skills assessment is in pilot, that the hiring goal is a firm offer in 30 days or less, and that reports should cover nearly 90 percent of the defense cyber workforce by February.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagon-turns-to-data-to-fill-24000-vacant-cyber-jobs/"
         }
       ]
     }
