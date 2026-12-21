@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 8–18, 2026",
-  "readFirst": "Covers Dec. 8–18. New: the Department of War reported Dec. 17 that Secretary Pete Hegseth told industry leaders the department wants demand signals that last beyond a first contract. No Dec. 18 contracts release was posted; the department publishes contracts at 5 p.m. Eastern. The Dec. 17 Dzyne counter-drone award is on the Army page. No new Golden Dome development dated Dec. 17–18 was opened. No newly reported Army or Department of War enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: Federal News Network reported Dec. 18 that the Defense Department plans to consolidate 12 ERP systems into a handful of standard platforms, and that a Hegseth-directed war-college panel floated ending master’s degrees. DefenseScoop reported the same day that GAO said the department cannot know whether more than $2 billion in southern-border operations were worth the cost. No Dec. 19 or Dec. 20 contracts release was posted. No new Golden Dome development dated Dec. 18–21 was opened from a primary source. The Army’s Dec. 18 virtualization and Google cloud awards are on the Army page. No newly reported Department of War enterprise software agreement was found in ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Golden Dome subsection is empty.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "warcollege-masters-2026-12-18",
+      "subsection": "secwar",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Hegseth’s war-college panel floats ending master’s degrees",
+      "summary": "Federal News Network reported Dec. 18 that a report directed by Defense Secretary Pete Hegseth recommends the military continue overhauling its senior service colleges, including making it easier to fire newly hired civilian faculty and stopping the award of master’s degrees. The story said the task force also floated artificial-intelligence wargames in place of a written thesis, and lessons on the 2021 Afghanistan withdrawal, the coronavirus vaccine mandate, and Gen. Mark Milley’s tenure as chairman of the Joint Chiefs of Staff. Federal News Network named Thomas Anderson, Rob Maness, and Kurt Schlichter as the authors of the 90-day review. A Pentagon release said the department will move forward with improving resources for the war colleges and eliminating vestiges of DEI policies.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/hegseths-war-college-panel-floats-scrapping-masters-degrees/"
+        }
+      ]
+    },
     {
       "id": "hegseth-demand-2026-12-17",
       "subsection": "secwar",
@@ -71,16 +85,16 @@
       ]
     },
     {
-      "id": "feinberg-budget-2026-12-09",
-      "subsection": "secwar",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "Feinberg says Congress will fund the 2027 request or pay later for weakness",
-      "summary": "The Department of War reported Dec. 9 that Deputy Secretary of War Stephen A. Feinberg had released an economic analysis of President Donald J. Trump's fiscal 2027 military budget request. Feinberg said the choice is to fully fund national defense or pay later for military and economic weakness, and the department said the report finds no material impact on inflation. The department said defense spending has fallen from 8.6 percent of gross domestic product in 1968 to 2.6 percent, and that Feinberg described a proposed one-time $1.5 trillion investment as a 42 percent increase over current funding. Feinberg said China now spends nearly $1 trillion a year in equivalent defense dollars.",
+      "id": "erp-consolidate-2026-12-18",
+      "subsection": "acquisition",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "DoD plans to shrink 12 ERP systems to a handful of standard platforms",
+      "summary": "Federal News Network reported Dec. 18 that the Defense Department is consolidating enterprise resource planning across the military services and defense agencies to reduce technical debt, improve financial accountability, and mitigate cybersecurity risks. Debra Del Mar, a senior financial management systems advisor, said the department currently has 12 ERP systems with a financial-management function that cost about $3 billion a year to operate. She said six are SAP and six are Oracle, that all but one are dramatically customized, and that the target is a standard configuration with no customization. Del Mar said a memo moving through approval would require the services and agencies to commit to that plan, and that the final count will be fewer than 12 and will not be a single department-wide system.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/dod-to-consolidate-its-erp-platforms-into-a-handful-of-systems/"
         }
       ]
     },
@@ -113,62 +127,16 @@
       ]
     },
     {
-      "id": "avo-winners-2026-12-11",
-      "subsection": "acquisition",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Anduril, Palantir, and SpaceX win the autonomous vehicle orchestrator challenge",
-      "summary": "The Department of War said Dec. 11 that Anduril Industries, Palantir Technologies, and SpaceX won the Autonomous Vehicle Orchestrator prize challenge, with software meant to let one operator command a mixed fleet of unmanned vehicles across domains. Senior Chief Petty Officer Max Strasiser, chief operating officer for Project Agincourt, said the orchestrator reverses the old model in which several people were needed for one unmanned system, using voice, text, and agentic planning tools. The Defense Innovation Unit launched the challenge in January 2026, received more than 200 submissions, and ran live and simulation tests with unmanned surface vessels. The department said the awards are meant to keep that pace, and that next steps are cheaper integration of new unmanned systems, scaling across air, surface, and ground, and moving the prototype toward production.",
+      "id": "border-gao-2026-12-18",
+      "subsection": "ops",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "GAO says DoD cannot tell if $2.6 billion in border operations paid off",
+      "summary": "DefenseScoop reported Dec. 18 that a Government Accountability Office review found the Defense Department cannot know whether activities it led on the U.S.-Mexico border between October 2024 and May 2026 were worth the resources obligated. GAO director Diana Moldafsky told DefenseScoop the department obligated approximately $2.6 billion toward southern border operations in that period, and that illegal crossings declined without a clear measure of how much of that decline came from the military mission. DefenseScoop said GAO made six recommendations, including clearer progress measures and personnel and equipment requirements, and that the department agreed with all six. The story said written comments on how the department will mitigate the issues are classified.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
-        }
-      ]
-    },
-    {
-      "id": "adl-essm-2026-12-08",
-      "subsection": "acquisition",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "War Department says a new deck launcher fired an Evolved Sea Sparrow at China Lake",
-      "summary": "The Department of War said Dec. 8 that the NATO Sea Sparrow Program Office completed live-fire tests of the Adaptable Deck Launcher at Naval Air Weapons Station China Lake, including a RIM-162 Evolved Sea Sparrow Missile launch pictured on July 15 and a separate restrained firing. Capt. John Bowman, Portfolio Acquisition Executive Munitions program manager, said the launcher is intended to double Evolved Sea Sparrow magazine capacity while using proven launching-system technology. The department said the deck-mounted system will replace the MK-29 Guided Missile Launching System on aircraft carriers and amphibious assault ships and will use MK-41 Vertical Launching System electronics and logistics. The test team is still analyzing data before shipboard installation.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
-        }
-      ]
-    },
-    {
-      "id": "golden-dome-cr-2026-12-12",
-      "subsection": "goldendome",
-      "date": "2026-12-12",
-      "dateLabel": "Dec 11–12",
-      "headline": "The signed stopgap leaves out the $5 billion Golden Dome request",
-      "summary": "Air & Space Forces Magazine reported Dec. 11 that the Senate approved the stopgap 82-14 about three hours before funding would have run out, and that the bill does not include the Pentagon's request for a $5 billion anomaly for Golden Dome. The magazine said Golden Dome's funding to date has come almost entirely through the reconciliation law, that the fiscal 2026 appropriation the stopgap extends included no program funds, and that without the anomaly the program still has what remains of the $24 billion from that law, though leaders have warned of delays. The White House said the president signed that bill, H.R. 1520, on Dec. 12.",
-      "sources": [
-        {
-          "name": "Air & Space Forces Magazine",
-          "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/"
-        },
-        {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
-        }
-      ]
-    },
-    {
-      "id": "meink-sbi-2026-12-10",
-      "subsection": "goldendome",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Meink says Golden Dome space interceptors are targeting on-orbit tests next year",
-      "summary": "Breaking Defense reported Dec. 10 that Air Force Secretary Troy Meink told the Space Force Association's Spacepower conference that the Space Force will conduct on-orbit tests next year of prototype space-based interceptors for Golden Dome, if Congress approves fiscal 2027 funding. Meink said the program, aimed at shooting down ballistic missiles in boost phase, completed ground testing last month of rocket motors and guidance algorithms. He told reporters the Space Force has not chosen which of the 12 competing companies would fly in that test. Space acquisition lead Erich Hernandez-Barquero said those contractors are still going through four gates, from component tests to proving the prototypes fit the broader Golden Dome architecture.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border/"
         }
       ]
     },
@@ -183,20 +151,6 @@
         {
           "name": "U.S. Forces Korea",
           "url": "https://www.usfk.mil/Media/Newsroom/News/Article/4680053/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/"
-        }
-      ]
-    },
-    {
-      "id": "ngab-states-2026-12-10",
-      "subsection": "ops",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Eighteen states nominate sites for a Next Great American Base of up to 25,000 people",
-      "summary": "The Department of War reported Dec. 10 that 18 states submitted self-nominations for the Next Great American Base, and that the state nominations phase closed earlier this week. The department said Secretary Pete Hegseth announced the competition Sept. 30, with a goal of a new base for as many as 25,000 service members. Assistant Secretary Dale Marks said the department is excited to hear the states' vision. The department said Arkansas proposed Fort Chaffee as a working installation rather than a greenfield site, Mississippi anchored its bid on Camp Shelby, and Wyoming proposed two southern locations with as many as 300,000 acres.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/"
         }
       ]
     }

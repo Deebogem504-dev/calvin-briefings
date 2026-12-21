@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 9–18, 2026",
-  "readFirst": "Covers Dec. 9–18. No WWT press release or blog post dated Dec. 17 or Dec. 18 was opened. The Dec. 16 NVIDIA GTC Washington post remains the latest WWT note, covering governance, sovereign data, power and cooling, networking, and mission AI. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: WWT published a Dec. 17 post on upgrading NX-OS at scale with Cisco Nexus Dashboard Software Image Management. No WWT press release or blog post dated Dec. 18–21 was opened. The Dec. 16 NVIDIA GTC Washington post and the Dec. 15 Crogl Project Griffin note remain. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-nxos-swim-2026-12-17",
+      "subsection": "content",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "WWT walks through NX-OS upgrades that keep redundant Nexus switches up",
+      "summary": "WWT published a Dec. 17 post on Cisco Nexus Dashboard Software Image Management, which upgrades NX-OS across a fabric in update groups. WWT said update groups keep virtual port-channel peers from reloading together, and that serial execution upgrades redundant spines and border gateways one at a time. WWT said the Prepare step stages and validates the image without a reload, so most of the work can happen before the change window, and that maintenance mode takes each switch out of the fabric’s routing before it reloads. WWT said Live Protect can mitigate some vulnerabilities on a running switch until the next window, and that the permanent fix is still an upgrade.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/upgrading-nx-os-at-scale-with-cisco-nexus-dashboard-software-image-management"
+        }
+      ]
+    },
     {
       "id": "wwt-gtc-dc-2026-12-16",
       "subsection": "content",
@@ -67,20 +81,6 @@
         {
           "name": "WWT",
           "url": "https://www.wwt.com/blog/ai-infrastructure-is-a-new-data-protection-problem-and-most-organizations-havent-noticed"
-        }
-      ]
-    },
-    {
-      "id": "wwt-live-protect-2026-12-09",
-      "subsection": "content",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "WWT walks through Cisco Live Protect shields on running Nexus 9000 switches",
-      "summary": "WWT published a Dec. 9 post on Cisco Live Protect, which applies a Cisco-validated shield to a running Nexus 9000 switch with no reload and no software upgrade. WWT said a shield can watch for exploit attempts in monitor mode or block them in protect mode, and that Cisco describes the shield as a temporary control until the switch is upgraded to a release that contains the fix. WWT said NX-OS builds in an enterprise Tetragon agent starting with release 10.6(1)F, and that the enforcement runs in the switch control-plane kernel so traffic keeps forwarding. WWT said it has deployed shields in its lab with Nexus Dashboard 4.3.1.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/cisco-live-protect-protecting-the-data-center-network-between-maintenance-windows"
         }
       ]
     }

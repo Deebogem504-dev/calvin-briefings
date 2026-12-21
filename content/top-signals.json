@@ -3,50 +3,50 @@
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 17",
-      "headline": "AP: LaNeve’s Army chief nomination was pulled from the Senate list",
-      "item": "laneve-pulled-2026-12-17",
-      "href": "army.html#leadership"
+      "dateLabel": "Dec 18",
+      "headline": "Army puts Red Hat, Nutanix, and BrainGu on an $820 million virtualization IDIQ",
+      "item": "virt-idiq-2026-12-18",
+      "href": "army.html#contracts"
+    },
+    {
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 18",
+      "headline": "Army raises a Google cloud order to a $442.7 million face value",
+      "item": "google-cloud-2026-12-18",
+      "href": "army.html#contracts"
     },
     {
       "section": "budget",
       "label": "BUDGET",
-      "dateLabel": "Dec 16",
-      "headline": "House still short on the defense bill, 205-216",
-      "item": "ndaa-suspend-2026-12-16",
+      "dateLabel": "Dec 20",
+      "headline": "Senate fails to advance the defense policy bill, 56-42",
+      "item": "ndaa-senate-2026-12-20",
       "href": "budget.html#ndaa"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 17",
-      "headline": "CISA adds Barracuda, PingAM, and Drupal flaws, due Dec. 20",
-      "item": "kev-three-2026-12-17",
+      "dateLabel": "Dec 18",
+      "headline": "CISA adds Mitel and Acronis flaws; Mitel is due today",
+      "item": "kev-mitel-2026-12-18",
       "href": "cyber.html#kev"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 17",
-      "headline": "Senators look at raising NIST’s frontier-model testing budget",
-      "item": "nist-caissi-2026-12-17",
-      "href": "ai.html#policy"
+      "dateLabel": "Dec 18",
+      "headline": "Anthropic will block Claude pretraining research on the next Opus",
+      "item": "anthropic-safeguards-2026-12-18",
+      "href": "ai.html#anthropic"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 17",
-      "headline": "Hegseth tells industry to expect a longer demand signal",
-      "item": "hegseth-demand-2026-12-17",
-      "href": "dow.html#secwar"
-    },
-    {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 16–18",
-      "headline": "Red Hat offers a no-cost post-quantum readiness review",
-      "item": "redhat-pqc-2026-12-18",
-      "href": "partners.html#other"
+      "dateLabel": "Dec 18",
+      "headline": "DoD plans to cut 12 ERP systems down to a handful",
+      "item": "erp-consolidate-2026-12-18",
+      "href": "dow.html#acquisition"
     }
   ]
 }

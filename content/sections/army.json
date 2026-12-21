@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 10–18, 2026",
-  "readFirst": "Covers Dec. 10–18. New: the Associated Press reported Dec. 17 that Gen. Christopher LaNeve’s nomination for Army chief of staff was pulled this week from a Senate Armed Services Committee list. Brent Ingraham told Defense One the common tactical truck was not awarded because there is no budget or NDAA. The Army awarded Dzyne a $500 million counter-drone contract, and Red River Army Depot broke ground on a component rebuild shop of about $276 million. No new NETCOM or Army CIO release dated Dec. 17–18 was opened. No newly reported Army enterprise software agreement was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. A Dec. 15 Aberdeen justification for a Red Hat consulting modification was still only on aggregator pages; the SAM.gov notice did not load. The Army’s Dec. 17 high-cut helmet announcement was not added. The week-ahead subsection is empty.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: the Department of War said Dec. 18 that BrainGu, Nutanix, and Red Hat will compete for orders on an $820 million Army virtualization contract for enterprise hosting, and that Google Public Sector received a $395.93 million modification that brings a cloud order to a $442.7 million face value. Acting CIO Gabe Chiulli told MeriTalk the Army wants Social Security numbers out of Army systems in 2027. Fort Wainwright finished no-cost barracks Wi-Fi on Dec. 18. No new NETCOM release dated Dec. 18–21 was opened. No newly reported Army enterprise software license beyond those two Dec. 18 awards was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Dec. 15 Aberdeen Red Hat consulting justification still did not load as a primary SAM.gov notice. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -47,16 +47,44 @@
       ]
     },
     {
-      "id": "ingraham-fms-2026-12-15",
+      "id": "chiulli-cio-2026-12-18",
       "subsection": "leadership",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Ingraham says Army foreign-sales offers now take about 60 days",
-      "summary": "Defense One reported Dec. 15 that Brent Ingraham, the Army’s assistant secretary for acquisition, logistics, and technology, said the service now produces a letter of agreement for a foreign weapons sale in about 60 days, down from six to 18 months before a night-court audit that started over the summer. Ingraham said the Army averages 50 to 70 foreign military sales requests a month, and that it is pricing standard configurations so partners can buy the version the Army buys. He said notification to Congress and the State Department is still outside his control. Defense One said the Army is using a live data tool based on Army Vantage so a buyer can see where a case has stopped.",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Acting CIO Chiulli wants SSNs out of Army systems in 2027",
+      "summary": "MeriTalk reported Dec. 18 that Army acting Chief Information Officer Gabe Chiulli listed 2027 priorities that include eliminating unnecessary use of Social Security numbers, cutting another 50 to 100 business systems, and laying the groundwork for enterprise-wide agentic AI. Chiulli said the Army has reduced its business-system inventory from the upper 300s to the mid-200s and wants to keep SSNs only where they are required, replacing them elsewhere with Department of Defense identification numbers. He said he hopes to have an SSN removal plan by the end of January. Chiulli said the Army is starting agentic AI with administrative workflows and wants a harness in 2027 that reaches systems average users need.",
       "sources": [
         {
-          "name": "Defense One",
-          "url": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/"
+          "name": "MeriTalk",
+          "url": "https://www.meritalk.com/articles/army-acting-cio-eyes-ssn-removal-it-consolidation-agentic-ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "helmet-highcut-2026-12-17",
+      "subsection": "modernization",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Army chooses a high-cut helmet for the force and names three producers",
+      "summary": "The Army said Dec. 17 that it has chosen a high-cut helmet for modern head protection and better integration with Soldier systems. Vice Chief of Staff and Acting Chief of Staff Gen. Christopher LaNeve said Soldiers deserve equipment that protects them and lets them remain effective. The Army said the high-cut geometry is meant to lighten the load, support communications, and address blast and overpressure, and that production will move from current models with Leading Technology Composites, Gentex, and Avon Protection. The announcement did not give a contract value, quantities, or a fielding schedule.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297529/army_advances_high_cut_helmet_modernization_to_better_protect_and_connect_soldiers"
+        }
+      ]
+    },
+    {
+      "id": "airdef-return-2026-12-19",
+      "subsection": "modernization",
+      "date": "2026-12-19",
+      "dateLabel": "Dec 19",
+      "headline": "About 200 air defenders start returning to Germany after a 10-month CENTCOM tour",
+      "summary": "The Army said Dec. 19 that Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment began returning to Germany after a 10-month deployment in the U.S. Central Command area. The Army said approximately 200 Soldiers will complete redeployment at home stations in Ansbach, Germany, and Vicenza, Italy, after deploying in March 2026 following the start of Operation Epic Fury. The battalion provided mobile, short-range air and missile defense and intercepted multiple enemy drones. The Army said an attack at Muwaffaq Salti Air Base in Jordan in July 2026 killed Pfc. Isabella Gonzales and Staff Sgt. Angel Rampersad.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297606/army_air_defenders_return_to_germany_after_u_s_central_command_deployment"
         }
       ]
     },
@@ -89,90 +117,80 @@
       ]
     },
     {
-      "id": "asv-charleston-2026-12-15",
-      "subsection": "modernization",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Western Hemisphere Command starts a 90-day autonomous resupply voyage",
-      "summary": "U.S. Army Western Hemisphere Command said Dec. 15 that it launched a 90-day maritime sustainment mission from the Port of Charleston, calling it the Army’s first operational use of an autonomous surface vessel for theater resupply in support of U.S. Southern Command. Defense One reported Dec. 17 that the vessel is Saronic’s 180-foot Marauder, and that the company said it can carry about 150 metric tons, about four 40-foot shipping containers. Over six voyages the vessel will carry Class I, II, IV, and IX supplies to seaports serving Soto Cano Air Base in Honduras, Naval Station Guantanamo Bay, and Panama. The command said a rotating four-person team stays aboard and that it will collect data on cost, reliability, throughput, and responsiveness for Department of War procurement decisions in fiscal 2027 and 2028.",
+      "id": "virt-idiq-2026-12-18",
+      "subsection": "contracts",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Army awards BrainGu, Nutanix, and Red Hat an $820 million virtualization IDIQ",
+      "summary": "The Department of War said Dec. 18 that BrainGu LLC of Grand Rapids, Michigan, Nutanix of San Jose, California, and Red Hat of McLean, Virginia, will compete for each order of an $820,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercially available virtualization solutions for enterprise hosting environments. The department said bids were solicited via the internet and seven were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 17, 2031. Army Contracting Command, Rock Island Arsenal, Illinois, is the contracting activity. GovConWire reported Dec. 21 that the three companies will vie for individual orders under that ceiling.",
       "sources": [
         {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/581517/us-army-launches-autonomous-surface-vessel"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
         },
         {
-          "name": "Defense One",
-          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/"
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq"
         }
       ]
     },
     {
-      "id": "oshkosh-caml-2026-12-11",
-      "subsection": "modernization",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 10–11",
-      "headline": "Army selects Oshkosh to build the CAML-Medium autonomous launcher base",
-      "summary": "Breaking Defense reported Dec. 11 that the Army selected Oshkosh Defense to provide the autonomous mobility platform for the Common Autonomous Multi-Domain Launcher-Medium, which the company announced Thursday. Breaking Defense said the platform is the self-driving, optionally crewed vehicle base that transports, loads, and unloads separate munitions pallets, and that Oshkosh is integrating Forterra's AutoDrive, Raytheon's weapons systems manager, and Hiab's MULTILIFT load handling. Jeff Heggemeier, vice president and general manager, told Breaking Defense the first vehicles are scheduled for the fourth quarter of fiscal 2027. Oshkosh declined to give the value of the other-transaction agreement, and the Army's Portfolio Acquisition Executive for Fires did not comment by press time.",
+      "id": "google-cloud-2026-12-18",
+      "subsection": "contracts",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Army adds $395.93 million to a Google cloud order, face value $442.7 million",
+      "summary": "The Department of War said Dec. 18 that Google Public Sector LLC of Reston, Virginia, was awarded a $395,930,000 modification to contract W519TC-25-F-A214 for cloud computing services, with a total cumulative face value of $442,702,668. The department said one bid was solicited and one was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 7, 2028. Army Contracting Command, Rock Island Arsenal, Illinois, is the contracting activity. The announcement did not say which Army organizations will use the services or how much was obligated at award.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
         }
       ]
     },
     {
       "id": "dzyne-cuas-2026-12-17",
       "subsection": "contracts",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Detroit Arsenal awards Dzyne $500 million for commercial counter-drone systems",
-      "summary": "The Department of War said Dec. 17 that Dzyne Technologies LLC of Fairfax, Virginia, was awarded a $500,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said bids were solicited via the internet and 76 were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 16, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A042).",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 17–18",
+      "headline": "Detroit Arsenal awards Dzyne $500 million; first order is Dronebusters",
+      "summary": "The Department of War said Dec. 17 that Dzyne Technologies LLC of Fairfax, Virginia, was awarded a $500,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said 76 bids were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 16, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A042). DefenseScoop reported Dec. 18 that Joint Interagency Task Force 401 said the agreement includes an initial $865,716 delivery order for several Dronebuster handheld systems for the Army’s Western Hemisphere Command.",
       "sources": [
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
         }
       ]
     },
     {
-      "id": "leidos-alps-2026-12-15",
+      "id": "epirus-mobile-2026-12-15",
       "subsection": "contracts",
       "date": "2026-12-15",
       "dateLabel": "Dec 15",
-      "headline": "Leidos says it has a $95 million contract for mobile ALPS prototypes",
-      "summary": "Leidos said Dec. 15 that it will develop Army Long Range Persistent Surveillance Mobile prototypes under a contract valued at $95 million, adapting passive sensing to a platform meant to deploy faster. Leidos said ALPS systems have provided 360-degree persistent surveillance of airborne threats since 2018, and that ALPS Mobile is meant to support Army air and missile defense forces. Matt Becker, vice president of Leidos Defense Sensors, said the mobility is meant to give the Army greater tactical agility. The announcement did not name the contracting office, the number of prototypes, or a delivery date.",
+      "headline": "Epirus says the Army added $18 million to move Leonidas onto vehicles",
+      "summary": "Epirus said Dec. 15 that the Army’s Portfolio Acquisition Executive Fires awarded $18 million to develop and deliver mobile configurations of its Leonidas high-power microwave platform. Epirus said the award restructures a 2025 agreement that focused on two fixed-base Leonidas platforms and moves the effort to an undisclosed mix of Leonidas Ground Vehicle configurations and Leonidas Medium units. The company said the mobile systems are meant for swarm and fiber-optic-controlled drone defeat, and that it will support and deliver them through the end of calendar 2027. Epirus did not disclose quantities or host vehicles.",
       "sources": [
         {
-          "name": "Leidos",
-          "url": "https://www.leidos.com/insights/leidos-develop-mobile-long-range-surveillance-system-us-army"
+          "name": "Epirus",
+          "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
         }
       ]
     },
     {
-      "id": "bae-navstrike-2026-12-14",
-      "subsection": "contracts",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Aberdeen awards BAE $21.1 million for Polish NavStrike and M-Code kits",
-      "summary": "The Department of War said Dec. 14 that BAE Systems Information and Electronic Systems Integration Inc. of Cedar Rapids, Iowa, was awarded a $21,144,490 firm-fixed-price contract for NavStrike-M units, Strategic Anti-Jam Beamforming Receiver-M-Code units, and associated integration kits. The department said one bid was solicited and one was received, that work will be performed in Cedar Rapids, and that the estimated completion date is Sept. 14, 2027. Fiscal 2010 Foreign Military Sales funds for Poland, in the amount of $21,144,490, were obligated at award. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity (W91CRB-27-C-A018).",
+      "id": "wainwright-wifi-2026-12-18",
+      "subsection": "network",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Fort Wainwright becomes the first Army post with free Wi-Fi in all permanent barracks",
+      "summary": "The Army said Dec. 18 that U.S. Army Garrison Alaska became the first Army installation to provide no-cost Wi-Fi in all permanent party barracks after completing BaseNet at Fort Wainwright. The Army said each eligible Soldier received an individual account supporting up to 10 personal devices, high-speed connectivity, and U.S.-based customer support at no cost. The project ran through an Intergovernmental Support Agreement with the University of Alaska Fairbanks, which contracted Boldyn Networks to install and maintain the service. Garrison commander Col. John W. Campbell called the milestone a readiness investment for Soldiers in the Arctic.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
-        }
-      ]
-    },
-    {
-      "id": "dfend-cuas-2026-12-11",
-      "subsection": "contracts",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Detroit Arsenal awards D-Fend a $200 million counter-drone contract",
-      "summary": "The Department of War said Dec. 11 that D-Fend Solutions AD Inc. of McLean, Virginia, was awarded a $200,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said 76 bids were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 10, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A037).",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297605/fort_wainwright_first_in_army_to_provide_no_cost_wifi_in_permanent_party_barracks"
         }
       ]
     },
@@ -187,20 +205,6 @@
         {
           "name": "Army.mil",
           "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
-        }
-      ]
-    },
-    {
-      "id": "ku-spectrum-2026-12-11",
-      "subsection": "network",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Adelphi awards Kansas $27.8 million for spectrum sensing and MIMO radar",
-      "summary": "The Department of War said Dec. 11 that the University of Kansas Center for Research Inc. of Lawrence, Kansas, was awarded a $27,832,500 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for fundamental research and development supporting electromagnetic spectrum sensing, direction finding, and multiple-input, multiple-output radar. The department said one bid was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 10, 2031. Army Contracting Command, Adelphi, Maryland, is the contracting activity (W911QX-27-D-A002).",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
         }
       ]
     }

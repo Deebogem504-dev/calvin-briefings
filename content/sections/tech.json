@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 13–18, 2026",
-  "readFirst": "Covers Dec. 13–18. No new quantum, autonomy, advanced-compute, or space item dated Dec. 17–18 was added. Red Hat’s no-cost post-quantum readiness review is on the Partners page. General Atomics’ Reaper restart and the Dec. 15 Commerce rule on quantum gear and backside-power chip tools remain. Air Force Secretary Troy Meink’s remarks on Golden Dome space-based interceptor tests remain on the Department of War page. The compute and space subsections are empty.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: Microsoft said Dec. 18 it is moving its target for transitioning critical products and services to hybrid post-quantum cryptography to the end of 2027. HPE’s Dec. 18 post-quantum note is on the Partners page. General Atomics’ Reaper restart, Epirus’s mobile Leonidas award, and the Dec. 15 Commerce rule on quantum gear remain. No new space-enabled item dated Dec. 18–21 was opened. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -29,30 +29,16 @@
   ],
   "items": [
     {
-      "id": "reaper-restart-2026-12-15",
-      "subsection": "autonomy",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "General Atomics reopens the Reaper line with its own money",
-      "summary": "Breaking Defense reported Dec. 15 that General Atomics Aeronautical Systems is investing its own funds to reopen the MQ-9A Reaper production line in San Diego, which the company said closed last year for lack of demand. Breaking Defense said the company estimates up to $250 million of its own investment and another $350 million in at-risk forecast expenditures to rebuild the supply chain. Spokesperson C. Mark Brinkley said the line is open and is building the existing Block 5, and that a proposed Block 10 and the company’s Wildfire candidate for the Massed Modular Aircraft program are separate efforts. Breaking Defense said military officials have described a Reaper as costing up to $50 million depending on payload, and have set a goal of about $10 million for the Massed Modular Aircraft air vehicle without mission equipment.",
+      "id": "microsoft-pqc-2026-12-18",
+      "subsection": "quantum",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Microsoft moves its post-quantum target for critical products to the end of 2027",
+      "summary": "Microsoft said Dec. 18 that it is accelerating its target to transition critical products and services to hybrid cryptography, combining classical and post-quantum algorithms, from 2029 to the end of 2027. Mark Russinovich, CTO and deputy CISO of Microsoft Azure, said recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind classical cryptography. Microsoft said it joined the Linux Foundation Post-Quantum Cryptography Alliance and will help stand up a cryptographic-agility effort. Microsoft said it will provide an update on its plan and roadmap in late January 2027.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/"
-        }
-      ]
-    },
-    {
-      "id": "china-swarm-2026-12-13",
-      "subsection": "autonomy",
-      "date": "2026-12-13",
-      "dateLabel": "Dec 13",
-      "headline": "Tom's Hardware: a Zhuhai airshow video shows 610 drones intercepting a 400-drone assault",
-      "summary": "Tom's Hardware reported Dec. 13, citing China's Global Times, that a video played at the China Electronics Corporation booth at Airshow China 2026 in Zhuhai showed a simulated assault by 400 drones met by 610 interceptor drones. Tom's Hardware said the video describes three layers: detection, then electronic warfare and direct fire, then interceptors using collisions, capture nets, and directional blasts. Tom's Hardware said the video claims the attacking swarm was reduced from 400 to 100 before the interceptors launched, and that all remaining assault drones were destroyed.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense"
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
         }
       ]
     },
@@ -67,6 +53,34 @@
         {
           "name": "Federal Register",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
+        }
+      ]
+    },
+    {
+      "id": "reaper-restart-2026-12-15",
+      "subsection": "autonomy",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "General Atomics reopens the Reaper line with its own money",
+      "summary": "Breaking Defense reported Dec. 15 that General Atomics Aeronautical Systems is investing its own funds to reopen the MQ-9A Reaper production line in San Diego, which the company said closed last year for lack of demand. Breaking Defense said the company estimates up to $250 million of its own investment and another $350 million in at-risk forecast expenditures to rebuild the supply chain. Spokesperson C. Mark Brinkley said the line is open and is building the existing Block 5, and that a proposed Block 10 and the company’s Wildfire candidate for the Massed Modular Aircraft program are separate efforts. Breaking Defense said military officials have described a Reaper as costing up to $50 million depending on payload, and have set a goal of about $10 million for the Massed Modular Aircraft air vehicle without mission equipment.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/"
+        }
+      ]
+    },
+    {
+      "id": "epirus-mobile-tech-2026-12-15",
+      "subsection": "autonomy",
+      "date": "2026-12-15",
+      "dateLabel": "Dec 15",
+      "headline": "Epirus says a mobile Leonidas award targets swarms and fiber-optic drones",
+      "summary": "Epirus said Dec. 15 that an $18 million Army award will develop and deliver mobile configurations of its Leonidas high-power microwave platform. Epirus said the program will transition from two fixed-base Leonidas platforms to an undisclosed mix of Leonidas Ground Vehicle configurations and Leonidas Medium units. The company said the mobile systems are meant to support concepts of employment for swarm and fiber-optic-controlled drone defeat. Epirus said it will support and deliver the mobile configurations through the end of calendar 2027.",
+      "sources": [
+        {
+          "name": "Epirus",
+          "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
         }
       ]
     }

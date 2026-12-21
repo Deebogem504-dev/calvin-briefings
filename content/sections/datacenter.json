@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 9–18, 2026",
-  "readFirst": "Covers Dec. 9–18. New: SDxCentral reported Dec. 17 that Dell’Oro Group projects about $1.3 billion in scale-across data-center interconnect revenue for 2026, which it tied to power limits on a single site. Cisco’s Dec. 16 post on quantum-safe MDS storage switches is on the Partners page. No new power item dated Dec. 17–18 was opened. The power subsection is empty. The Dec. 14 Solidigm NAND item remains the latest storage note.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: Data Center Dynamics reported Dec. 18 that Anax Power and GRC plan modular immersion-cooled data centers powered by recovered natural-gas pipeline pressure, including sites aimed at military installations. Tom’s Hardware reported Dec. 20 that 130 proposed gas plants for AI data centers could rival Canada’s 2024 emissions. StorageReview reported Dec. 18 that Supermicro announced a 4U server with 160 NVMe SSDs. Cisco’s Dec. 16 quantum-safe MDS post remains on the Partners page. The Army’s Feb. 2 land-lease deadline for power plants and data centers remains. No new Army data-center award dated Dec. 18–21 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -43,20 +43,6 @@
       ]
     },
     {
-      "id": "toronto-dc-ban-2026-12-16",
-      "subsection": "capacity",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "Tom's Hardware: Toronto votes 22-2 for a one-year data-center moratorium",
-      "summary": "Tom’s Hardware reported Dec. 16, citing CBC, that Toronto’s city council voted for a one-year moratorium on data centers so the city can study effects on the electricity grid and water supply, and that the pause could be extended for another year. Tom’s Hardware said the vote was 22-2, that the moratorium targets projects of about 54,000 square feet or more, and that it does not cover projects for public utilities, hospitals, and higher education. Tom’s Hardware said Toronto is the third Canadian city with a temporary ban, after Oakville and Mississauga. Ontario Energy Minister Stephen Lecce and Economic Development Minister Vic Fedeli, in a letter to Mayor Olivia Chow, called the decision short-sighted.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
-        }
-      ]
-    },
-    {
       "id": "army-land-dc-2026-12-07",
       "subsection": "capacity",
       "date": "2026-12-15",
@@ -75,30 +61,58 @@
       ]
     },
     {
-      "id": "texas-phantom-dc-2026-12-12",
+      "id": "toronto-dc-ban-2026-12-16",
       "subsection": "capacity",
-      "date": "2026-12-12",
-      "dateLabel": "Dec 12",
-      "headline": "Tom's Hardware: ERCOT says two-thirds of data-center grid requests have no customer",
-      "summary": "Tom's Hardware reported Dec. 12 that the Electric Reliability Council of Texas found 286 of 429 data centers requesting a grid connection did not yet have a customer, about two-thirds of the applications. Tom's Hardware said ERCOT reclassified 18 of 252 applications in the first batch, including a 400-megawatt project that paused construction because of the change. Tom's Hardware said the finding matches a Wood Mackenzie estimate that two-thirds of the electricity AI data centers have requested will not materialize, and that the gap makes the future load harder to forecast.",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16",
+      "headline": "Tom's Hardware: Toronto votes 22-2 for a one-year data-center moratorium",
+      "summary": "Tom’s Hardware reported Dec. 16, citing CBC, that Toronto’s city council voted for a one-year moratorium on data centers so the city can study effects on the electricity grid and water supply, and that the pause could be extended for another year. Tom’s Hardware said the vote was 22-2, that the moratorium targets projects of about 54,000 square feet or more, and that it does not cover projects for public utilities, hospitals, and higher education. Tom’s Hardware said Toronto is the third Canadian city with a temporary ban, after Oakville and Mississauga. Ontario Energy Minister Stephen Lecce and Economic Development Minister Vic Fedeli, in a letter to Mayor Olivia Chow, called the decision short-sighted.",
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
         }
       ]
     },
     {
-      "id": "colossus3-zoning-2026-12-10",
-      "subsection": "capacity",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 9–10",
-      "headline": "Tom's Hardware: Cochise County votes 7-2 for a six-gigawatt SpaceX data center",
-      "summary": "Tom's Hardware reported Dec. 10, citing Bloomberg, that Cochise County's Planning and Zoning Commission voted 7-2 on Dec. 9 to give SpaceX provisional zoning approval for a six-gigawatt Colossus 3 data center that Tom's Hardware described as a $50 billion project. Tom's Hardware said SpaceX executive Riley Trettel, the company's lead for energy and data center development, promised to invest $3.6 billion in local substations, transmission lines, and battery storage. Tom's Hardware said residents objected for several hours over water, power, and wildlife, including sandhill cranes. Tom's Hardware said the site's power demand is almost equal to the average draw of Arkansas, Massachusetts, or Mississippi, which it put at 5.5 to 5.7 gigawatts each.",
+      "id": "anax-grc-2026-12-18",
+      "subsection": "power",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Anax and GRC plan immersion-cooled data centers on recovered pipeline pressure",
+      "summary": "Data Center Dynamics reported Dec. 18 that Anax Power and Green Revolution Cooling will deploy a minimum of three 2-megawatt immersion-cooled modular data centers at natural-gas pipeline sites in the United States and Canada in 2027 and 2028. DCD said the projects pair GRC’s single-phase immersion cooling with Anax turboexpanders that generate electricity from the pressure drop at regulation stations without combusting the gas. DCD said the companies claim the design will eliminate water use for cooling and will target sovereign AI deployments, including government agencies, military installations, and critical-infrastructure operators. The companies did not disclose locations or financial terms.",
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/"
+        }
+      ]
+    },
+    {
+      "id": "gas-plants-dc-2026-12-20",
+      "subsection": "power",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20",
+      "headline": "Tom’s Hardware: 130 planned data-center gas plants could rival Canada’s 2024 emissions",
+      "summary": "Tom’s Hardware reported Dec. 20, citing Grist, that 130 gas-fired projects proposed for data centers could generate 191 gigawatts, according to the Environmental Integrity Project. Tom’s Hardware said that count is up from 74 proposed plants in April 2026, or as many as 56 new plants in eight months. Tom’s Hardware said the emissions estimate assumes every project is built and runs at 100 percent, and that BloombergNEF’s projection is roughly half because not all plants will be built or run at full capacity. Tom’s Hardware said developers are turning to on-site gas because grid connections are delayed.",
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+        }
+      ]
+    },
+    {
+      "id": "supermicro-petascale-2026-12-18",
+      "subsection": "storage",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "StorageReview: Supermicro’s 4U flash server holds 160 NVMe SSDs",
+      "summary": "StorageReview reported Dec. 18 that Supermicro announced the ASG-4116S-NU160R, a 4U all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers. StorageReview said Supermicro rates the system for up to 20PB of raw capacity with 122TB drives and a maximum of 3,200 watts. StorageReview said each bay is a PCIe 4.0 x1 connection, so the network side sets the throughput ceiling, and that Supermicro lists object storage, backup, and data lakes among the uses. StorageReview said Supermicro has not published pricing or a ship date.",
+      "sources": [
+        {
+          "name": "StorageReview",
+          "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r"
         }
       ]
     },
@@ -113,20 +127,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds"
-        }
-      ]
-    },
-    {
-      "id": "nand-spot-2026-12-09",
-      "subsection": "storage",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "Tom's Hardware: TLC NAND spot prices fell 20.46 percent in a week",
-      "summary": "Tom's Hardware reported Dec. 9, citing TrendForce, that spot prices for 512Gb TLC NAND wafers fell 20.46 percent in the past week after peaking around $22. Tom's Hardware said TrendForce described inventory as excessively high and said distributors are selling stock to raise cash, and that TrendForce does not expect the NAND spot-price drop to stabilize soon. Tom's Hardware said retail SSD prices have not corrected yet. It also said TrendForce showed DDR5 16Gb spot prices down 4.2 percent this week, which TrendForce tied to year-end inventory checks rather than the sharper NAND sell-off.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
         }
       ]
     }

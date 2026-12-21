@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 8–18, 2026",
-  "readFirst": "Covers Dec. 8–18. New: CISA added three exploited vulnerabilities on Dec. 17, due Dec. 20, in Barracuda Email Security Gateway, Ping Identity PingAM, and Drupal Core. The Dec. 16 batch of 22 remains because eighteen of those flaws, including Cisco and F5, are due Dec. 19. DVIDS reported the Army National Guard won the SANS Services Cup held Dec. 16–17. No Dec. 18 KEV alert was posted. No new Army network incident was opened.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: CISA added 10 exploited vulnerabilities on Dec. 18, eight in Mitel MiCollab or MiVoice due today and two in Acronis Backup due Jan. 1. CISA’s alerts page showed no KEV addition on Dec. 19, 20, or 21. Ars Technica reported Dec. 18 that the State Department took some systems offline after a potential security incident. Federal News Network reported Dec. 18 that the Justice Department charged five people in an alleged scheme to sell security clearances. Red Hat’s Dec. 20 OpenShift Logging Operator advisory is on the Partners page. No new Army network incident was opened. The Dec. 16 and Dec. 17 KEV batches are off this page because those federal due dates have passed.",
   "subsections": [
     {
       "id": "kev",
@@ -25,16 +25,16 @@
   ],
   "items": [
     {
-      "id": "kev-three-2026-12-17",
+      "id": "kev-mitel-2026-12-18",
       "subsection": "kev",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "CISA adds Barracuda, PingAM, and Drupal flaws, all due Dec. 20",
-      "summary": "CISA said Dec. 17 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog, based on evidence of active exploitation. The catalog sets Dec. 20 as the due date for all three and lists ransomware use as unknown. It says CVE-2026-151754 could let an unauthenticated remote attacker with access to the Barracuda Email Security Gateway web interface run operating-system commands, with root-level access possible. It says CVE-2026-133146 could let an attacker register a reserved username on default, unhardened self-hosted PingAM and gain temporary elevated access, and CVE-2026-154269 could let an unauthenticated attacker read restricted Drupal Core JSON:API data.",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "CISA adds 10 exploited flaws in Mitel and Acronis; Mitel is due Dec. 21",
+      "summary": "CISA said Dec. 18 that it added 10 vulnerabilities to the Known Exploited Vulnerabilities catalog, based on evidence of active exploitation. The catalog sets Dec. 21 as the due date for eight Mitel MiCollab or MiVoice flaws and Jan. 1, 2027, for two Acronis Backup plugin flaws, and lists ransomware use as unknown. The catalog says CVE-2026-146888 could let an unauthenticated remote attacker execute arbitrary commands on Mitel MiCollab, and CVE-2026-146868 could let an authenticated attacker upload a dangerous file on MiCollab and MiVoice. It says the Acronis Backup plugin for cPanel and WHM contains an improper-authorization flaw, CVE-2026-152070, and an OS command-injection flaw, CVE-2026-152079, both allowing local privilege escalation.",
       "sources": [
         {
           "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
         },
         {
           "name": "CISA KEV catalog",
@@ -43,20 +43,30 @@
       ]
     },
     {
-      "id": "kev-batch-2026-12-16",
-      "subsection": "kev",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "CISA adds 22 exploited flaws, with Cisco, F5, and FortiWeb due Dec. 19",
-      "summary": "CISA said Dec. 16 that it added 22 vulnerabilities to the Known Exploited Vulnerabilities catalog, version 2026.12.16, based on evidence of active exploitation. The catalog sets Dec. 19 as the due date for 18 of them and Dec. 30 for four: Google Chromium CVE-2024-3157, Grafana CVE-2025-4123, Adobe Experience Manager CVE-2025-54249, and Liferay CVE-2024-25608. Among the Dec. 19 entries, CISA says CVE-2026-131524 could let an unauthenticated remote attacker execute code on Cisco Secure Firewall ASA and Threat Defense, CVE-2026-142383 could let an unauthenticated attacker run FortiWeb requests as an administrator, and CVE-2026-41225 could let a highly privileged authenticated F5 BIG-IP user run commands through iControl REST. CISA also lists two Veeam Service Provider Console flaws and Windows HTTP.sys CVE-2026-145705, and it lists ransomware use as unknown for the additions.",
+      "id": "state-offline-2026-12-18",
+      "subsection": "incidents",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "State Department takes some systems offline after a potential security incident",
+      "summary": "Ars Technica reported Dec. 18, citing an internal memo obtained by Reuters, that the State Department took some of its systems offline after an undisclosed potential security incident. Ars said the department’s Cyber Incident Response Team investigation is ongoing, and that affected systems are expected to stay offline during investigation and remediation. A State Department spokesperson told ABC News the department was aggressive in patching after the NemesIIS disclosure. Ars said the department has not confirmed whether the incident is related to NemesIIS or whether any intrusion occurred.",
       "sources": [
         {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-        },
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        }
+      ]
+    },
+    {
+      "id": "clearance-sales-2026-12-18",
+      "subsection": "incidents",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Justice Department charges five in an alleged scheme to sell security clearances",
+      "summary": "Federal News Network reported Dec. 18, citing the Associated Press, that the Justice Department alleged two Navy employees led a scheme selling high-level security clearances to more than 1,000 people. The story said five people were arrested Thursday, including two security specialists at Naval Facilities Engineering Systems Command and three government contractors. Prosecutors said hundreds of buyers used fraudulently obtained clearances for jobs in Treasury, Interior, the Federal Reserve, FDA, Social Security, defense agencies, and the Justice Department. The story said about 240 people were actively using those clearances in government roles as of Thursday.",
+      "sources": [
         {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/intelligence-community/2026/12/justice-department-charges-5-in-massive-breach-of-security-clearance-system/"
         }
       ]
     },
@@ -75,20 +85,6 @@
       ]
     },
     {
-      "id": "shifts-breach-2026-12-08",
-      "subsection": "incidents",
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "headline": "State Department says it patched a breach of the unclassified SHIFTS payment system",
-      "summary": "Federal News Network reported Dec. 8 that a State Department official confirmed a breach of the Secure HTTP Internet File Transfer System, or SHIFTS, which processes payments to foreign companies that provide services to overseas personnel. The official said State identified the breach quickly, patched the vulnerability, and is using a workaround so processing can continue. The department did not describe the vulnerability, say whether sensitive data was affected, or name who was responsible. Federal News Network said NBC News reported the breach happened two weeks ago, and that a notice about disrupted FinCEN systems was still posted on the Bank Secrecy Act e-filing site as of Dec. 8.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/"
-        }
-      ]
-    },
-    {
       "id": "sans-cup-2026-12-17",
       "subsection": "trends",
       "date": "2026-12-17",
@@ -99,48 +95,6 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion"
-        }
-      ]
-    },
-    {
-      "id": "trump-cyber-memo-2026-12-11",
-      "subsection": "trends",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Trump gives agencies 90 days to inventory and assess internet-facing systems",
-      "summary": "Federal News Network reported Dec. 11 that a national security memo released Friday evening directs agencies to keep an inventory of internet-facing information-technology and operational-technology systems and, within 90 days, assess them, set remediation timelines, and remove internet exposure where it is not operationally necessary. The memo also directs a roadmap to remove or replace end-of-life systems within one year, tells agencies to use artificial intelligence in cyber defense where possible, and gives CISA 90 days to plan zero-trust replacements for systems that cannot be patched. Nicholas Leiserson, president of the Center for Advancing Cybersecurity at the Institute for Security and Technology, told Federal News Network the memo is directionally correct and wholly insufficient because it identifies no funding and cyber staff are already thin.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
-        }
-      ]
-    },
-    {
-      "id": "davies-committee-2026-12-11",
-      "subsection": "trends",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Senate panel advances Davies and LoSapio on party-line 7-5 votes",
-      "summary": "CyberScoop reported Dec. 11 that the Senate Homeland Security and Governmental Affairs Committee approved Kirsten Davies to be national cyber director and Michael LoSapio to be director of the Cybersecurity and Infrastructure Security Agency, each by a 7-5 party-line vote at a meeting called by Chairman Rand Paul. CyberScoop said LoSapio, whose background includes work at Palantir, already had holds from Sens. Thom Tillis and Ron Wyden that threaten to block a floor vote. CyberScoop said CISA has lacked a Senate-confirmed director since January 2025.",
-      "sources": [
-        {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/"
-        }
-      ]
-    },
-    {
-      "id": "cmmc-lawsuit-2026-12-09",
-      "subsection": "trends",
-      "date": "2026-12-09",
-      "dateLabel": "Dec 9",
-      "headline": "A CMMC assessor sues to stop the Pentagon's pause on third-party audits",
-      "summary": "Federal News Network reported Dec. 9 that Cybersec Investments, a CMMC Third Party Assessment Organization, sued the Defense Department in the U.S. District Court for the Eastern District of Virginia over the suspension of CMMC phase-two third-party assessments. The complaint alleges the suspension violates the Administrative Procedure Act and asks the court to prohibit the department from continuing to enforce it. Managing partner Fernando Machado said the firm is not seeking monetary damages and wants the program restored, and that the complaint puts lost revenue at $726,000 from 15 cancelled assessments. Federal News Network said DoD CIO Kirsten Davies directed the suspension in July for a review that was supposed to last 60 days, that the phase-two requirements had been set to take effect Nov. 10, and that the department declined to comment.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cyber-assessment-firm-sues-dod-over-cmmc-pause/"
         }
       ]
     }

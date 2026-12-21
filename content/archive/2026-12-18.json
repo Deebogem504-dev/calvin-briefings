@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-18",
+  "title": "December 18, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 17",
+      "headline": "AP: LaNeve’s Army chief nomination was pulled from the Senate list",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 16",
+      "headline": "House still short on the defense bill, 205-216",
+      "sources": [
+        {
+          "name": "Office of the Clerk",
+          "url": "https://clerk.house.gov/Votes/2026366"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 17",
+      "headline": "CISA adds Barracuda, PingAM, and Drupal flaws, due Dec. 20",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 17",
+      "headline": "Senators look at raising NIST’s frontier-model testing budget",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 17",
+      "headline": "Hegseth tells industry to expect a longer demand signal",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 16–18",
+      "headline": "Red Hat offers a no-cost post-quantum readiness review",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat"
+        },
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/resources/navigate-quantum-safe-cryptography-overview"
+        }
+      ]
+    }
+  ]
+}

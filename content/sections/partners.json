@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-18",
-  "covers": "Dec 10–18, 2026",
-  "readFirst": "Covers Dec. 10–18. New: Red Hat’s Friday Five on Dec. 18 said it launched a no-cost post-quantum cryptography readiness review. A Dec. 16 Red Hat overview says the review produces a baseline inventory and a migration plan, and that current Red Hat Enterprise Linux, OpenShift, and Ansible releases include post-quantum features that vary by product and version. Tom’s Hardware reported Dec. 17 that Commerce Secretary Howard Lutnick told senators smuggled Nvidia chips likely went through a packager such as Dell or Supermicro. CISA’s Dec. 16 Cisco and F5 flaws remain due Dec. 19, and the vCenter flaw is due Dec. 18. Intel had no new item. No new HPE, NetApp, Microsoft, Palo Alto Networks, AWS, or Google Cloud announcement dated Dec. 17–18 was opened. No newly reported Army or Department of War enterprise software agreement was found. The Dec. 15 Aberdeen Red Hat consulting justification still did not load on SAM.gov.",
+  "compiled": "2026-12-21",
+  "covers": "Dec 14–21, 2026",
+  "readFirst": "Covers Dec. 14–21. New: Red Hat is one of three companies on the Army’s $820 million virtualization IDIQ, which is on the Army page. Microsoft moved its post-quantum target to the end of 2027, HPE urged organizations to inventory cryptography now, Dell said NASA is testing a medical assistant on Dell Pro Precision hardware, and Palo Alto Networks said it intends to acquire Clutch Security. Tom’s Hardware reported Dec. 20 that Commerce added three Japanese AI firms to the Entity List. Red Hat published a Dec. 20 advisory for OpenShift Logging Operator flaws. Cisco, NetApp, AWS, and Google Cloud had no new qualifying product announcement dated Dec. 18–21. F5, Intel, and VMware were quiet; the earlier Cisco, F5, and vCenter KEV items aged out or passed their due dates. No newly reported Army or Department of War enterprise software agreement beyond the Dec. 18 Army awards was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,24 +57,6 @@
   ],
   "items": [
     {
-      "id": "cisco-asa-kev-2026-12-16",
-      "subsection": "cisco",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "CISA lists an exploited Cisco firewall flaw that can run remote code",
-      "summary": "CISA said Dec. 16 that it added CVE-2026-131524 to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 19. The catalog says Cisco Secure Firewall ASA Software and Secure Firewall Threat Defense Software contain a heap-based buffer overflow that could allow an unauthenticated remote attacker to execute arbitrary code on an affected device. CISA lists known ransomware use as unknown.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
       "id": "cisco-mds-pqc-2026-12-16",
       "subsection": "cisco",
       "date": "2026-12-16",
@@ -89,30 +71,44 @@
       ]
     },
     {
-      "id": "dell-vera-2026-12-11",
+      "id": "dell-nasa-cmo-2026-12-18",
       "subsection": "dell",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11",
-      "headline": "Dell adds Nvidia Vera CPUs in a liquid-cooled node and an air-cooled 2U server",
-      "summary": "Dell said Dec. 11 that it is bringing the Nvidia Vera CPU into two platforms: the liquid-cooled PowerEdge M9822, with two independent two-socket nodes in one chassis for rack-scale deployments, and the air-cooled Dell Server 8822, a 2U server on the Nvidia MGX design for standard 19-inch racks. Dell said each platform pairs two 88-core Vera CPUs, and that the Dell AI Factory with Nvidia is now used by more than 6,500 organizations. Dell said the Server 8822 is available now and the PowerEdge M9822 is expected in early 2027.",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Dell says NASA is testing a medical assistant on Dell Pro Precision hardware",
+      "summary": "Dell said Dec. 18 that NASA is testing a Crew Medical Officer Digital Assistant, a multimodal clinical decision-support prototype, on Dell Pro Precision mobile workstations and the Dell Pro Precision with GB10. Dell said the tests are limited to simulated environments on Earth and are meant to evaluate how crews could reach medical information when communication with Earth is delayed or unavailable. Dell said the same approach could later inform healthcare in rural communities, disaster zones, and military environments. Dell said Dell Pro Precision 16 laptops provide the local computing environment for the current tests.",
       "sources": [
         {
           "name": "Dell",
-          "url": "https://www.dell.com/en-us/infohub/articles/introducing-dell-poweredge-servers-with-nvidia-vera-cpus-for-agentic-ai-poweredge-m9822-and-poweredge-r8822"
+          "url": "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge"
         }
       ]
     },
     {
-      "id": "prisma-access-7-2026-12-10",
-      "subsection": "paloalto",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Palo Alto Networks makes Prisma Access 7.0 generally available",
-      "summary": "Palo Alto Networks said Dec. 10 that Prisma Access 7.0 is generally available. The company said a new Advanced Threat Prevention Plus subscription, Frontier Virtual Patching, is meant to deliver inline protections for unknown flaws before a CVE is published. It said the release expands post-quantum cryptography across service-connection and remote-network IPsec tunnels managed in Strata Cloud Manager, with GlobalProtect mobile-user support to follow. It also said Secure Agentless Access has achieved FedRAMP Moderate authorization.",
+      "id": "hpe-pqc-2026-12-18",
+      "subsection": "hpe",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "HPE says organizations should inventory cryptography and start the PQC move now",
+      "summary": "HPE said Dec. 18 that organizations should inventory the cryptography they rely on and begin moving to approved post-quantum algorithms, rather than wait for a cryptographically relevant quantum computer or for AI to find weaknesses in current algorithms. HPE Deputy CTO Andrew Wheeler said NIST has finalized FIPS 203, 204, and 205, and that U.S. Executive Order 14412 sets federal migration milestones that include initial pilots by the end of 2027. HPE said it is delivering post-quantum capabilities starting at the silicon level, including iLO, and extending them to Alletra Fibre Channel storage and Juniper SRX firewalls. HPE said its cybersecurity service offers a standalone PQC readiness report and roadmap.",
       "sources": [
         {
-          "name": "Palo Alto Networks",
-          "url": "https://www.paloaltonetworks.com/blog/sase/announcing-prisma-access-7-0-quantum-safe-security-preemptive-zero-day-defense-and-hyper-scale-performance/"
+          "name": "HPE",
+          "url": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-time-to-implement-post-quantum-cryptography-is-now.html"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-entity-list-2026-12-20",
+      "subsection": "nvidia",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20",
+      "headline": "Tom’s Hardware: Commerce adds three Japanese AI firms to the Entity List",
+      "summary": "Tom’s Hardware reported Dec. 20 that the Commerce Department added Tokyo-based Ubitus, Visual Technology, and NHP Solution to its Entity List, as part of a batch of 47 entities. Tom’s Hardware said the agency alleged the companies were involved in AI chip diversion and did not disclose which transactions or destinations were involved. Tom’s Hardware said Ubitus received an Nvidia investment in 2024 and a Japanese government grant to build a data center using Nvidia chips. Tom’s Hardware said the listing makes it difficult for the firms to acquire controlled technologies such as Nvidia B300 chips.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
         }
       ]
     },
@@ -145,44 +141,44 @@
       ]
     },
     {
-      "id": "nvidia-export-fines-2026-12-10",
-      "subsection": "nvidia",
-      "date": "2026-12-10",
-      "dateLabel": "Dec 10",
-      "headline": "Tom's Hardware: Nvidia says Taiwan-delivery fines are reasonably possible and could be material",
-      "summary": "Tom's Hardware reported Dec. 10 that Nvidia's latest Form 10-Q says the company is still reviewing certain Taiwan deliveries of controlled products involving one customer. Tom's Hardware quoted the filing as saying that if those deliveries violated U.S. export rules, Nvidia will self-report and could face fines and penalties, and that potential fines are reasonably possible and could be material. The filing, as quoted, says Nvidia cannot estimate a possible loss or range of loss because the matter is early. Tom's Hardware said the filing does not name the customer.",
+      "id": "microsoft-pqc-partner-2026-12-18",
+      "subsection": "microsoft",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18",
+      "headline": "Microsoft says critical products should reach hybrid post-quantum crypto by 2027",
+      "summary": "Microsoft said Dec. 18 that it is accelerating the target to transition critical products and services to hybrid cryptography to the end of 2027. Microsoft said it will introduce new secure-cryptography and PQC readiness initiatives in Microsoft Security Exposure Management and Microsoft Perception in early 2027, to inventory certificates, algorithms, libraries, and dependencies. Microsoft said it joined the Post-Quantum Cryptography Alliance and recently joined Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI, and Oracle in a joint statement supporting faster post-quantum adoption. Microsoft said a roadmap update is planned for late January 2027.",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
         }
       ]
     },
     {
-      "id": "redhat-repmus-2026-12-14",
-      "subsection": "other",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Red Hat says edge software updated uncrewed systems during REPMUS",
-      "summary": "Red Hat said in a Dec. 14 post that it and IBM took part in NATO’s REPMUS exercise in Portugal in September 2026, with more than 5,000 people, and used Red Hat Edge Manager and Red Hat Device Edge to manage uncrewed systems as one fleet. Red Hat said an object-identification application was written on site from a high-level description and deployed to an uncrewed surface vessel in minutes, using IBM Bob, Red Hat Device Edge, and Red Hat Edge Manager. Red Hat said an operator updated an NVIDIA Jetson operating system remotely, with an automatic rollback if the update failed, and swapped applications on a vessel that was underway. Red Hat said the same team took part in Exercise Heimdall 2026 in Norway in February.",
+      "id": "palo-clutch-2026-12-17",
+      "subsection": "paloalto",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17",
+      "headline": "Palo Alto Networks says it intends to acquire Clutch Security for AI-agent identity",
+      "summary": "Palo Alto Networks said Dec. 17 that it intends to acquire Clutch Security, which discovers AI agents and maps the non-human, agentic, and human identities those agents use. Palo Alto Networks said Clutch will be natively integrated into Prisma AIRS after closing, to provide continuous discovery, identity-centric risk assessment, and remediation. Chief Product and Technology Officer Lee Klarich said most enterprises lack visibility into where AI agents are running or which identities they use. The company said the transaction is expected to close in its fiscal third quarter of 2027, subject to customary conditions, and it did not disclose a price.",
       "sources": [
         {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/innovating-speed-relevance"
+          "name": "Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
         }
       ]
     },
     {
-      "id": "redhat-frankfurt-2026-12-14",
+      "id": "redhat-logging-2026-12-20",
       "subsection": "other",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Red Hat OpenShift hosts a shared health platform for authorities in Hesse",
-      "summary": "Red Hat said Dec. 14 that the Public Health Authority Frankfurt am Main is using Red Hat OpenShift, managed by VSHN on Exoscale, as the platform for GA-Lotse, a cloud-native system for public health authorities in the German state of Hesse. Red Hat said the platform launched three months after the contract was awarded, gives each municipality its own instance, and separates medical records from personal identifiers. Red Hat said a preschool health application on the platform manages more than 7,000 health checks and 45,000 dental screenings a year. Red Hat said the authority is the first public health authority in Germany to publish a platform’s source code to public repositories, including opencode.de.",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20",
+      "headline": "Red Hat tells OpenShift admins to patch Logging Operator privilege flaws",
+      "summary": "Red Hat said in a knowledge-base article updated Dec. 20 that CVE-2026-133354 and CVE-2026-154329 affect OpenShift clusters that use the Red Hat OpenShift Logging Operator. Red Hat said the issues apply to OpenShift Container Platform 4.17 or later, and that fixed Logging Operator releases are 6.0.19, 6.2.16, 6.6.4, and 6.7.2. Red Hat said that on affected versions a project administrator or editor who creates a ClusterLogForwarder can cause the operator to grant cluster-wide read access to pods, namespaces, and nodes. Red Hat said administrators should restrict who can create or change those forwarders and can use a ValidatingAdmissionPolicy until they install the fix.",
       "sources": [
         {
           "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/public-health-authority-frankfurt-am-main-establishes-sovereign-cloud-native-blueprint-public-administration-red-hat-and-vshn"
+          "url": "https://access.redhat.com/kb/7151216"
         }
       ]
     },
@@ -205,42 +201,16 @@
       ]
     },
     {
-      "id": "f5-bigip-kev-2026-12-16",
-      "subsection": "quiet",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "CISA lists an exploited F5 BIG-IP flaw that can run commands",
-      "summary": "CISA said Dec. 16 that it added CVE-2026-41225, an F5 BIG-IP flaw in iControl REST, to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 19. The catalog says a highly privileged, authenticated attacker with at least the Manager role could create configuration objects that run arbitrary commands. CISA lists known ransomware use as unknown.",
+      "id": "redhat-repmus-2026-12-14",
+      "subsection": "other",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14",
+      "headline": "Red Hat says edge software updated uncrewed systems during REPMUS",
+      "summary": "Red Hat said in a Dec. 14 post that it and IBM took part in NATO’s REPMUS exercise in Portugal in September 2026, with more than 5,000 people, and used Red Hat Edge Manager and Red Hat Device Edge to manage uncrewed systems as one fleet. Red Hat said an object-identification application was written on site from a high-level description and deployed to an uncrewed surface vessel in minutes, using IBM Bob, Red Hat Device Edge, and Red Hat Edge Manager. Red Hat said an operator updated an NVIDIA Jetson operating system remotely, with an automatic rollback if the update failed, and swapped applications on a vessel that was underway. Red Hat said the same team took part in Exercise Heimdall 2026 in Norway in February.",
       "sources": [
         {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
-      "id": "vcenter-kev-2026-12-15",
-      "subsection": "quiet",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "CISA lists an exploited vCenter authentication bypass, due Dec. 18",
-      "summary": "CISA said Dec. 15 that it added CVE-2026-123903, an improper-authentication flaw in Broadcom VMware vCenter Server, to the Known Exploited Vulnerabilities catalog, with a due date of Dec. 18. The catalog says an unauthenticated attacker with network access to VMware Directory Service can bypass authentication and perform privileged directory operations, including creating an administrator account. Broadcom’s VMSA-2026-0011 rates the issue critical, with a maximum CVSS score of 9.8, and lists fixed vCenter versions 9.1.2, 9.0.2.0300, and 8.0 U3m, with no workaround. The Register reported that Hive Pro described exploitation of an unpatched internet-facing vCenter appliance in Japan.",
-      "sources": [
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        },
-        {
-          "name": "Broadcom",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/securityadvisories/0/39626"
-        },
-        {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/innovating-speed-relevance"
         }
       ]
     }
