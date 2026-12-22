@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: WWT published a Dec. 17 post on upgrading NX-OS at scale with Cisco Nexus Dashboard Software Image Management. No WWT press release or blog post dated Dec. 18–21 was opened. The Dec. 16 NVIDIA GTC Washington post and the Dec. 15 Crogl Project Griffin note remain. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: WWT published a Dec. 20 post on NSPM-19, the White House memo that gives federal civilian agencies dated cyber inventory and assessment deadlines. The post says the memo excludes the military departments and national security systems, which it says are governed by NSPM-12. No WWT press release dated Dec. 21–22 was opened. The Dec. 17 NX-OS post, the Dec. 16 GTC Washington post, and the Dec. 15 Crogl Project Griffin note remain. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-nspm19-2026-12-20",
+      "subsection": "content",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20",
+      "headline": "WWT explains NSPM-19 deadlines for federal civilian cyber inventories",
+      "summary": "WWT published a Dec. 20 post on National Security Presidential Memorandum 19, which it said the White House issued Dec. 11. WWT said the memo requires each federal civilian agency to name an Action Officer by Dec. 26, produce a dynamically maintained inventory of internet-facing IT and operational technology by Jan. 10, and complete a risk-prioritized assessment within 90 days. WWT said the memo binds federal civilian agencies and expressly excludes the military departments and actions involving national security systems, which it said are governed by NSPM-12. WWT said the memo sets no mandatory requirements for private operators and appropriates no new money.",
+      "sources": [
+        {
+          "name": "WWT",
+          "url": "https://www.wwt.com/blog/nspm-19-what-the-new-federal-cyber-clock-means-inside-government-and-beyond"
+        }
+      ]
+    },
     {
       "id": "wwt-nxos-swim-2026-12-17",
       "subsection": "content",
@@ -67,20 +81,6 @@
         {
           "name": "GlobeNewswire",
           "url": "https://www.globenewswire.com/news-release/2026/12/15/3421616/0/en/crogl-expands-u-s-military-cyber-defense-work-through-army-s-project-griffin.html"
-        }
-      ]
-    },
-    {
-      "id": "wwt-armor-2026-12-14",
-      "subsection": "content",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "WWT says model weights and agent memory need their own recovery plan",
-      "summary": "WWT published a Dec. 14 post arguing that model weights, training lineage, retrieval stores, and agent memory often sit outside traditional backup policies. WWT said its ARMOR framework treats restore-only assets, including fine-tuned weights and agent memory, as needing immutable copies, and rebuildable assets, including retrieval stores, as needing the recipe preserved as well. WWT said poisoning can persist through backup cycles without looking like ransomware, and it cited OWASP guidance that data version control should allow a rollback when poisoning is detected. WWT said a restored model should be tested against preserved evaluation sets before it returns to production.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/ai-infrastructure-is-a-new-data-protection-problem-and-most-organizations-havent-noticed"
         }
       ]
     }

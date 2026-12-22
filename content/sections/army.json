@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: the Department of War said Dec. 18 that BrainGu, Nutanix, and Red Hat will compete for orders on an $820 million Army virtualization contract for enterprise hosting, and that Google Public Sector received a $395.93 million modification that brings a cloud order to a $442.7 million face value. Acting CIO Gabe Chiulli told MeriTalk the Army wants Social Security numbers out of Army systems in 2027. Fort Wainwright finished no-cost barracks Wi-Fi on Dec. 18. No new NETCOM release dated Dec. 18–21 was opened. No newly reported Army enterprise software license beyond those two Dec. 18 awards was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Dec. 15 Aberdeen Red Hat consulting justification still did not load as a primary SAM.gov notice. The week-ahead subsection is empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: the Army said Dec. 21 that Australia placed the first partner-nation order through the UAS and Counter-UAS Marketplace, and that the Marketplace has processed about $800 million since March. DEVCOM Army Research Laboratory hosted its first science and technology symposium at Aberdeen Proving Ground. Stars and Stripes reported Dec. 21 that the Army aims to expand a drone lending closet at Balli Airfield in Vilseck. Breaking Defense reported Dec. 21 that the Senate confirmed other Pentagon nominees over the weekend and left Gen. Christopher LaNeve’s Army chief nomination out of the package. The Dec. 18 virtualization and Google cloud awards remain. No new NETCOM release dated Dec. 21–22 was opened. No newly reported Army enterprise software license dated Dec. 21–22 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -35,11 +35,15 @@
     {
       "id": "laneve-pulled-2026-12-17",
       "subsection": "leadership",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "AP says LaNeve’s Army chief nomination was pulled from the Senate list",
-      "summary": "Federal News Network reported Dec. 17, citing the Associated Press, that two people familiar with the matter said President Donald Trump’s nominations of Gen. Christopher LaNeve for Army chief of staff and Lt. Gen. Patrick Frank to lead U.S. Northern Command are unlikely to pass before Republicans cede Senate control. The story said LaNeve’s nomination was pulled this week from a list before the Senate Armed Services Committee, and that Frank lacks the votes on the committee to proceed. Chief Pentagon spokesman Sean Parnell said Thursday that the department will keep working with Congress, including on LaNeve for Army chief of staff, and he referred to an eventual nominee for secretary of the Army. The story said confirmation of acting Navy Secretary Hung Cao is also far from guaranteed because he needs a waiver from both chambers.",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 17–21",
+      "headline": "Senate confirms other defense nominees and leaves LaNeve’s Army chief bid out",
+      "summary": "Breaking Defense reported Dec. 21 that the Senate approved a package of Pentagon nominations Sunday on a 50-47 vote, including Lt. Gen. David Miller for U.S. Space Command, Adm. John Skillman as vice chief of naval operations, and Daniel Zimmerman as the first assistant secretary of defense for international armaments cooperation. Breaking Defense said three defense nominations were omitted: Gen. Christopher LaNeve for Army chief of staff, Lt. Gen. Patrick Frank for U.S. Northern Command, and acting Navy Secretary Hung Cao. Federal News Network reported Dec. 17, citing the Associated Press, that LaNeve’s nomination had been pulled from a Senate Armed Services Committee list and that the nominations were unlikely to pass before Republicans cede Senate control. Breaking Defense said it is unclear whether any of the three will get another chance under the incoming Congress.",
       "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
+        },
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/defense-news/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/"
@@ -57,6 +61,20 @@
         {
           "name": "MeriTalk",
           "url": "https://www.meritalk.com/articles/army-acting-cio-eyes-ssn-removal-it-consolidation-agentic-ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "arl-symposium-apg-2026-12-21",
+      "subsection": "modernization",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Army Research Laboratory holds its first science symposium at Aberdeen",
+      "summary": "The Army said Dec. 21 that DEVCOM Army Research Laboratory hosted its first ARL Science and Technology Symposium at Aberdeen Proving Ground. The Army said more than 300 ARL researchers, business professionals, and security experts attended, and that more than 100 ARL teammates presented research ranging from autonomous systems to biomaterials and wearable sensors. Acting Director Kimberly Ploskonka said the event is meant to deepen understanding of the future operating environment. The Army said 28 teams took part in an Autonomous Sustainment Tabletop Exercise, and that 10 teams reached the finals.",
+      "sources": [
+        {
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297625/inaugural_arl_science_and_technology_symposium_fosters_collaboration_strategic_vision_critical_to_army_readiness"
         }
       ]
     },
@@ -89,30 +107,16 @@
       ]
     },
     {
-      "id": "ingraham-ctt-2026-12-17",
-      "subsection": "modernization",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Ingraham says the common tactical truck was not awarded under the stopgap",
-      "summary": "Defense One reported Dec. 17 that Brent Ingraham, the Army’s acquisition executive, said 155mm shell production is now healthy at current funding levels, and that the earlier benchmark of 100,000 rounds a month is irrelevant. He said the Army needs enough shells to fight the way it needs to fight, and should not raise production without the funding or the need to sustain it. Ingraham said the common tactical truck, down-selected earlier this year after a commercial solutions opening, was a new start the Army would have awarded around Oct. 1 if it had a budget and a defense authorization. He said that project is not awarded, and that it will be awarded once a budget allows a new start.",
+      "id": "australia-uas-marketplace-2026-12-21",
+      "subsection": "contracts",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Army says Australia placed the first partner order on its drone marketplace",
+      "summary": "The Army said Dec. 21 that its Unmanned Aircraft Systems and Counter-UAS Marketplace received its first order from a partner nation, and that the Army Security Assistance Enterprise is preparing Australia’s Letter of Offer and Acceptance. Assistant Secretary of the Army for Acquisition, Logistics and Technology Brent Ingraham said the web-based Marketplace is live and delivering commercial agility to Australia. The Army said partner nations can request an account, browse pre-cleared solutions, view foreign military sales pricing, and submit orders through the site. The Army said that since pilot testing in March 2026 the Marketplace framework has processed approximately $800 million in transactions.",
       "sources": [
         {
-          "name": "Defense One",
-          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/"
-        }
-      ]
-    },
-    {
-      "id": "redriver-rebuild-2026-12-17",
-      "subsection": "modernization",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 16–17",
-      "headline": "Red River breaks ground on a component rebuild shop of about $276 million",
-      "summary": "DVIDS reported Dec. 17 that Red River Army Depot broke ground Dec. 16 on a Component Rebuild Shop of about 236,500 square feet, a combined investment of about $276 million in construction and equipment. Brig. Gen. Beth A. Behn, commanding general of Army Tank-automotive and Armaments Command, said the project is a commitment to the depot’s organic industrial base. DVIDS said the construction contract is nearly $197 million, with more than $79 million in supporting equipment, and that the shop will rebuild engines, transmissions, axles, and power packs. DVIDS said completion is projected for November 2029.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/581734/building-future-red-river-breaks-ground-component-rebuild-shop"
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297617/australia_places_landmark_order_through_u_s_armys_uas_and_counter_uas_digital_marketplace"
         }
       ]
     },
@@ -167,16 +171,16 @@
       ]
     },
     {
-      "id": "epirus-mobile-2026-12-15",
-      "subsection": "contracts",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Epirus says the Army added $18 million to move Leonidas onto vehicles",
-      "summary": "Epirus said Dec. 15 that the Army’s Portfolio Acquisition Executive Fires awarded $18 million to develop and deliver mobile configurations of its Leonidas high-power microwave platform. Epirus said the award restructures a 2025 agreement that focused on two fixed-base Leonidas platforms and moves the effort to an undisclosed mix of Leonidas Ground Vehicle configurations and Leonidas Medium units. The company said the mobile systems are meant for swarm and fiber-optic-controlled drone defeat, and that it will support and deliver them through the end of calendar 2027. Epirus did not disclose quantities or host vehicles.",
+      "id": "vilseck-drone-closet-2026-12-21",
+      "subsection": "network",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Army aims to expand a drone lending closet at Vilseck, Germany",
+      "summary": "Stars and Stripes reported Dec. 21 that Army officials aim to expand a drone lending closet at Balli Airfield in Vilseck, Germany, and that the program also plans to add electronic warfare and counter-drone capabilities. The 7th Army Training Command said the airfield offers controlled airspace, launch and recovery areas, weather monitoring, and emergency response so units can train with small unmanned aircraft. Capt. Sarah Biddle, the airfield’s officer in charge, said the closet meets critical gaps across formations. The command said demand exceeds inventory and that officials hope to expand the inventory, improve access to repair parts, and streamline maintenance.",
       "sources": [
         {
-          "name": "Epirus",
-          "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-21/army-drone-lending-closet-balli-bavaria-germany-23822298.html"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: Federal News Network reported Dec. 18 that the Defense Department plans to consolidate 12 ERP systems into a handful of standard platforms, and that a Hegseth-directed war-college panel floated ending master’s degrees. DefenseScoop reported the same day that GAO said the department cannot know whether more than $2 billion in southern-border operations were worth the cost. No Dec. 19 or Dec. 20 contracts release was posted. No new Golden Dome development dated Dec. 18–21 was opened from a primary source. The Army’s Dec. 18 virtualization and Google cloud awards are on the Army page. No newly reported Department of War enterprise software agreement was found in ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The Golden Dome subsection is empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: Breaking Defense reported Dec. 21 that the Senate confirmed several Pentagon nominees and left the Army chief, Northern Command, and Navy secretary nominations out. The Department of War launched DIB TIPS in LYNX on Dec. 21 and said JIATF-401 published a counter-drone fundamentals handbook. ABC News reported Dec. 22 that SOUTHCOM is running maritime and amphibious training near Cuba and that several hundred Marines are expected at Guantanamo Bay. Military.com published a Dec. 21 analysis of interceptor supply and salvo size for Golden Dome. DefenseScoop reported Dec. 21 that DARPA awarded Altana $5 million to map the military supply chain; that item is on the AI page. No Dec. 22 contracts release was posted as of this morning. No newly reported Department of War enterprise software agreement dated Dec. 21–22 was found.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "senate-nominees-2026-12-21",
+      "subsection": "secwar",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Senate confirms Space Command and arms-cooperation nominees, skips three defense picks",
+      "summary": "Breaking Defense reported Dec. 21 that the Senate approved a package of Pentagon nominations Sunday on a 50-47 vote. The story said the package included Lt. Gen. David Miller as commander of U.S. Space Command, Adm. John Skillman as vice chief of naval operations, and Daniel Zimmerman as the first assistant secretary of defense for international armaments cooperation. Breaking Defense said Zimmerman would oversee co-development, co-production, co-sustainment, and weapons exportability with allies. The story said Gen. Christopher LaNeve, Lt. Gen. Patrick Frank, and acting Navy Secretary Hung Cao were omitted from the package.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
+        }
+      ]
+    },
     {
       "id": "warcollege-masters-2026-12-18",
       "subsection": "secwar",
@@ -57,30 +71,30 @@
       ]
     },
     {
-      "id": "hegseth-agincourt-2026-12-15",
-      "subsection": "secwar",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Hegseth says the first drone gauntlet produced orders for 30,000 aircraft",
-      "summary": "The Department of War reported Dec. 15 that Secretary Pete Hegseth told the Project Agincourt Industry Day in Reston, Virginia, that nations lagging in autonomy, robotics, and super intelligence will continue to lag. Hegseth said the first gauntlet resulted in orders for 30,000 drones after testing by the operators who would carry them into combat, and he named eight product lines: short-range, mid-range, and long-range strike, low-cost intelligence, surveillance and reconnaissance, drone boats, underwater drones, ground drones, and systems to fight other uncrewed systems. Project Agincourt chief executive Owen West said the effort is on a path to deliver a standalone command in 10 months. Hegseth said that a year ago the nation made a $1 billion bet challenging companies to build hundreds of thousands of affordable drones and robotic systems.",
+      "id": "dib-tips-2026-12-21",
+      "subsection": "acquisition",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "War Department opens a LYNX tip line for defense industrial-base risks",
+      "summary": "The Department of War said Dec. 21 that its Office of Industrial Base Policy launched DIB TIPS, a capability inside LYNX, the department’s supplier engagement platform. The department said companies can use it to raise concerns such as a change in supplier ownership, difficulty sourcing a critical component, unusual foreign interest in a technology, a cyber incident affecting production, or a restricted supplier. Deputy Assistant Secretary of War James Mismash said the tip line is meant to help industry and the department identify emerging industrial-base risks and sustain supply chains. The department said organizations not already using LYNX may register at lynxconnect.io.",
       "sources": [
         {
           "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
+          "url": "https://www.war.gov/News/Releases/Release/Article/4683022/department-of-war-launches-defense-industrial-base-threats-to-industrial-produc/"
         }
       ]
     },
     {
-      "id": "mypay-app-2026-12-15",
-      "subsection": "secwar",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "The War Department ships a free myPay app for phones",
-      "summary": "The Department of War said Dec. 15 that it launched a free DFAS myPay app on the Apple App Store and Google Play so servicemembers, reservists, retirees, annuitants, and federal civilian employees paid by DFAS can view leave and earnings statements, retired pay statements, and tax forms on a phone. The department said users previously could reach myPay only through the web portal on a computer, and that the app does not replace that portal. Under Secretary Jules W. Hurst III said the launch was directed by Secretary Pete Hegseth and supports the Warrior Pay Modernization initiatives. The department said DFAS serves approximately 6.6 million customers.",
+      "id": "jiatf-cuas-handbook-2026-12-21",
+      "subsection": "acquisition",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "JIATF-401 publishes a counter-drone handbook for the joint force",
+      "summary": "The Department of War said Dec. 21 that Joint Interagency Task Force 401 published a Counter-Small Unmanned Aircraft Systems Fundamentals Handbook for commanders, staff, planners, and operators. The department said the handbook was developed with the Joint Staff J7 and covers Groups 1–3 unmanned aircraft in expeditionary and homeland defense settings. It said the handbook emphasizes layered defenses that combine detection, tracking, identification, command and control, and defeat. Army Brig. Gen. Matthew Ross, director of JIATF-401, said the handbook is meant to share lessons so commanders and operators can adapt faster than the threat.",
       "sources": [
         {
           "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/"
+          "url": "https://www.war.gov/News/Releases/Release/Article/4683204/jiatf-401-publishes-counter-drone-fundamentals-handbook-to-accelerate-joint-for/"
         }
       ]
     },
@@ -99,30 +113,30 @@
       ]
     },
     {
-      "id": "gauntlet-bomber-2026-12-15",
-      "subsection": "acquisition",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Four vendors win the reusable drone-bomber gauntlet at Camp Grayling",
-      "summary": "DefenseScoop reported Dec. 15 that Achiever UA, KrateoSky, Swarm Defense, and UA Defense Tech won the Drone Dominance Program’s Gauntlet 2.5, a competition for reusable bomber drones held last month at Camp Grayling, Michigan, according to a Department of War announcement issued Monday. DefenseScoop said the request for solutions sought aircraft that troops can carry or move on light vehicles, with a mission range of 15 to 30 kilometers and the ability to carry multiple warheads. DefenseScoop said the department previously disclosed plans to award about $32 million in initial prototype orders and to buy up to 1,200 prototype systems and logistics packages for that phase. The other finalists were Areya Corporation, Grim Tech, Meta Bureau US, and UFORCE USA Services.",
+      "id": "golden-dome-salvos-2026-12-21",
+      "subsection": "goldendome",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Military.com: Golden Dome faces interceptor supply and salvo-size limits",
+      "summary": "Military.com reported Dec. 21 that Israeli engineer Yinon Yavor said recent missile attacks on Israel show advanced defenses can run into limits on interceptor supplies, manufacturing capacity, and simultaneous threats. Yavor told Military.com that volume of incoming missiles has become a greater challenge than their sophistication. Military.com said Golden Dome aims to integrate sensors and weapons across stages of flight, and that the Space Force announced in April 2026 plans to demonstrate orbital interception integrated into Golden Dome by 2028. Military.com said the Congressional Budget Office estimated in May 2026 that a hypothetical nationwide system broadly consistent with Golden Dome could cost about $1.2 trillion over 20 years, while the Pentagon has presented a lower total estimate of $185 billion through 2035.",
       "sources": [
         {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/"
+          "name": "Military.com",
+          "url": "https://www.military.com/israels-missile-battles-reveal-supply-and-cost-hurdles-for-us-golden-dome"
         }
       ]
     },
     {
-      "id": "aegis-fms-2026-12-14",
-      "subsection": "acquisition",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Lockheed gets $96.6 million to sustain Aegis systems sold abroad",
-      "summary": "The Department of War said Dec. 14 that Lockheed Martin Rotary and Mission Systems of Moorestown, New Jersey, is awarded a $96,645,465 cost-plus-incentive-fee modification to contract N0002423C5123 to exercise options for in-service Aegis foreign military sales combat-system baseline sustainment. The department said the work is for several countries, will be performed in Moorestown, and is expected to be completed by Dec. 31, 2027. It said foreign military sales funds for Japan, Australia, Korea, and Norway will be obligated at award and will not expire at the end of the fiscal year. The Portfolio Acquisition Executive Mission Systems, Washington, D.C., is the contracting activity.",
+      "id": "cuba-drills-2026-12-22",
+      "subsection": "ops",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "SOUTHCOM says U.S. forces are training near Cuba; Marines headed to Guantanamo",
+      "summary": "ABC News reported Dec. 22 that a SOUTHCOM spokesperson said U.S. forces are conducting a series of maritime and amphibious training events, including maritime interdiction, personnel recovery, and casualty evacuation. ABC said sources told the network that the main force of several hundred troops heading soon to Naval Station Guantanamo Bay will be Marines. A Defense official said last week that movement of forces for training is routine and that the department does not speculate on hypothetical operations. ABC said two U.S. officials confirmed that high-level Pentagon officials met last week to review plans related to a potential military operation targeting Cuba, and that one official said the meeting was not a sign of imminent action.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"
         }
       ]
     },
@@ -137,20 +151,6 @@
         {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border/"
-        }
-      ]
-    },
-    {
-      "id": "hegseth-kang-2026-12-16",
-      "subsection": "ops",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 15–16",
-      "headline": "Hegseth and Kang set an early-2027 meeting to name a wartime OPCON year",
-      "summary": "U.S. Forces Korea published a Dec. 16 joint statement from the Department of War on the Dec. 15 meeting at the Pentagon between Secretary of War Pete Hegseth and Republic of Korea Minister of National Defense Kang Shin-chul. The statement said the two discussed the security situation on the Korean Peninsula and the regional environment and affirmed a shared commitment to keep the alliance relevant to today’s threats. They looked forward to the 58th Security Consultative Meeting, to be hosted in the United States in early 2027, to advance modernization of the alliance, including announcing the target year of wartime operational control transition.",
-      "sources": [
-        {
-          "name": "U.S. Forces Korea",
-          "url": "https://www.usfk.mil/Media/Newsroom/News/Article/4680053/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/"
         }
       ]
     }

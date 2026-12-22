@@ -3,50 +3,50 @@
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 18",
-      "headline": "Army puts Red Hat, Nutanix, and BrainGu on an $820 million virtualization IDIQ",
-      "item": "virt-idiq-2026-12-18",
-      "href": "army.html#contracts"
-    },
-    {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 18",
-      "headline": "Army raises a Google cloud order to a $442.7 million face value",
-      "item": "google-cloud-2026-12-18",
+      "dateLabel": "Dec 21",
+      "headline": "Australia places the first partner order on the Army drone marketplace",
+      "item": "australia-uas-marketplace-2026-12-21",
       "href": "army.html#contracts"
     },
     {
       "section": "budget",
       "label": "BUDGET",
-      "dateLabel": "Dec 20",
-      "headline": "Senate fails to advance the defense policy bill, 56-42",
-      "item": "ndaa-senate-2026-12-20",
+      "dateLabel": "Dec 21",
+      "headline": "Senate adjourns without the defense policy bill",
+      "item": "ndaa-adjourn-2026-12-21",
       "href": "budget.html#ndaa"
-    },
-    {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 18",
-      "headline": "CISA adds Mitel and Acronis flaws; Mitel is due today",
-      "item": "kev-mitel-2026-12-18",
-      "href": "cyber.html#kev"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 18",
-      "headline": "Anthropic will block Claude pretraining research on the next Opus",
-      "item": "anthropic-safeguards-2026-12-18",
+      "dateLabel": "Dec 21",
+      "headline": "House passes the AI chip export-control package, 331-0",
+      "item": "chip-export-house-2026-12-21",
+      "href": "ai.html#policy"
+    },
+    {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 21",
+      "headline": "Ivanti suspends ITSM cloud after an AI-assisted credential attack",
+      "item": "ivanti-itsm-2026-12-21",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 21",
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "item": "opus-sonnet-56-2026-12-21",
       "href": "ai.html#anthropic"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 18",
-      "headline": "DoD plans to cut 12 ERP systems down to a handful",
-      "item": "erp-consolidate-2026-12-18",
-      "href": "dow.html#acquisition"
+      "dateLabel": "Dec 22",
+      "headline": "SOUTHCOM says U.S. forces are training near Cuba",
+      "item": "cuba-drills-2026-12-22",
+      "href": "dow.html#ops"
     }
   ]
 }

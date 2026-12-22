@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: Anthropic said Dec. 18 it will block Claude pretraining research on the next Opus model. OpenAI shipped GPT-Live-1.2 with full-duplex video, Google released Gemini Helium, Nvidia published the NOCA computer-use agent controls, and Meta released Muse Glimmer 1.5 for local machines. Tom’s Hardware reported Dec. 20 that AMD ran DeepSeek V4.1 Flash on one 192GB Ryzen chip, and that Commerce added three Japanese AI firms to the Entity List; the Entity List item is on the Partners page. No new defense-AI announcement dated Dec. 18–21 was opened. The defense-AI subsection is empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21. OpenAI released GPT-6.2 Cyber and the Voyager program with GPT-Ada the same day. Tom’s Hardware reported Dec. 21 that Magnitude ran DeepSeek V4.1 Flash on a 12GB RTX 3060, and that Congress sent an AI chip export-control package to the president. Federal News Network reported Dec. 21 that an FAA whistleblower said the agency’s SMART routing tool recommended unsafe routes. DefenseScoop reported Dec. 21 that DARPA awarded Altana $5 million to map the military supply chain with AI. No new Google or Nvidia product announcement dated Dec. 21–22 was opened from those companies’ own newsrooms.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,20 @@
   ],
   "items": [
     {
+      "id": "opus-sonnet-56-2026-12-21",
+      "subsection": "anthropic",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with tighter safeguards",
+      "summary": "Anthropic said Dec. 21 that it is launching Claude Opus 5.6 and Claude Sonnet 5.6 for coding, analysis, and design. Anthropic said Opus 5.6 improves on Opus 5.5, including vision and spatial work, and is available at the same price, and that Sonnet 5.6 is the new default model on the Free plan. Anthropic said safeguards on both models cover biology, cybersecurity, a narrow slice of AI research limited to LLM pretraining, and cryptography, and that blocked requests generally redirect to an earlier model. Anthropic said it held back the general release of Opus 5.6 to strengthen those protections, and that it updated Claude’s constitution.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
       "id": "anthropic-safeguards-2026-12-18",
       "subsection": "anthropic",
       "date": "2026-12-18",
@@ -55,16 +69,30 @@
       ]
     },
     {
-      "id": "claude-conjectures-2026-12-17",
-      "subsection": "anthropic",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 17–18",
-      "headline": "Anthropic opens a biology catalog and up to $100 million in test grants",
-      "summary": "Anthropic said Dec. 17 that it is sharing several hundred biology conjectures, curated from tens of thousands of candidate findings its scientists and Claude agents drew from public genomics data, and that it is offering up to $100 million in grants to test them. Anthropic said each accepted project gets $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits, and that it will start reviewing applications in the first week of January. Anthropic said a conjecture is a claim with strong evidence that has not been confirmed by experiment, and that its own lab has preliminary evidence for four of them. An update on Dec. 18 clarified that the cash award is in addition to the Claude credits.",
+      "id": "gpt-62-cyber-2026-12-21",
+      "subsection": "openai",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "OpenAI releases GPT-6.2 Cyber for approved Daybreak Red customers",
+      "summary": "OpenAI said Dec. 21 that GPT-6.2 Cyber is its strongest model for finding exploits, patching the related bugs, and testing whether those patches hold. OpenAI said the model is available to select Daybreak Red customers, including through Amazon Bedrock, and that all Daybreak Red customers get GPT-6.3 Astra with fewer refusals. OpenAI said GPT-6.2 Cyber achieved arbitrary code execution in 82.7 percent of ExploitBench Plus cases, compared with 63.5 percent for Gemini Titanium. OpenAI said it is also inviting more Daybreak Blue users to test GPT-6 Astra and GPT-6.1 Sol with fewer cybersecurity refusals.",
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        }
+      ]
+    },
+    {
+      "id": "voyager-ada-2026-12-21",
+      "subsection": "openai",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "OpenAI opens Voyager, giving select partners GPT-Ada",
+      "summary": "OpenAI said Dec. 21 that Voyager is a program that gives companies and research organizations access to emerging AI capabilities and works with them on new ones. OpenAI said the first model in Voyager is GPT-Ada, and that inside OpenAI the model has improved already optimized software and let one engineer build a JavaScript engine in two days. OpenAI named chip design, kernel optimization, software engineering, robotics, and game development among the areas it is testing. OpenAI said access depends on the problems an organization wants to solve.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager"
         }
       ]
     },
@@ -83,20 +111,6 @@
       ]
     },
     {
-      "id": "weird-machine-2026-12-15",
-      "subsection": "openai",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "OpenAI says GPT-6 Cyber finished a live NGINX exploit that a script could not",
-      "summary": "OpenAI said Dec. 15 that a technique it calls dynamic weird machine programming let GPT-6 Cyber reach code execution in every trial against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux server, where a hardcoded exploit stopped in every run OpenAI observed. OpenAI said the model customizes the payload from live heap contents and did not know ahead of time that the server was Rocky Linux. OpenAI said the issue is CVE-2026-123007 and that F5 released fixes in NGINX Open Source 1.31.9 and 1.30.7. OpenAI said defenders should use AI-assisted testing when they judge exploitability and revise CVSS scores where the evidence shows a bug is easier to exploit.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
-        }
-      ]
-    },
-    {
       "id": "gemini-helium-2026-12-18",
       "subsection": "google",
       "date": "2026-12-18",
@@ -107,20 +121,6 @@
         {
           "name": "Google",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        }
-      ]
-    },
-    {
-      "id": "embeddinggemma-biomed-2026-12-17",
-      "subsection": "google",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Google releases an open biomedical embedding model for on-premises search",
-      "summary": "Google said Dec. 17 that EmbeddingGemma for Biomedicine is an open model that maps medical images, clinical text, and single-cell gene-expression profiles into one embedding space for private search, classification, and retrieval. Google said it can run on a local workstation, a hospital server, or fully offline, and that pairing it with MedGemma 2 supports on-premises retrieval without sending records outside the organization. Google said a text-only load is 270 million parameters and a text-and-image load is 440 million, both in a 768-dimension space. Google said the model is on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF terms.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
         }
       ]
     },
@@ -139,16 +139,16 @@
       ]
     },
     {
-      "id": "glimmer-local-2026-12-18",
+      "id": "magnitude-deepseek-2026-12-21",
       "subsection": "local",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Meta releases Muse Glimmer 1.5, a 30-billion-parameter model for one GPU",
-      "summary": "Meta said Dec. 18 that Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal model meant to run on a Mac or PC with a single consumer GPU. Meta said the model is available on dev.meta.ai and Hugging Face in full precision, plus INT4 and NVFP4 quantized variants, and that muse-inference is an open-source local inference package. Meta said 32 GB of RAM is enough for a million tokens of context with 4-bit KV-cache quantization. Meta released the model under Apache 2.0.",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Tom’s Hardware: Magnitude runs DeepSeek V4.1 Flash on a 12GB RTX 3060",
+      "summary": "Tom’s Hardware reported Dec. 21 that the open-source engine Magnitude can run DeepSeek’s 552-billion-parameter V4.1 Flash model on an Nvidia RTX 3060 with 12GB of memory. Tom’s Hardware said the compressed model takes 249GB, that the test kept some weights in 32GB of system memory and more than 80 percent on an SSD, and that Magnitude measured 6 tokens per second. Tom’s Hardware said only about 16 billion parameters are active at a time, and that Magnitude preloads upcoming experts from RAM and SSD. Tom’s Hardware said Magnitude is free under Apache 2.0 and runs on Windows, macOS, and Linux.",
       "sources": [
         {
-          "name": "Meta",
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
         }
       ]
     },
@@ -167,30 +167,48 @@
       ]
     },
     {
-      "id": "nist-caissi-2026-12-17",
+      "id": "faa-smart-2026-12-21",
       "subsection": "policy",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Senators press for a larger budget at NIST’s frontier-model testing center",
-      "summary": "Federal News Network reported Dec. 17 that NIST director Arvind Raman, acting head of the Center for Advancing Innovation and Standards for Super Intelligence, told a Senate Appropriations subcommittee the center has tested 44 models so far this year, including 33 in the past six months. Raman said staff grew from 23 at the end of fiscal 2025 to 47, and that spending on computing power for the tests is 20 times the 2025 level. Federal News Network said the subcommittee’s fiscal 2027 mark would raise the center’s budget from $11 million to $25 million, and that the administration requested $27 million. Ranking member Chris Van Hollen said even that sum leaves the center outgunned, and he pointed to the United Kingdom AI Security Institute’s $84 million budget.",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "FAA whistleblower says an AI routing tool recommended unsafe flight paths",
+      "summary": "Federal News Network reported Dec. 21 that Air Traffic Control System Command Center specialist Michael Rejent filed a whistleblower disclosure saying the FAA’s AI-powered SMART system has caused confusion for controllers. The disclosure said SMART recommended routes that violate weather advisories and made recommendations without following communication protocols for overcrowded airspace. Federal News Network said controllers at Chicago O’Hare rejected multiple SMART routes that interfered with a severe weather plan. An FAA spokesperson said the report would be investigated and did not comment on the specifics.",
       "sources": [
         {
           "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/"
+          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/faa-whistleblower-warns-of-aviation-safety-risk-related-to-ai-tool/"
         }
       ]
     },
     {
-      "id": "whistleblower-contractors-2026-12-16",
+      "id": "chip-export-house-2026-12-21",
       "subsection": "policy",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "Senate passes contractor whistleblower protections that reach AI-lab staff",
-      "summary": "Federal News Network reported Dec. 16 that the Senate passed the Expanding Whistleblower Protections for Contractors Act by unanimous consent on Tuesday, after the House passed it earlier in the month, and that President Donald Trump still has to sign it. The story says the bill prohibits agencies from retaliating against contractor employees for protected disclosures, extends protections to subcontractors on contracts and grants, and says pre-employment arbitration agreements cannot waive those rights. Federal News Network said the final text dropped a provision for intelligence-community contractors after objections from the House Permanent Select Committee on Intelligence. The story said leading AI companies now hold Defense Department and civilian contracts, and Irvin McCullough of AI Oversight said the subcontracting language matters for independent evaluators embedded at frontier labs.",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 20–21",
+      "headline": "House passes the AI chip export-control package, 331-0, and sends it to Trump",
+      "summary": "Nextgov reported Dec. 21 that the House approved the Export Controls Modernization Act 331-0, sending it to President Donald Trump after the Senate passed it by unanimous consent early Sunday. Nextgov said the package includes the AI OVERWATCH Act, which would restrict exports of advanced chips to countries of concern including China; the Chip Security Act, which would require location tracking on AI chips; and the MATCH Act, which would apply export controls to the United States and allied countries. Nextgov said the bills were first included in the stalled defense authorization and then moved into a standalone package. Nextgov said the White House had not said whether Trump plans to sign it; Reuters reported the same House vote and said the White House did not immediately answer.",
       "sources": [
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/workforce-rightsgovernance/2026/12/congress-passes-bill-to-bolster-whistleblower-protections-for-contractors/"
+          "name": "Nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+        }
+      ]
+    },
+    {
+      "id": "darpa-altana-2026-12-21",
+      "subsection": "defense-ai",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "DARPA awards Altana $5 million to map the military supply chain with AI",
+      "summary": "DefenseScoop reported Dec. 21 that DARPA awarded Altana a $5 million deal to deploy its Network Intelligence platform against the military’s supply chain. DefenseScoop said the software is meant to map suppliers down to sub-tier contractors, identify single points of failure, and trace dependencies on foreign adversaries. Altana vice president Charlie Kindermann told DefenseScoop the work covers critical industry analysis, disruption simulation, and resilience assessment for the defense industrial base, including critical minerals and drones. DefenseScoop said DARPA did not comment before publication.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/"
         }
       ]
     }

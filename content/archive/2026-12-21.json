@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-21",
+  "title": "December 21, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 18",
+      "headline": "Army puts Red Hat, Nutanix, and BrainGu on an $820 million virtualization IDIQ",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
+        },
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 18",
+      "headline": "Army raises a Google cloud order to a $442.7 million face value",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 20",
+      "headline": "Senate fails to advance the defense policy bill, 56-42",
+      "sources": [
+        {
+          "name": "U.S. Senate",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 18",
+      "headline": "CISA adds Mitel and Acronis flaws; Mitel is due today",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 18",
+      "headline": "Anthropic will block Claude pretraining research on the next Opus",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 18",
+      "headline": "DoD plans to cut 12 ERP systems down to a handful",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/dod-to-consolidate-its-erp-platforms-into-a-handful-of-systems/"
+        }
+      ]
+    }
+  ]
+}

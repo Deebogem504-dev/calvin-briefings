@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: Microsoft said Dec. 18 it is moving its target for transitioning critical products and services to hybrid post-quantum cryptography to the end of 2027. HPE’s Dec. 18 post-quantum note is on the Partners page. General Atomics’ Reaper restart, Epirus’s mobile Leonidas award, and the Dec. 15 Commerce rule on quantum gear remain. No new space-enabled item dated Dec. 18–21 was opened. The compute and space subsections are empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: Congress passed a standalone AI chip export-control package and sent it to the president; that item is on the AI page. Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, General Atomics’ Reaper restart, and Epirus’s mobile Leonidas award remain. No new space-enabled item dated Dec. 21–22 was opened. The compute and space subsections are empty.",
   "subsections": [
     {
       "id": "quantum",

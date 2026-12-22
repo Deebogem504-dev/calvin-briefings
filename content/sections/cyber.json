@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: CISA added 10 exploited vulnerabilities on Dec. 18, eight in Mitel MiCollab or MiVoice due today and two in Acronis Backup due Jan. 1. CISA’s alerts page showed no KEV addition on Dec. 19, 20, or 21. Ars Technica reported Dec. 18 that the State Department took some systems offline after a potential security incident. Federal News Network reported Dec. 18 that the Justice Department charged five people in an alleged scheme to sell security clearances. Red Hat’s Dec. 20 OpenShift Logging Operator advisory is on the Partners page. No new Army network incident was opened. The Dec. 16 and Dec. 17 KEV batches are off this page because those federal due dates have passed.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 16–22, 2026",
+  "readFirst": "Covers Dec. 16–22. New: Ivanti said it suspended all ITSM cloud environments after an automated attack that it said used AI tooling, including ARTEX, and told customers to rotate credentials. The Record reported Dec. 21 that Quest Diagnostics told the SEC a cyberattack exposed data on 2.45 million people. Federal News Network reported Dec. 21 that the Senate left without confirming Kirsten Davies as national cyber director or Michael LoSapio as CISA director. CISA’s catalog version remained 2026.12.18, with no addition on Dec. 19, 20, 21, or 22 as of this morning. The Dec. 18 Mitel KEV item is off this page because the federal due date passed and no new exploitation news was opened. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,12 +25,12 @@
   ],
   "items": [
     {
-      "id": "kev-mitel-2026-12-18",
+      "id": "kev-acronis-2026-12-18",
       "subsection": "kev",
       "date": "2026-12-18",
       "dateLabel": "Dec 18",
-      "headline": "CISA adds 10 exploited flaws in Mitel and Acronis; Mitel is due Dec. 21",
-      "summary": "CISA said Dec. 18 that it added 10 vulnerabilities to the Known Exploited Vulnerabilities catalog, based on evidence of active exploitation. The catalog sets Dec. 21 as the due date for eight Mitel MiCollab or MiVoice flaws and Jan. 1, 2027, for two Acronis Backup plugin flaws, and lists ransomware use as unknown. The catalog says CVE-2026-146888 could let an unauthenticated remote attacker execute arbitrary commands on Mitel MiCollab, and CVE-2026-146868 could let an authenticated attacker upload a dangerous file on MiCollab and MiVoice. It says the Acronis Backup plugin for cPanel and WHM contains an improper-authorization flaw, CVE-2026-152070, and an OS command-injection flaw, CVE-2026-152079, both allowing local privilege escalation.",
+      "headline": "CISA’s Acronis Backup flaws stay on the exploited list, due Jan. 1",
+      "summary": "CISA’s Known Exploited Vulnerabilities catalog, still at version 2026.12.18 on the morning of Dec. 22, lists two Acronis Backup plugin flaws added Dec. 18 with a federal due date of Jan. 1, 2027. The catalog says CVE-2026-152070 is an improper-authorization flaw and CVE-2026-152079 is an OS command-injection flaw, both in the Acronis Backup plugin for cPanel and WHM and both allowing local privilege escalation. The catalog lists ransomware use as unknown for both entries. CISA’s Dec. 18 alert said the additions were based on evidence of active exploitation. The eight Mitel entries from the same day had a Dec. 21 due date.",
       "sources": [
         {
           "name": "CISA",
@@ -39,6 +39,34 @@
         {
           "name": "CISA KEV catalog",
           "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "id": "ivanti-itsm-2026-12-21",
+      "subsection": "incidents",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 17–21",
+      "headline": "Ivanti suspends ITSM cloud after an AI-assisted credential attack",
+      "summary": "Ivanti said it suspended all IT Service Management cloud environments to contain a security incident. Ivanti said the first activity was recorded Dec. 17 in the WAZ environment, and that on Dec. 20 it saw suspicious logins in additional environments initially originating from Hong Kong and Singapore. Ivanti said the attack was automated with AI tooling, including at least ARTEX, abused legitimate functionality, and that it does not currently believe a zero-day was used. Ivanti said credentials harvested in the attack were used on a limited number of customer environments and told customers to rotate secrets, including Microsoft Entra ID application secrets used to connect Ivanti to Microsoft 365.",
+      "sources": [
+        {
+          "name": "Ivanti",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      ]
+    },
+    {
+      "id": "quest-breach-2026-12-21",
+      "subsection": "incidents",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Quest Diagnostics says a cyberattack exposed data on 2.45 million people",
+      "summary": "The Record reported Dec. 21 that Quest Diagnostics filed notice with the Securities and Exchange Commission late Friday saying hackers breached its Quanum Lab Services Manager system. The Record said the stolen patient information includes Social Security numbers, test orders, diagnosis codes and results, health insurance information, and contact data. Quest said it plans to notify the 2.45 million people affected by mail and that the incident did not disrupt business operations. The Record said Quest took the platform offline for several days in October after discovering unauthorized access, and that no hacking group took credit.",
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/quest-cyberattack-data-sec"
         }
       ]
     },
@@ -71,30 +99,16 @@
       ]
     },
     {
-      "id": "cloud-one-ato-2026-12-16",
-      "subsection": "incidents",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "Air Force reviews hundreds of logistics systems after the Cloud One breach",
-      "summary": "Federal News Network reported Dec. 16 that James Kelly, who oversees cyber and technology for the Air Force’s logistics, engineering, and force protection branch, said hundreds of systems in his portfolio are under review as the service renews their authority to operate after Cloud One was hacked earlier this year. Kelly said Cloud One hosts critical Air Force logistics applications and other programs used across the Defense Department. He declined to discuss the breach, which Federal News Network said Reuters first reported in November, and he said the logistics community acted early so operational disruption stayed minimal. Federal News Network said the service also restricted access to Platform One, hosted on Cloud One, after discovering Chinese-made code, and that the Air Force declined to comment on recovery steps.",
+      "id": "cyber-nominees-2026-12-21",
+      "subsection": "trends",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Senate leaves the national cyber director and CISA director nominees unconfirmed",
+      "summary": "Federal News Network reported Dec. 21 that the Senate adjourned without a final vote on Kirsten Davies’s nomination to be national cyber director or Michael LoSapio’s nomination to lead CISA. The story said Davies was left out of a final nominee package after the Senate withdrew cloture, and that LoSapio’s nomination was not taken up. Federal News Network said Davies had been Defense Department chief information officer and later an advisor in the Office of the National Cyber Director, and that it is unclear whether she will return to the DoD CIO role. The story said Director of National Intelligence Jay Clayton is acting national cyber director and that Nick Andersen has led CISA in an acting capacity since February.",
       "sources": [
         {
           "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-main/2026/12/air-force-steps-up-logistics-it-reviews-after-cloud-breach/"
-        }
-      ]
-    },
-    {
-      "id": "sans-cup-2026-12-17",
-      "subsection": "trends",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 16–17",
-      "headline": "Army National Guard wins the SANS Services Cup for a second year",
-      "summary": "DVIDS reported that 10 Department of War teams competed Dec. 16–17 in the 11th Annual SANS Services Cup, a live cyber-range event at the Grand Hyatt in Washington during the SANS Cyber Defense Initiative. DVIDS said the Army National Guard won with 10,650 points, its second straight title, ahead of the Coast Guard at 10,348, the Air National Guard at 10,233, the Air Force at 10,030, and Space Force at 9,950. DVIDS said those five teams will represent the United States at the International Services Cup in July. Gen. Steven S. Nordhaus, chief of the National Guard Bureau, presented the trophy.",
-      "sources": [
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion"
+          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/senate-leaves-trumps-cyber-nominees-unconfirmed/"
         }
       ]
     }

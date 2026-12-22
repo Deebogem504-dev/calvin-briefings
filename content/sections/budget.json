@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: the Senate rejected cloture on the motion to proceed to S. 4784, the fiscal 2027 defense authorization, 56-42, early on Dec. 20. The House’s Dec. 16 vote of 205-216 remains the latest House result. The Washington Post’s Dec. 15 report that the administration is asking for about $50 billion more in Defense Department AI funding remains. The signed stopgap through March 19 is still the funding vehicle; the Dec. 13 signing item aged out of the seven-day window. No new reconciliation vehicle was opened. The Army’s Dec. 18 virtualization and Google cloud awards are on the Army page. The reconciliation subsection is empty.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: Stars and Stripes reported Dec. 21 that the Senate adjourned for the year without adopting the fiscal 2027 defense authorization, after the 56-42 cloture vote already recorded on this page. Nextgov reported Dec. 21 that the House passed a standalone AI chip export-control package 331-0 after those bills were stripped from the stalled NDAA; that item is on the AI page. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 21–22 was found.",
   "subsections": [
     {
       "id": "approps",
@@ -35,6 +35,20 @@
         {
           "name": "The Washington Post",
           "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-adjourn-2026-12-21",
+      "subsection": "ndaa",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Senate adjourns without the defense policy bill, ending a 65-year streak",
+      "summary": "Stars and Stripes reported Dec. 21 that the Senate adjourned for the year without adopting the fiscal 2027 National Defense Authorization Act, after a 56-42 procedural vote Sunday morning that fell short of 60. The story said the House had also failed to advance the $1.15 trillion bill and was expected to adjourn until the new Congress is sworn in Jan. 3. Stars and Stripes said the failure leaves the Pentagon without some bonus and special-pay authorities, and that troops would receive a default 3.6 percent raise on Jan. 1 rather than the higher raises in the bill. The story said Sen. Roger Wicker warned a new bill could take months, and that incoming House Armed Services Chairman Adam Smith has floated a skinny authorization in January.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
         }
       ]
     },
@@ -71,24 +85,6 @@
         {
           "name": "Roll Call",
           "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-rule-fail-2026-12-15",
-      "subsection": "ndaa",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "House rule for the defense policy bill fails, 212-216",
-      "summary": "The House Clerk recorded that H. Res. 1699 failed on Dec. 15, 212-216, so the House did not agree to a rule that would have opened debate on H.R. 11244, the fiscal 2027 defense policy bill. Roll Call reported that Republican Reps. Thomas Massie, Tim Burchett, Warren Davidson, and Victoria Spartz voted with every Democrat against the rule, and that the rule covered only the defense bill after it was split from a Section 702 bill. Roll Call said House leaders also pulled a separate Section 702 rule from the schedule the same day. Incoming House Armed Services Chairman Adam Smith told Roll Call a path for the authorization in this Congress seems increasingly unlikely.",
-      "sources": [
-        {
-          "name": "Office of the Clerk",
-          "url": "https://clerk.house.gov/Votes/2026359"
-        },
-        {
-          "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
         }
       ]
     }

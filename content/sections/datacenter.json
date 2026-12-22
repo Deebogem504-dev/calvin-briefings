@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-21",
-  "covers": "Dec 14–21, 2026",
-  "readFirst": "Covers Dec. 14–21. New: Data Center Dynamics reported Dec. 18 that Anax Power and GRC plan modular immersion-cooled data centers powered by recovered natural-gas pipeline pressure, including sites aimed at military installations. Tom’s Hardware reported Dec. 20 that 130 proposed gas plants for AI data centers could rival Canada’s 2024 emissions. StorageReview reported Dec. 18 that Supermicro announced a 4U server with 160 NVMe SSDs. Cisco’s Dec. 16 quantum-safe MDS post remains on the Partners page. The Army’s Feb. 2 land-lease deadline for power plants and data centers remains. No new Army data-center award dated Dec. 18–21 was opened.",
+  "compiled": "2026-12-22",
+  "covers": "Dec 15–22, 2026",
+  "readFirst": "Covers Dec. 15–22. New: Sen. Tammy Baldwin asked the Army on Dec. 21 to halt data-center planning at Fort McCoy. AWS published EFAv5 details on Dec. 21, including 1.6 Tbps per GPU on Vera Rubin UltraServers. StorageReview reported Dec. 21 that NetApp’s EF80L runs Lustre on the array controllers. The Army’s Feb. 2 land-lease deadline remains. No new Army data-center award dated Dec. 21–22 was opened. Cisco had no new qualifying networking announcement dated Dec. 21–22 beyond the Partners page.",
   "subsections": [
     {
       "id": "networking",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "id": "aws-efav5-2026-12-21",
+      "subsection": "networking",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "AWS details EFAv5, with 1.6 Tbps of scale-out bandwidth per GPU",
+      "summary": "AWS said Dec. 21 that EFAv5, the fifth generation of its Elastic Fabric Adapter, is available on EC2 P7n UltraServers with NVIDIA Vera Rubin NVL72, and on Trn3SR, Trn4, and C9gn instances. AWS said EFAv5 provides up to a 10x message-rate improvement and a 4x throughput improvement compared with EFAv4. AWS said the Vera Rubin card uses two systems-on-chip and delivers 1.6 Tbps of EFA bandwidth per GPU and 115.2 Tbps per P7n UltraServer. AWS said native EFA support is available in vLLM, SGLang, and TensorRT-LLM.",
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        }
+      ]
+    },
+    {
       "id": "delloro-scale-across-2026-12-17",
       "subsection": "networking",
       "date": "2026-12-17",
@@ -39,6 +53,20 @@
         {
           "name": "SDxCentral",
           "url": "https://www.sdxcentral.com/news/power-constraints-pushing-data-center-scale-across-networking-growth-delloro-group/"
+        }
+      ]
+    },
+    {
+      "id": "mccoy-dc-2026-12-21",
+      "subsection": "capacity",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "Baldwin asks the Army to halt data-center plans at Fort McCoy",
+      "summary": "Sen. Tammy Baldwin said Dec. 21 that she asked Acting Army Secretary Adam Telle to halt plans for a data center at Fort McCoy in Monroe County, Wisconsin. Baldwin said the Army issued a Nov. 19 request for proposals to lease land at nine installations, including Fort McCoy, without consulting Wisconsin officials. She said the Monroe County Board voted in July 2026 for an 18-month moratorium on medium and large data-center zoning permits. Baldwin asked for answers by Jan. 11, 2027, including how the Army will weigh community opposition and water use.",
+      "sources": [
+        {
+          "name": "Sen. Tammy Baldwin",
+          "url": "https://www.baldwin.senate.gov/news/press-releases/news-baldwin-demands-army-halt-plans-for-data-center-at-fort-mccoy"
         }
       ]
     },
@@ -57,20 +85,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
-        }
-      ]
-    },
-    {
-      "id": "toronto-dc-ban-2026-12-16",
-      "subsection": "capacity",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "Tom's Hardware: Toronto votes 22-2 for a one-year data-center moratorium",
-      "summary": "Tom’s Hardware reported Dec. 16, citing CBC, that Toronto’s city council voted for a one-year moratorium on data centers so the city can study effects on the electricity grid and water supply, and that the pause could be extended for another year. Tom’s Hardware said the vote was 22-2, that the moratorium targets projects of about 54,000 square feet or more, and that it does not cover projects for public utilities, hospitals, and higher education. Tom’s Hardware said Toronto is the third Canadian city with a temporary ban, after Oakville and Mississauga. Ontario Energy Minister Stephen Lecce and Economic Development Minister Vic Fedeli, in a letter to Mayor Olivia Chow, called the decision short-sighted.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
         }
       ]
     },
@@ -103,6 +117,20 @@
       ]
     },
     {
+      "id": "netapp-ef80l-2026-12-21",
+      "subsection": "storage",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21",
+      "headline": "StorageReview: NetApp’s EF80L runs Lustre on the array controllers",
+      "summary": "StorageReview reported Dec. 21 that NetApp added the EF80L, a 2U all-flash array that runs the Lustre parallel file system on its storage controllers. StorageReview said management, metadata, and object services that normally need separate servers run inside the two controllers, with 24 NVMe bays and eight 200Gb client ports. StorageReview said the system requires SANtricity OS 12.15 and is sold for new deployments only. StorageReview said NetApp introduced the system through the software release and product documentation, without a launch announcement, and has not published benchmark results.",
+      "sources": [
+        {
+          "name": "StorageReview",
+          "url": "https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15"
+        }
+      ]
+    },
+    {
       "id": "supermicro-petascale-2026-12-18",
       "subsection": "storage",
       "date": "2026-12-18",
@@ -113,20 +141,6 @@
         {
           "name": "StorageReview",
           "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r"
-        }
-      ]
-    },
-    {
-      "id": "solidigm-plc-2026-12-14",
-      "subsection": "storage",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14",
-      "headline": "Tom's Hardware: Solidigm plans a 2.5-terabit, five-bit NAND chip for hyperscale SSDs",
-      "summary": "Tom's Hardware reported Dec. 14 that Solidigm plans to disclose a 2.5-terabit, 240-layer penta-level-cell NAND device at the International Solid-State Circuits Conference in February, for read-intensive hyperscale solid-state drives. Tom's Hardware said the chip stores five bits per cell, estimated the die at about 83 square millimeters and about 31 gigabits per square millimeter, and said that is about 20 percent more capacity per package than a 2-terabit device from Kioxia and SanDisk. Tom's Hardware said Solidigm has not published performance, endurance, or retention figures, and that the narrower voltage margins make the memory a poor fit for write-heavy workloads.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds"
         }
       ]
     }
