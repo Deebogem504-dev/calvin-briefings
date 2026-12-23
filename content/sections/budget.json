@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: Stars and Stripes reported Dec. 21 that the Senate adjourned for the year without adopting the fiscal 2027 defense authorization, after the 56-42 cloture vote already recorded on this page. Nextgov reported Dec. 21 that the House passed a standalone AI chip export-control package 331-0 after those bills were stripped from the stalled NDAA; that item is on the AI page. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 21–22 was found.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: Federal News Network reported Dec. 22 that contractors are heading into 2027 with a delayed defense authorization and another funding deadline in March. ABC News and Politico reported Dec. 22 that President Trump has not committed to signing the AI chip export-control package that had been stripped from the stalled NDAA; that item is on the AI page. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 22–23 was found.",
   "subsections": [
     {
       "id": "approps",
@@ -35,6 +35,20 @@
         {
           "name": "The Washington Post",
           "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+        }
+      ]
+    },
+    {
+      "id": "ndaa-contractors-2026-12-22",
+      "subsection": "ndaa",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "PSC’s Carroll says a lapsed NDAA hits new contracts more than existing ones",
+      "summary": "Federal News Network reported Dec. 22 that Professional Services Council CEO Jim Carroll said the current NDAA will expire Jan. 3 and that he does not expect Congress to pass it in the next ten days. Carroll said existing contracts face little immediate impact because the NDAA is an authorization, not an appropriation, and that the higher risk is to pending new contract opportunities and acquisition reforms. Federal News Network said the government is funded through March. Carroll said contractors cannot count on reimbursement in a shutdown the way federal employees can.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/contracting/2026/12/contractors-are-heading-into-the-new-year-with-a-delayed-defense-bill-and-another-funding-deadline/"
         }
       ]
     },
@@ -67,24 +81,6 @@
         {
           "name": "Politico",
           "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-suspend-2026-12-16",
-      "subsection": "ndaa",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "House fails to pass the defense policy bill under suspension, 205-216",
-      "summary": "The House Clerk recorded that the motion to suspend the rules and pass H.R. 11244, the fiscal 2027 defense policy bill, failed on Dec. 16, 205-216, with 11 members not voting. A two-thirds vote was required. Republicans voted 200-15 in favor, Democrats 4-201 against, and the one independent voted yes. Roll Call reported this was the third time this month the House failed to advance the $1.15 trillion bill, after rule votes failed on Dec. 10 and Dec. 15, and that Speaker Mike Johnson told reporters members are on 72 hours’ notice to return before Jan. 3. Roll Call said Sen. Patty Murray told reporters that talks on a supplemental tied to Iran-war limits are over.",
-      "sources": [
-        {
-          "name": "Office of the Clerk",
-          "url": "https://clerk.house.gov/Votes/2026366"
-        },
-        {
-          "name": "Roll Call",
-          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
         }
       ]
     }

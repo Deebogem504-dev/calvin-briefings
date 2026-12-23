@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: the Army said Dec. 21 that Australia placed the first partner-nation order through the UAS and Counter-UAS Marketplace, and that the Marketplace has processed about $800 million since March. DEVCOM Army Research Laboratory hosted its first science and technology symposium at Aberdeen Proving Ground. Stars and Stripes reported Dec. 21 that the Army aims to expand a drone lending closet at Balli Airfield in Vilseck. Breaking Defense reported Dec. 21 that the Senate confirmed other Pentagon nominees over the weekend and left Gen. Christopher LaNeve’s Army chief nomination out of the package. The Dec. 18 virtualization and Google cloud awards remain. No new NETCOM release dated Dec. 21–22 was opened. No newly reported Army enterprise software license dated Dec. 21–22 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. The week-ahead subsection is empty.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: the Army published Dec. 23 an account of the inaugural AFCEA Annual Data Forum, where G-6 Lt. Gen. Jeth Rey said the Army is moving from network-centric to data-centric defense and named frontier models probing Army networks as his greatest concern. DefenseScoop reported Dec. 22 that the Army asked industry for Group 3 or Group 4 autonomous resupply drones, with white papers due Jan. 18. The Army said Dec. 22 that it activated the 476th Transportation Company at Yokohama North Dock. Federal News Network reported Dec. 22 that BaseNet Wi-Fi is live at Fort Wainwright and Fort Greely, and that TACOM’s Brig. Gen. Beth Behn described obsolescence and forward manufacturing for aging ground fleets. The Dec. 22 war.gov contracts list included a Leonardo AW-119 sale for Bosnia and Herzegovina. No new NETCOM release dated Dec. 22–23 was opened. No newly reported Army enterprise software license dated Dec. 22–23 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 22–23 was found; the Dec. 18 virtualization IDIQ remains. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -65,6 +65,20 @@
       ]
     },
     {
+      "id": "jtaars-2026-12-22",
+      "subsection": "modernization",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Army asks industry for autonomous runway-independent drones for tactical resupply",
+      "summary": "DefenseScoop reported Dec. 22 that the Army issued a request for white papers for the Joint Tactical Autonomous Aerial Resupply System prototyping project. DefenseScoop said the Army wants mature Group 3 or Group 4 unmanned aircraft with at least 300 pounds of payload, and an objective payload of 800-plus pounds, for tactical cargo resupply and casualty evacuation. The story said the Army wants complete systems that include air vehicles, payloads, control systems, datalinks, mission planners, and training tools, and that it plans to use other transaction agreements and a drone consortium. White papers are due Jan. 18, 2027.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply/"
+        }
+      ]
+    },
+    {
       "id": "arl-symposium-apg-2026-12-21",
       "subsection": "modernization",
       "date": "2026-12-21",
@@ -79,30 +93,16 @@
       ]
     },
     {
-      "id": "helmet-highcut-2026-12-17",
+      "id": "476th-yokohama-2026-12-22",
       "subsection": "modernization",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Army chooses a high-cut helmet for the force and names three producers",
-      "summary": "The Army said Dec. 17 that it has chosen a high-cut helmet for modern head protection and better integration with Soldier systems. Vice Chief of Staff and Acting Chief of Staff Gen. Christopher LaNeve said Soldiers deserve equipment that protects them and lets them remain effective. The Army said the high-cut geometry is meant to lighten the load, support communications, and address blast and overpressure, and that production will move from current models with Leading Technology Composites, Gentex, and Avon Protection. The announcement did not give a contract value, quantities, or a fielding schedule.",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 17–22",
+      "headline": "Army activates the 476th Transportation Company at Yokohama North Dock",
+      "summary": "The Army said Dec. 22 that it activated the 476th Transportation Company, a composite watercraft company, during a Dec. 17 ceremony at Yokohama North Dock, Japan. The Army said the company is part of the 765th Transportation Battalion and the 45th Sustainment Brigade, and that it fulfills a commitment in the January 2023 U.S.-Japan 2+2 agreement without increasing the installation’s physical footprint. The Army said the 476th will provide command and control, planning, and maintenance support for Army watercraft conducting maritime transportation, harbor operations, tactical waterborne maneuver, and joint logistics over-the-shore operations. Lt. Col. Brenden Burson said maritime mobility is a strategic necessity in a theater defined by vast oceans and dispersed land masses.",
       "sources": [
         {
           "name": "Army.mil",
-          "url": "https://www.army.mil/article/297529/army_advances_high_cut_helmet_modernization_to_better_protect_and_connect_soldiers"
-        }
-      ]
-    },
-    {
-      "id": "airdef-return-2026-12-19",
-      "subsection": "modernization",
-      "date": "2026-12-19",
-      "dateLabel": "Dec 19",
-      "headline": "About 200 air defenders start returning to Germany after a 10-month CENTCOM tour",
-      "summary": "The Army said Dec. 19 that Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment began returning to Germany after a 10-month deployment in the U.S. Central Command area. The Army said approximately 200 Soldiers will complete redeployment at home stations in Ansbach, Germany, and Vicenza, Italy, after deploying in March 2026 following the start of Operation Epic Fury. The battalion provided mobile, short-range air and missile defense and intercepted multiple enemy drones. The Army said an attack at Muwaffaq Salti Air Base in Jordan in July 2026 killed Pfc. Isabella Gonzales and Staff Sgt. Angel Rampersad.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297606/army_air_defenders_return_to_germany_after_u_s_central_command_deployment"
+          "url": "https://www.army.mil/article/297647/army_activates_476th_transportation_company_strengthens_maritime_capabilities_in_the_indo_pacific"
         }
       ]
     },
@@ -153,62 +153,62 @@
       ]
     },
     {
-      "id": "dzyne-cuas-2026-12-17",
+      "id": "leonardo-aw119-2026-12-22",
       "subsection": "contracts",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 17–18",
-      "headline": "Detroit Arsenal awards Dzyne $500 million; first order is Dronebusters",
-      "summary": "The Department of War said Dec. 17 that Dzyne Technologies LLC of Fairfax, Virginia, was awarded a $500,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small unmanned aircraft systems. The department said 76 bids were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 16, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity (W912CH-27-D-A042). DefenseScoop reported Dec. 18 that Joint Interagency Task Force 401 said the agreement includes an initial $865,716 delivery order for several Dronebuster handheld systems for the Army’s Western Hemisphere Command.",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Army awards Leonardo $73.9 million for six AW-119 helicopters for Bosnia",
+      "summary": "The Department of War said Dec. 22 that Leonardo Helicopter U.S. Corp. of Philadelphia was awarded a $73,853,171 firm-fixed-price contract, with a total cumulative face value of $74,890,140, for six AW-119 rotary aircraft, initial spare parts, ground support equipment, and training. The department said one bid was solicited and one was received, and that work will be performed in Philadelphia. Fiscal 2027 Foreign Military Sales funds for Bosnia and Herzegovina in the amount of $73,853,171 were obligated at award. Army Contracting Command, Redstone Arsenal, Alabama, is the contracting activity.",
       "sources": [
         {
           "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/"
-        },
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/"
         }
       ]
     },
     {
-      "id": "vilseck-drone-closet-2026-12-21",
+      "id": "data-forum-2026-12-23",
       "subsection": "network",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Army aims to expand a drone lending closet at Vilseck, Germany",
-      "summary": "Stars and Stripes reported Dec. 21 that Army officials aim to expand a drone lending closet at Balli Airfield in Vilseck, Germany, and that the program also plans to add electronic warfare and counter-drone capabilities. The 7th Army Training Command said the airfield offers controlled airspace, launch and recovery areas, weather monitoring, and emergency response so units can train with small unmanned aircraft. Capt. Sarah Biddle, the airfield’s officer in charge, said the closet meets critical gaps across formations. The command said demand exceeds inventory and that officials hope to expand the inventory, improve access to repair parts, and streamline maintenance.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "G-6 Rey says the Army is moving from network-centric to data-centric defense",
+      "summary": "The Army said Dec. 23 that Lt. Gen. Jeth Rey, deputy chief of staff G-6, told the inaugural AFCEA Annual Data Forum that the Army is moving from a network-centric to a data-centric force. The Army said Rey reordered “shoot, move, and communicate” so that communicating and sensing come first, and that zero trust, attribute-based access control, and identity management are meant to protect data even if networks are compromised. The Army said Next Generation Command and Control is on a 30-month sprint to consolidate legacy systems into a unified, sensor-integrated hybrid cloud. Rey said frontier models keep him up at night because they can repeat tasks to find vulnerabilities on Army networks and potentially expose data.",
       "sources": [
         {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/branches/army/2026-12-21/army-drone-lending-closet-balli-bavaria-germany-23822298.html"
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297649/inaugural_data_forum_drives_interoperable_data_driven_lethal_army"
         }
       ]
     },
     {
       "id": "wainwright-wifi-2026-12-18",
       "subsection": "network",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Fort Wainwright becomes the first Army post with free Wi-Fi in all permanent barracks",
-      "summary": "The Army said Dec. 18 that U.S. Army Garrison Alaska became the first Army installation to provide no-cost Wi-Fi in all permanent party barracks after completing BaseNet at Fort Wainwright. The Army said each eligible Soldier received an individual account supporting up to 10 personal devices, high-speed connectivity, and U.S.-based customer support at no cost. The project ran through an Intergovernmental Support Agreement with the University of Alaska Fairbanks, which contracted Boldyn Networks to install and maintain the service. Garrison commander Col. John W. Campbell called the milestone a readiness investment for Soldiers in the Arctic.",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 18–22",
+      "headline": "Army puts free barracks Wi-Fi live at Fort Wainwright and Fort Greely",
+      "summary": "The Army said Dec. 18 that U.S. Army Garrison Alaska became the first Army installation to provide no-cost Wi-Fi in all permanent party barracks after completing BaseNet at Fort Wainwright. Federal News Network reported Dec. 22 that Garrison Alaska, which includes Fort Wainwright and Fort Greely, activated BaseNet at both installations on Dec. 18, and that eligible Soldiers can set up accounts supporting up to 10 personal devices at speeds of up to one gigabit per second. Federal News Network said the Fort Riley pilot is about 90 percent complete, with remaining barracks expected by January 2027. An Army spokesperson told Federal News Network the service will keep funding Wi-Fi at Fort Wainwright and Fort Riley for now and is looking to the fiscal 2028 program objective memorandum cycle for further expansion.",
       "sources": [
         {
           "name": "Army.mil",
           "url": "https://www.army.mil/article/297605/fort_wainwright_first_in_army_to_provide_no_cost_wifi_in_permanent_party_barracks"
+        },
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/army/2026/12/army-completes-free-wi-fi-rollout-at-two-alaska-installations/"
         }
       ]
     },
     {
-      "id": "ngc2-lockheed-2026-12-16",
-      "subsection": "network",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "Army names Lockheed the deployment manager for a $90 million NGC2 award",
-      "summary": "The Army said Dec. 16 from Aberdeen Proving Ground that it has an other-transaction agreement with Lockheed Martin Rotary and Mission Systems, with a ceiling of $90 million, to serve as deployment manager for Next Generation Command and Control. The Army said Lockheed will manage delivery and scaling of the NGC2 full stack of applications, data, infrastructure, and transport to additional formations, and that I Corps headquarters and subordinate formations are next. The Army said the data-layer baseline set in June is led by Anduril Industries with Palantir and Raft, that more than 60 companies contribute across the stack, and that Lockheed led the 25th Infantry Division prototyping effort. Brig. Gen. Shane Taylor, portfolio management executive for Command and Control Information Network, said the prototyping phase produced a baseline of initial capabilities and that I Corps will mature it.",
+      "id": "tacom-obsolescence-2026-12-22",
+      "subsection": "modernization",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "TACOM’s Behn says aging fleets face obsolescence and need forward repair",
+      "summary": "Federal News Network reported Dec. 22 that TACOM commanding general Brig. Gen. Beth Behn said the Army still relies on some ground vehicles that have been in service for decades, creating maintenance, parts, and readiness problems. Behn said sub-tier suppliers have left the market when they no longer see a return, producing backorders driven by obsolescence and vendor underperformance. She said advanced manufacturing is one tool for making parts closer to the point of need, including mobile 3D printing in tactical formations. Behn said CASCOM is working on a maintenance concept that favors distributed repair because large forward collection points can be targeted.",
       "sources": [
         {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/army/2026/12/some-of-the-armys-ground-vehicles-have-been-in-service-for-decades/"
         }
       ]
     }

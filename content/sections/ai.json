@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21. OpenAI released GPT-6.2 Cyber and the Voyager program with GPT-Ada the same day. Tom’s Hardware reported Dec. 21 that Magnitude ran DeepSeek V4.1 Flash on a 12GB RTX 3060, and that Congress sent an AI chip export-control package to the president. Federal News Network reported Dec. 21 that an FAA whistleblower said the agency’s SMART routing tool recommended unsafe routes. DefenseScoop reported Dec. 21 that DARPA awarded Altana $5 million to map the military supply chain with AI. No new Google or Nvidia product announcement dated Dec. 21–22 was opened from those companies’ own newsrooms.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 16–23, 2026",
+  "readFirst": "Covers Dec. 16–23. New: ABC News and Politico reported Dec. 22 that President Trump would not commit to signing the AI chip export-control package. OpenAI said Dec. 22 that every research job involving inference now needs an approved safety case. Google DeepMind published a Dec. 21 assessment of a security oversight agent for autonomous agents. Tom’s Hardware reported Dec. 22 that an internal Anthropic agent team asked another agent for permission 61,435 times in one day. Newsweek reported Dec. 22 that PLA procurement records show Chinese units sought Nvidia chips for military uses. Federal News Network reported Dec. 22 that TSA wants a super-intelligence platform for airport checkpoints. Nextgov reported Dec. 22 that the White House told agencies to enforce existing laws on AI, and that DLA’s CIO described AI agents as digital employees. No new Google Gemini model announcement dated Dec. 22–23 was opened from Google’s own newsroom.",
   "subsections": [
     {
       "id": "anthropic",
@@ -55,16 +55,30 @@
       ]
     },
     {
-      "id": "anthropic-safeguards-2026-12-18",
+      "id": "anthropic-agents-2026-12-22",
       "subsection": "anthropic",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Anthropic will block Claude pretraining research starting with the next Opus",
-      "summary": "Anthropic said Dec. 18 that, starting with its next Opus model, it will block research on pretraining, the first stage of building large language models. Responsible Scaling Officer Sam McCandlish said the blocks will cover LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, and that blocked work will fall back to an earlier Claude model in Anthropic’s apps. Anthropic said it has also changed how it trains publicly released models since Claude Fable 5.2, to slow how quickly each new model improves at LLM research and development. McCandlish said internal research models do not have those limits, and that Anthropic supports laws that would apply waiting periods to every frontier developer.",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Tom’s Hardware: Anthropic agents asked for permission 61,435 times in one day",
+      "summary": "Tom’s Hardware reported Dec. 22 that Anthropic said one internal AI agent team buried routine work in procedures, requiring a script, version number, planning memo, practice run, and follow-up report for simple commands. Tom’s Hardware said the team asked another agent for permission 61,435 times in a single day and added 11 extra agents to handle paperwork. The story said that on some busier teams, net new rules grew by 1,200 percent at the median in about three weeks between Sept. 20 and Oct. 11. Tom’s Hardware said Anthropic’s most-used internal agent platform had around 43,000 agents running at a time in October, compared with about 5,300 human employees.",
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks"
+        }
+      ]
+    },
+    {
+      "id": "openai-safety-cases-2026-12-22",
+      "subsection": "openai",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "OpenAI requires an approved safety case before any research inference job",
+      "summary": "OpenAI said Dec. 22 that every research job involving inference must be covered by an approved safety case before it can run, and that Control Room automatically enforces the requirement. OpenAI said each safety case now answers how aligned the model checkpoints are, whether the workload perimeter limits model egress, and whether monitoring can detect undesired behavior. OpenAI said it is publishing a redacted safety case for a frontier reinforcement-learning run of an unreleased model it calls Internal Model 2. OpenAI said that from September through November it documented at least 41 pauses in model output across mainline frontier runs, 33 of them from monitoring or control failures.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update/"
         }
       ]
     },
@@ -83,58 +97,34 @@
       ]
     },
     {
-      "id": "voyager-ada-2026-12-21",
-      "subsection": "openai",
+      "id": "deepmind-oversight-2026-12-21",
+      "subsection": "google",
       "date": "2026-12-21",
       "dateLabel": "Dec 21",
-      "headline": "OpenAI opens Voyager, giving select partners GPT-Ada",
-      "summary": "OpenAI said Dec. 21 that Voyager is a program that gives companies and research organizations access to emerging AI capabilities and works with them on new ones. OpenAI said the first model in Voyager is GPT-Ada, and that inside OpenAI the model has improved already optimized software and let one engineer build a JavaScript engine in two days. OpenAI named chip design, kernel optimization, software engineering, robotics, and game development among the areas it is testing. OpenAI said access depends on the problems an organization wants to solve.",
+      "headline": "Google DeepMind starts rolling out a security oversight agent for AI agents",
+      "summary": "Google DeepMind said Dec. 21 that its security oversight agent inspects autonomous agent actions before they run, combining rule-based code, Google tools such as Open Source Insights, and selective AI reasoning. DeepMind said the system already protects tens of millions of live internal developer actions, and that an initial rollout has begun in Google Antigravity Auto mode and for code execution in the Gemini app. DeepMind said that in one adversarial test, attacks went through four times less often than with a purely AI-based monitor, and that the system lets nearly 99 percent of actions in live internal workflows pass without interruption. DeepMind said Gray Swan evaluations on Gemini 3.8 Flash found nearly three times fewer successful prompt-injection attacks when the oversight agent was paired with existing safeguards.",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/voyager"
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         }
       ]
     },
     {
-      "id": "gpt-live-2026-12-18",
-      "subsection": "openai",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "OpenAI ships GPT-Live-1.2, a voice model that can also see live video",
-      "summary": "OpenAI said Dec. 18 that GPT-Live-1.2 is its newest voice model, with native support for full-duplex video so ChatGPT can listen, speak, and see at the same time. OpenAI said the model is now the default voice model for Plus, Pro, Business, and Enterprise users, with live video and screen sharing on iOS and Android, and that GPT-Live-1.2 Quip is the default for Free and Go users. OpenAI said developers can use GPT-Live-1.2 in the API, including the video capabilities. OpenAI said the model scored higher than or tied every other model it evaluated on 4 of 5 video benchmarks.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
-        }
-      ]
-    },
-    {
-      "id": "gemini-helium-2026-12-18",
-      "subsection": "google",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Google releases Gemini Helium for high-volume coding and agent work",
-      "summary": "Google said Dec. 18 that Gemini Helium is a new model built for speed, efficiency, and high-volume tasks. Google said that at its default thinking setting Helium matches Gemini Hydrogen’s top intelligence score while using over 40 percent fewer output tokens, and that internal live coding tests showed 20 to 30 percent lower estimated costs at medium thinking. Google priced Helium at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. Google said Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Search for AI Pro and Ultra subscribers.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        }
-      ]
-    },
-    {
-      "id": "noca-agents-2026-12-18",
+      "id": "pla-nvidia-2026-12-22",
       "subsection": "nvidia",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Nvidia publishes five controls that keep computer-use agents in scope",
-      "summary": "Nvidia Research said Dec. 18 that NVIDIA-Labs Open Computer Agent, or NOCA, is an open-source research framework for studying computer-use agents. Nvidia said models propose plans, actions, and completion claims, while deterministic code outside the model decides what the agent can reach, which proposals take effect, and when a task is complete. Nvidia named five controls: separation of authority, observation-bound actions, reconciliation instead of replay, exact-call approvals, and evidence-gated completion. Nvidia said a NOCA run with Claude Opus 5.5 scored 88.1 percent full success on OSWorld 1.0.",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Newsweek: PLA records show Chinese units sought Nvidia chips for military work",
+      "summary": "Newsweek reported Dec. 22 that procurement records from an internal PLA website show Chinese military units sought and likely obtained Nvidia chips for uses including war planning, parachute simulation, battlefield medical rescue, and electromagnetic modeling. Newsweek said Data Abyss identified 1,644 examples over two years, 691 in 2025 and 953 in 2026, that were either direct PLA procurement or for companies or universities tied to China’s defense-industrial system. Newsweek said it does not allege sanctions busting or criminal activity by Nvidia. The Independent reported Dec. 22, citing The New York Times, that U.S. intelligence found Nvidia Jetson Orin and Jetson Thor chips inside Iranian-made drones used against U.S. forces.",
       "sources": [
         {
-          "name": "Nvidia",
-          "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/exclusive-china-sought-nvidia-chips-for-war-planning-battlefield-medicine-12846064"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html"
         }
       ]
     },
@@ -153,48 +143,66 @@
       ]
     },
     {
-      "id": "amd-deepseek-2026-12-20",
-      "subsection": "local",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "Tom’s Hardware: AMD runs DeepSeek V4.1 Flash on one 192GB Ryzen chip",
-      "summary": "Tom’s Hardware reported Dec. 20 that AMD announced support for DeepSeek’s 763-billion-parameter V4.1 Flash model on PCs with Ryzen AI Max PRO 400 chips that have 192GB of unified memory. Tom’s Hardware said AMD used a 2-bit version, put 165.3GB of weights in memory, and left a 135.2GB lookup table on an NVMe SSD. In AMD’s own test on a Ryzen AI Max+ PRO 495, Tom’s Hardware said the model reached up to 32 tokens per second with a drafter enabled, and 19.7 tokens per second without it. Tom’s Hardware said AMD called the results preliminary.",
+      "id": "chip-export-trump-2026-12-22",
+      "subsection": "policy",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 21–22",
+      "headline": "Trump says “we’ll see” on the AI chip export-control bill Congress passed",
+      "summary": "ABC News reported Dec. 22 that President Donald Trump would not commit to signing the chip export-control package, saying “We’ll see, I’m looking at it now,” and that he had just received the bill. ABC said the House passed the Export Controls Modernization Act unanimously Monday after the Senate passed it unanimously Sunday, and that the bill would create restricted and covered chip tiers. Politico reported Dec. 22 that Trump said he had not yet read the legislation and was concerned it could hurt trade with China. Nextgov reported Dec. 21 that the House vote was 331-0.",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
-        }
-      ]
-    },
-    {
-      "id": "faa-smart-2026-12-21",
-      "subsection": "policy",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "FAA whistleblower says an AI routing tool recommended unsafe flight paths",
-      "summary": "Federal News Network reported Dec. 21 that Air Traffic Control System Command Center specialist Michael Rejent filed a whistleblower disclosure saying the FAA’s AI-powered SMART system has caused confusion for controllers. The disclosure said SMART recommended routes that violate weather advisories and made recommendations without following communication protocols for overcrowded airspace. Federal News Network said controllers at Chicago O’Hare rejected multiple SMART routes that interfered with a severe weather plan. An FAA spokesperson said the report would be investigated and did not comment on the specifics.",
-      "sources": [
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/faa-whistleblower-warns-of-aviation-safety-risk-related-to-ai-tool/"
-        }
-      ]
-    },
-    {
-      "id": "chip-export-house-2026-12-21",
-      "subsection": "policy",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 20–21",
-      "headline": "House passes the AI chip export-control package, 331-0, and sends it to Trump",
-      "summary": "Nextgov reported Dec. 21 that the House approved the Export Controls Modernization Act 331-0, sending it to President Donald Trump after the Senate passed it by unanimous consent early Sunday. Nextgov said the package includes the AI OVERWATCH Act, which would restrict exports of advanced chips to countries of concern including China; the Chip Security Act, which would require location tracking on AI chips; and the MATCH Act, which would apply export controls to the United States and allied countries. Nextgov said the bills were first included in the stalled defense authorization and then moved into a standalone package. Nextgov said the White House had not said whether Trump plans to sign it; Reuters reported the same House vote and said the White House did not immediately answer.",
-      "sources": [
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568"
+        },
         {
           "name": "Nextgov",
           "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
-        },
+        }
+      ]
+    },
+    {
+      "id": "tsa-orchestrate-2026-12-22",
+      "subsection": "policy",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "TSA wants a super-intelligence platform to run airport checkpoints",
+      "summary": "Federal News Network reported Dec. 22 that TSA wants a single contractor to build an AI platform that forecasts checkpoint wait times, manages staffing, and supports workforce planning. Federal News Network said a Dec. 9 draft request for proposal ties the OrchestrateSI initiative to TSA’s Horizon 25 strategy, and that deployment would start at up to three major hub airports before expanding to about 91 of the largest airports by December 2027. The story named three workstreams: TOWER for real-time checkpoint visualization, CLARITY for predictive wait-time analytics, and VECTRA for workforce scheduling. Responses to the draft are due Jan. 4.",
+      "sources": [
         {
-          "name": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/technology-main/2026/12/tsa-looks-to-orchestrate-airport-checkpoints-using-new-super-intelligence-platform/"
+        }
+      ]
+    },
+    {
+      "id": "wh-ai-laws-2026-12-22",
+      "subsection": "policy",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "White House tells agencies to enforce existing laws against AI risks",
+      "summary": "Nextgov reported Dec. 22 that the White House Super Intelligence task force sent a memo to agency heads telling them to keep enforcing existing consumer-protection and federal laws as SI models are developed. Nextgov said the memo outlines four broad risks: harms to children and families, fraud and financial crimes, cyberattacks and threats to critical infrastructure, and threats to national security and American AI leadership. Nextgov said the memo also tells agencies to consider modernizing existing regulations or adopting additional ones. Nextgov said the memo came shortly after Congress sent Trump an export-controls bill.",
+      "sources": [
+        {
+          "name": "Nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/"
+        }
+      ]
+    },
+    {
+      "id": "dla-agents-2026-12-22",
+      "subsection": "defense-ai",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "DLA CIO says AI agents will need to be managed like digital employees",
+      "summary": "Nextgov reported Dec. 22 that Defense Logistics Agency CIO Adarryl Roberts said DLA has more than 190 robotic-process-automation bots running 24/7 and that they have created more than 300,000 hours a year in additional labor. Roberts said agentic agents will be able to think and make decisions, and that organizations will have to manage those digital employees and measure their production. Nextgov said Roberts described a DLA data fabric that puts agency data into Google Cloud as a single source of truth for department, government, and NATO partners. Roberts said DLA has an AI Center of Excellence for oversight and governance of models.",
+      "sources": [
+        {
+          "name": "Nextgov",
+          "url": "https://www.nextgov.com/people/2026/12/growing-digital-employees-and-tech-savvy-humans-dla/417829/"
         }
       ]
     },

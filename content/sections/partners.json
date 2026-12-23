@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: Red Hat said Dec. 21 it will contribute OpenShift, Red Hat AI, and Ansible to the ARPA-H HARBOR medical-imaging platform. GeekWire reported Dec. 21 that Cisco acquired Crimson Ray for Splunk. AWS published EFAv5 on Dec. 21. Palo Alto Networks said Dec. 21 that Cortex XSIAM can detect threats in VMware ESXi and vCenter. StorageReview reported Dec. 21 that NetApp’s EF80L runs Lustre on the array controllers. The Army’s Dec. 18 virtualization award that includes Red Hat remains on the Army page. Dell, HPE, Google Cloud, F5, and Intel had no new qualifying announcement dated Dec. 21–22. No newly reported Army or Department of War enterprise software agreement dated Dec. 21–22 was found.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: Cisco published a Dec. 22 Secure Access post-quantum roadmap. Microsoft published a Dec. 22 Storm-3429 report on stolen Ivanti integration credentials. Newsweek reported Dec. 22 that PLA records show Chinese units sought Nvidia chips; that item is on the AI page. Red Hat’s newsroom showed no new press release dated Dec. 22–23; the Dec. 21 HARBOR item and the Dec. 18 virtualization award remain. Dell, HPE, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 22–23. No newly reported Army or Department of War enterprise software agreement dated Dec. 22–23 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,6 +57,20 @@
   ],
   "items": [
     {
+      "id": "cisco-pqc-2026-12-22",
+      "subsection": "cisco",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Cisco lays out a 2027 post-quantum roadmap for Secure Access",
+      "summary": "Cisco said Dec. 22 that Secure Access already shows TLS version, key-exchange group, and certificate signature algorithm for top destinations, and marks key exchange as safe or vulnerable for harvest-now-decrypt-later based on ML-KEM support. Cisco said a planned January 2027 update would negotiate hybrid ML-KEM when both the application and destination support it, and would prefer hybrid ML-KEM on the egress leg even if the client still uses classical key exchange. Cisco said April targets include post-quantum protection for Zero Trust Access tunnels and IPsec tunnels, plus a built-in PQC readiness report. Cisco said December 2027 targets include verifying ML-DSA signatures on server certificates, and that the dates may change.",
+      "sources": [
+        {
+          "name": "Cisco",
+          "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+        }
+      ]
+    },
+    {
       "id": "cisco-crimson-ray-2026-12-21",
       "subsection": "cisco",
       "date": "2026-12-21",
@@ -67,20 +81,6 @@
         {
           "name": "GeekWire",
           "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/"
-        }
-      ]
-    },
-    {
-      "id": "dell-nasa-cmo-2026-12-18",
-      "subsection": "dell",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Dell says NASA is testing a medical assistant on Dell Pro Precision hardware",
-      "summary": "Dell said Dec. 18 that NASA is testing a Crew Medical Officer Digital Assistant, a multimodal clinical decision-support prototype, on Dell Pro Precision mobile workstations and the Dell Pro Precision with GB10. Dell said the tests are limited to simulated environments on Earth and are meant to evaluate how crews could reach medical information when communication with Earth is delayed or unavailable. Dell said the same approach could later inform healthcare in rural communities, disaster zones, and military environments. Dell said Dell Pro Precision 16 laptops provide the local computing environment for the current tests.",
-      "sources": [
-        {
-          "name": "Dell",
-          "url": "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge"
         }
       ]
     },
@@ -127,6 +127,20 @@
       ]
     },
     {
+      "id": "microsoft-storm-2026-12-22",
+      "subsection": "microsoft",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Microsoft says Storm-3429 used stolen Ivanti secrets to enter customer tenants",
+      "summary": "Microsoft said Dec. 22 that since Dec. 18 its Defender Experts investigated a campaign targeting Ivanti service principals and application integrations in Microsoft Entra ID tenants. Microsoft said Ivanti confirmed that a database storing credentials customers shared with Ivanti ITSM was accessed, and that Microsoft tracks the actor as Storm-3429 and assesses that it used an agentic offensive framework. Microsoft said the actor signed in with client secrets, mapped users and applications through Microsoft Graph, searched mailboxes, and in some tenants added secrets and certificates to other applications. Microsoft said the affected applications are registered in customer tenants and cannot be disabled or rotated by Ivanti.",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      ]
+    },
+    {
       "id": "microsoft-pqc-partner-2026-12-18",
       "subsection": "microsoft",
       "date": "2026-12-18",
@@ -137,20 +151,6 @@
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
-        }
-      ]
-    },
-    {
-      "id": "palo-clutch-2026-12-17",
-      "subsection": "paloalto",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "Palo Alto Networks says it intends to acquire Clutch Security for AI-agent identity",
-      "summary": "Palo Alto Networks said Dec. 17 that it intends to acquire Clutch Security, which discovers AI agents and maps the non-human, agentic, and human identities those agents use. Palo Alto Networks said Clutch will be natively integrated into Prisma AIRS after closing, to provide continuous discovery, identity-centric risk assessment, and remediation. Chief Product and Technology Officer Lee Klarich said most enterprises lack visibility into where AI agents are running or which identities they use. The company said the transaction is expected to close in its fiscal third quarter of 2027, subject to customary conditions, and it did not disclose a price.",
-      "sources": [
-        {
-          "name": "Palo Alto Networks",
-          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: WWT published a Dec. 20 post on NSPM-19, the White House memo that gives federal civilian agencies dated cyber inventory and assessment deadlines. The post says the memo excludes the military departments and national security systems, which it says are governed by NSPM-12. No WWT press release dated Dec. 21–22 was opened. The Dec. 17 NX-OS post, the Dec. 16 GTC Washington post, and the Dec. 15 Crogl Project Griffin note remain. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: Horizon3 said Dec. 22 that WWT used NodeZero in an autonomous pentest that confirmed access to a client OpenAI account 2 minutes and 10 seconds after exploiting a vulnerable web application. No new WWT blog post dated Dec. 22–23 was opened on wwt.com. The Dec. 20 NSPM-19 post, the Dec. 17 NX-OS post, the Dec. 16 GTC Washington post, and the Dec. 15 Crogl Project Griffin note remain. The leadership, conference, and signal-mapping subsections are empty.",
   "subsections": [
     {
       "id": "content",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "wwt-nodezero-2026-12-22",
+      "subsection": "content",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Horizon3 says WWT used NodeZero to reach a client AI account in minutes",
+      "summary": "Horizon3 said Dec. 22 that World Wide Technology used NodeZero in a real autonomous pentest that confirmed AI account compromise 2 minutes and 10 seconds after the first exploit of a vulnerable web application. Horizon3 said NodeZero exploited CVE-2025-55182 in React Server Components, recovered an OpenAI API key stored in a plaintext .env file, and used the key to access the client’s OpenAI account. Horizon3 said the exposure originated in the application environment and that the test did not identify a flaw in OpenAI’s systems. WWT Vice President of Global Cyber Chris Konrad said AI keys are identities with access and spending authority, and that organizations need to know which systems can expose those credentials.",
+      "sources": [
+        {
+          "name": "Horizon3",
+          "url": "https://horizon3.ai/news/press-release/wwt-used-horizon3s-nodezero-to-compromise-an-ai-account-2-minutes-10-seconds-after-first-exploit/"
+        }
+      ]
+    },
     {
       "id": "wwt-nspm19-2026-12-20",
       "subsection": "content",
@@ -67,20 +81,6 @@
         {
           "name": "WWT",
           "url": "https://www.wwt.com/blog/nvidia-gtc-dc-five-insights-for-putting-ai-into-production"
-        }
-      ]
-    },
-    {
-      "id": "crogl-griffin-2026-12-15",
-      "subsection": "content",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Crogl says it will pair with WWT on the Army’s Project Griffin",
-      "summary": "Crogl said Dec. 15 that it is partnering with World Wide Technology on the Army’s Project Griffin, which Crogl described as an effort to accelerate autonomous cyber defense. Crogl said it and WWT will build API- and MCP-based integrations that connect AI agents to the security tools and data Army cyber defenders use, and that WWT is one of two companies selected after a competition that drew 108 submissions and 10 finalists. Crogl said Army requirements call for autonomous defensive actions only within limits set by human operators, and for a complete automated audit trail. Crogl said the work follows its selection for the Air Force AI-EESOC program, also with WWT, supporting the 33rd Cyberspace Operations Squadron.",
-      "sources": [
-        {
-          "name": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421616/0/en/crogl-expands-u-s-military-cyber-defense-work-through-army-s-project-griffin.html"
         }
       ]
     }

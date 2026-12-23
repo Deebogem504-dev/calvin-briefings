@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: Congress passed a standalone AI chip export-control package and sent it to the president; that item is on the AI page. Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, General Atomics’ Reaper restart, and Epirus’s mobile Leonidas award remain. No new space-enabled item dated Dec. 21–22 was opened. The compute and space subsections are empty.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: Tom’s Hardware reported Dec. 22 that Phison put post-quantum cryptography into mass-produced E28 and E37T SSD controllers. DefenseScoop reported Dec. 22 that the Army asked industry for autonomous runway-independent resupply drones; that item is on the Army page. Defense News published a Dec. 22 Reuters analysis of China’s orbital missile test; that item is on the DOW page. Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, General Atomics’ Reaper restart, and Epirus’s mobile Leonidas award remain. The compute subsection is empty.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "phison-pqc-2026-12-22",
+      "subsection": "quantum",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Tom’s Hardware: Phison ships post-quantum crypto on E28 and E37T SSD controllers",
+      "summary": "Tom’s Hardware reported Dec. 22 that Phison has built post-quantum cryptography into several SSD controllers, with PQC-enabled PCIe 5.0 E28 and E37T parts already in full mass production. Tom’s Hardware said the E28 supports LMS firmware signatures, ML-DSA-87, and ML-KEM-1024, and that NIST’s database lists a CAVP certificate for those algorithms. The story said the E37T supports ML-DSA-87, ML-KEM-1024, and PQC secure boot, while NIST currently lists ML-DSA but not ML-KEM for that controller. Tom’s Hardware said Phison is still developing FIPS 140-3 firmware, the certification government buyers look for, and that drive makers still have to ship PQC self-encrypting firmware.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start"
+        }
+      ]
+    },
     {
       "id": "microsoft-pqc-2026-12-18",
       "subsection": "quantum",
@@ -81,6 +95,20 @@
         {
           "name": "Epirus",
           "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
+        }
+      ]
+    },
+    {
+      "id": "china-orbital-tech-2026-12-22",
+      "subsection": "space",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Reuters: China’s Shiyan-33 fired a missile from orbit in October",
+      "summary": "Defense News published a Dec. 22 Reuters analysis saying a secretive Chinese satellite, Shiyan-33, fired a missile from orbit in October. Reuters said the missile burned up in Earth’s atmosphere without striking any of the test missiles launched from the ground. The Pentagon told Reuters that in late October China tested a space-based missile defense system by launching a missile from an orbital platform. Reuters said China has not acknowledged the test.",
+      "sources": [
+        {
+          "name": "Defense News",
+          "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/"
         }
       ]
     }

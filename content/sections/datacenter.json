@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 15–22, 2026",
-  "readFirst": "Covers Dec. 15–22. New: Sen. Tammy Baldwin asked the Army on Dec. 21 to halt data-center planning at Fort McCoy. AWS published EFAv5 details on Dec. 21, including 1.6 Tbps per GPU on Vera Rubin UltraServers. StorageReview reported Dec. 21 that NetApp’s EF80L runs Lustre on the array controllers. The Army’s Feb. 2 land-lease deadline remains. No new Army data-center award dated Dec. 21–22 was opened. Cisco had no new qualifying networking announcement dated Dec. 21–22 beyond the Partners page.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 15–23, 2026",
+  "readFirst": "Covers Dec. 15–23. New: Tom’s Hardware reported Dec. 22 that Amazon, X-energy, and Vistra agreed to study 12 small modular reactors at Beaver Valley in Pennsylvania. Wisconsin Public Radio reported Dec. 22 that an Army spokesperson said the service will respond directly to Sen. Baldwin on the Fort McCoy data-center request and is still in the early stages. Cisco’s Dec. 22 Secure Access post-quantum roadmap is on the Partners page. The Army’s Feb. 2 land-lease deadline remains. No new Army data-center award dated Dec. 22–23 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -59,14 +59,18 @@
     {
       "id": "mccoy-dc-2026-12-21",
       "subsection": "capacity",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 21–22",
       "headline": "Baldwin asks the Army to halt data-center plans at Fort McCoy",
-      "summary": "Sen. Tammy Baldwin said Dec. 21 that she asked Acting Army Secretary Adam Telle to halt plans for a data center at Fort McCoy in Monroe County, Wisconsin. Baldwin said the Army issued a Nov. 19 request for proposals to lease land at nine installations, including Fort McCoy, without consulting Wisconsin officials. She said the Monroe County Board voted in July 2026 for an 18-month moratorium on medium and large data-center zoning permits. Baldwin asked for answers by Jan. 11, 2027, including how the Army will weigh community opposition and water use.",
+      "summary": "Sen. Tammy Baldwin said Dec. 21 that she asked Acting Army Secretary Adam Telle to halt plans for a data center at Fort McCoy in Monroe County, Wisconsin. Baldwin said the Army issued a Nov. 19 request for proposals to lease land at nine installations, including Fort McCoy, without consulting Wisconsin officials. Wisconsin Public Radio reported Dec. 22 that an Army spokesperson said the service will respond directly to members of Congress and is still in the early stages. WPR said Baldwin asked for answers by Jan. 11, 2027, and that Monroe County said its July data-center moratorium does not apply to federal land.",
       "sources": [
         {
           "name": "Sen. Tammy Baldwin",
           "url": "https://www.baldwin.senate.gov/news/press-releases/news-baldwin-demands-army-halt-plans-for-data-center-at-fort-mccoy"
+        },
+        {
+          "name": "Wisconsin Public Radio",
+          "url": "https://www.wpr.org/news/baldwin-army-brakes-proposed-data-center-fort-mccoy"
         }
       ]
     },
@@ -89,6 +93,24 @@
       ]
     },
     {
+      "id": "amazon-smr-2026-12-22",
+      "subsection": "power",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 21–22",
+      "headline": "Amazon backs a 12-reactor SMR feasibility study at Beaver Valley",
+      "summary": "Tom’s Hardware reported Dec. 22, citing an X-energy press release, that X-energy signed a third agreement with Amazon to jointly develop 12 Xe-100 small modular reactors at Vistra’s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. Tom’s Hardware said each Xe-100 could output as much as 80 megawatts, for up to 960 megawatts of potential capacity beside the site’s existing 1,872-megawatt reactors. The story said the deal focuses on feasibility and permitting so Amazon and Vistra can make a final investment decision before construction. Tom’s Hardware said Amazon also signed a 20-year agreement to purchase power from the existing reactors.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+        },
+        {
+          "name": "X-energy",
+          "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
+        }
+      ]
+    },
+    {
       "id": "anax-grc-2026-12-18",
       "subsection": "power",
       "date": "2026-12-18",
@@ -99,20 +121,6 @@
         {
           "name": "Data Center Dynamics",
           "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/"
-        }
-      ]
-    },
-    {
-      "id": "gas-plants-dc-2026-12-20",
-      "subsection": "power",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "Tom’s Hardware: 130 planned data-center gas plants could rival Canada’s 2024 emissions",
-      "summary": "Tom’s Hardware reported Dec. 20, citing Grist, that 130 gas-fired projects proposed for data centers could generate 191 gigawatts, according to the Environmental Integrity Project. Tom’s Hardware said that count is up from 74 proposed plants in April 2026, or as many as 56 new plants in eight months. Tom’s Hardware said the emissions estimate assumes every project is built and runs at 100 percent, and that BloombergNEF’s projection is roughly half because not all plants will be built or run at full capacity. Tom’s Hardware said developers are turning to on-site gas because grid connections are delayed.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
         }
       ]
     },

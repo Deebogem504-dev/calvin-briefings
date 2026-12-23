@@ -3,50 +3,50 @@
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 21",
-      "headline": "Australia places the first partner order on the Army drone marketplace",
-      "item": "australia-uas-marketplace-2026-12-21",
-      "href": "army.html#contracts"
-    },
-    {
-      "section": "budget",
-      "label": "BUDGET",
-      "dateLabel": "Dec 21",
-      "headline": "Senate adjourns without the defense policy bill",
-      "item": "ndaa-adjourn-2026-12-21",
-      "href": "budget.html#ndaa"
-    },
-    {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 21",
-      "headline": "House passes the AI chip export-control package, 331-0",
-      "item": "chip-export-house-2026-12-21",
-      "href": "ai.html#policy"
+      "dateLabel": "Dec 23",
+      "headline": "G-6 Rey says the Army is moving from network-centric to data-centric defense",
+      "item": "data-forum-2026-12-23",
+      "href": "army.html#network"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 21",
-      "headline": "Ivanti suspends ITSM cloud after an AI-assisted credential attack",
-      "item": "ivanti-itsm-2026-12-21",
-      "href": "cyber.html#incidents"
+      "dateLabel": "Dec 22",
+      "headline": "CISA adds exploited ServiceNow and Apple flaws, due Dec. 25",
+      "item": "kev-servicenow-apple-2026-12-22",
+      "href": "cyber.html#kev"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 21",
-      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-      "item": "opus-sonnet-56-2026-12-21",
-      "href": "ai.html#anthropic"
+      "dateLabel": "Dec 22",
+      "headline": "Trump says “we’ll see” on the AI chip export-control bill",
+      "item": "chip-export-trump-2026-12-22",
+      "href": "ai.html#policy"
     },
     {
       "section": "dow",
       "label": "DOW",
       "dateLabel": "Dec 22",
-      "headline": "SOUTHCOM says U.S. forces are training near Cuba",
-      "item": "cuba-drills-2026-12-22",
-      "href": "dow.html#ops"
+      "headline": "Reuters: China fired a missile from orbit; Golden Dome race intensifies",
+      "item": "china-orbital-2026-12-22",
+      "href": "dow.html#goldendome"
+    },
+    {
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 22–23",
+      "headline": "Ivanti commercial ITSM stays down; Microsoft tracks Storm-3429",
+      "item": "ivanti-itsm-2026-12-21",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "datacenter",
+      "label": "DC/NET",
+      "dateLabel": "Dec 22",
+      "headline": "Amazon backs a 12-reactor SMR study at Beaver Valley",
+      "item": "amazon-smr-2026-12-22",
+      "href": "datacenter.html#power"
     }
   ]
 }

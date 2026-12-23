@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-22",
-  "covers": "Dec 16–22, 2026",
-  "readFirst": "Covers Dec. 16–22. New: Ivanti said it suspended all ITSM cloud environments after an automated attack that it said used AI tooling, including ARTEX, and told customers to rotate credentials. The Record reported Dec. 21 that Quest Diagnostics told the SEC a cyberattack exposed data on 2.45 million people. Federal News Network reported Dec. 21 that the Senate left without confirming Kirsten Davies as national cyber director or Michael LoSapio as CISA director. CISA’s catalog version remained 2026.12.18, with no addition on Dec. 19, 20, 21, or 22 as of this morning. The Dec. 18 Mitel KEV item is off this page because the federal due date passed and no new exploitation news was opened. No new Army network incident was opened.",
+  "compiled": "2026-12-23",
+  "covers": "Dec 18–23, 2026",
+  "readFirst": "Covers Dec. 18–23. New: CISA added two known exploited vulnerabilities on Dec. 22, a ServiceNow AI Platform sandbox escape and an Apple iOS and iPadOS MobileBackup flaw, both with a federal due date of Dec. 25. Ivanti updated its ITSM advisory through Dec. 23, saying commercial cloud environments remain suspended, hundreds of customers reported attempted exploitation, and the FedRAMP environment is still online. Microsoft said Dec. 22 that it tracks the related activity as Storm-3429 and that attackers used stolen Ivanti integration secrets to sign in to customer Entra ID tenants. CISA’s catalog version is 2026.12.22. No Dec. 23 KEV addition was posted as of this morning. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,12 +25,38 @@
   ],
   "items": [
     {
+      "id": "kev-servicenow-apple-2026-12-22",
+      "subsection": "kev",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "CISA adds exploited ServiceNow and Apple flaws, both due Dec. 25",
+      "summary": "CISA said Dec. 22 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-138442, a ServiceNow AI Platform unsafe-reflection flaw, and CVE-2026-145459, an Apple iOS and iPadOS SQL-injection flaw. CISA’s catalog, version 2026.12.22, lists a federal due date of Dec. 25, 2026, for both entries and lists ransomware use as unknown. ServiceNow’s advisory says CVE-2026-138442 is a sandbox escape that could let an unauthenticated user execute arbitrary code, and that ServiceNow detected limited exploitation before remediation. Apple said iOS 27.3.1 and iPadOS 27.3.1, released Dec. 21, address CVE-2026-145459, and that the issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before 27.3.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "ServiceNow",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        },
+        {
+          "name": "Apple",
+          "url": "https://support.apple.com/en-us/150281"
+        }
+      ]
+    },
+    {
       "id": "kev-acronis-2026-12-18",
       "subsection": "kev",
       "date": "2026-12-18",
       "dateLabel": "Dec 18",
       "headline": "CISA’s Acronis Backup flaws stay on the exploited list, due Jan. 1",
-      "summary": "CISA’s Known Exploited Vulnerabilities catalog, still at version 2026.12.18 on the morning of Dec. 22, lists two Acronis Backup plugin flaws added Dec. 18 with a federal due date of Jan. 1, 2027. The catalog says CVE-2026-152070 is an improper-authorization flaw and CVE-2026-152079 is an OS command-injection flaw, both in the Acronis Backup plugin for cPanel and WHM and both allowing local privilege escalation. The catalog lists ransomware use as unknown for both entries. CISA’s Dec. 18 alert said the additions were based on evidence of active exploitation. The eight Mitel entries from the same day had a Dec. 21 due date.",
+      "summary": "CISA’s Known Exploited Vulnerabilities catalog, at version 2026.12.22 on the morning of Dec. 23, lists two Acronis Backup plugin flaws added Dec. 18 with a federal due date of Jan. 1, 2027. The catalog says CVE-2026-152070 is an improper-authorization flaw and CVE-2026-152079 is an OS command-injection flaw, both in the Acronis Backup plugin for cPanel and WHM and both allowing local privilege escalation. The catalog lists ransomware use as unknown for both entries. CISA’s Dec. 18 alert said the additions were based on evidence of active exploitation.",
       "sources": [
         {
           "name": "CISA",
@@ -45,14 +71,18 @@
     {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 17–21",
-      "headline": "Ivanti suspends ITSM cloud after an AI-assisted credential attack",
-      "summary": "Ivanti said it suspended all IT Service Management cloud environments to contain a security incident. Ivanti said the first activity was recorded Dec. 17 in the WAZ environment, and that on Dec. 20 it saw suspicious logins in additional environments initially originating from Hong Kong and Singapore. Ivanti said the attack was automated with AI tooling, including at least ARTEX, abused legitimate functionality, and that it does not currently believe a zero-day was used. Ivanti said credentials harvested in the attack were used on a limited number of customer environments and told customers to rotate secrets, including Microsoft Entra ID application secrets used to connect Ivanti to Microsoft 365.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 17–23",
+      "headline": "Ivanti commercial ITSM stays down; Microsoft tracks Storm-3429 tenant abuse",
+      "summary": "Ivanti’s advisory, last modified Dec. 23, says all commercial ITSM cloud environments remain suspended and that there is no estimated restoration time. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said the ITSM FedRAMP environment has not been taken offline, does not share resources with the commercial landscape, and has shown no impact so far. Microsoft said Dec. 22 that it tracks the activity as Storm-3429, that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets, and that organizations must rotate those secrets themselves because the applications are registered in customer tenants.",
       "sources": [
         {
           "name": "Ivanti",
           "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
         }
       ]
     },
@@ -81,20 +111,6 @@
         {
           "name": "Ars Technica",
           "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
-        }
-      ]
-    },
-    {
-      "id": "clearance-sales-2026-12-18",
-      "subsection": "incidents",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Justice Department charges five in an alleged scheme to sell security clearances",
-      "summary": "Federal News Network reported Dec. 18, citing the Associated Press, that the Justice Department alleged two Navy employees led a scheme selling high-level security clearances to more than 1,000 people. The story said five people were arrested Thursday, including two security specialists at Naval Facilities Engineering Systems Command and three government contractors. Prosecutors said hundreds of buyers used fraudulently obtained clearances for jobs in Treasury, Interior, the Federal Reserve, FDA, Social Security, defense agencies, and the Justice Department. The story said about 240 people were actively using those clearances in government roles as of Thursday.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/intelligence-community/2026/12/justice-department-charges-5-in-massive-breach-of-security-clearance-system/"
         }
       ]
     },
