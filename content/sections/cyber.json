@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-23",
-  "covers": "Dec 18–23, 2026",
-  "readFirst": "Covers Dec. 18–23. New: CISA added two known exploited vulnerabilities on Dec. 22, a ServiceNow AI Platform sandbox escape and an Apple iOS and iPadOS MobileBackup flaw, both with a federal due date of Dec. 25. Ivanti updated its ITSM advisory through Dec. 23, saying commercial cloud environments remain suspended, hundreds of customers reported attempted exploitation, and the FedRAMP environment is still online. Microsoft said Dec. 22 that it tracks the related activity as Storm-3429 and that attackers used stolen Ivanti integration secrets to sign in to customer Entra ID tenants. CISA’s catalog version is 2026.12.22. No Dec. 23 KEV addition was posted as of this morning. No new Army network incident was opened.",
+  "compiled": "2026-12-24",
+  "covers": "Dec 18–24, 2026",
+  "readFirst": "Covers Dec. 18–24. New: CISA added four known exploited vulnerabilities on Dec. 23, two in Quantum CatDV Server and two in Six Apart Movable Type, all with a federal due date of Dec. 26. The Dec. 22 ServiceNow and Apple KEVs remain, with a due date of Dec. 25. Ivanti’s advisory, last modified Dec. 23, still says commercial ITSM cloud environments are suspended and that the FedRAMP environment has not been taken offline. Tom’s Hardware reported Dec. 23 on an Okta report about a China-aligned cluster using ARTEX against chipmakers and government agencies. CISA’s catalog version is 2026.12.23. No Dec. 24 KEV addition was posted as of this morning. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,32 @@
     }
   ],
   "items": [
+    {
+      "id": "kev-catdv-movable-2026-12-23",
+      "subsection": "kev",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "CISA adds exploited CatDV and Movable Type flaws, all due Dec. 26",
+      "summary": "CISA said Dec. 23 that it added four vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-125615 and CVE-2026-144980 in Six Apart Movable Type, and CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. CISA’s catalog, version 2026.12.23, lists a federal due date of Dec. 26, 2026, for all four entries. Six Apart said CVE-2026-125615 is an OS command injection in the Movable Type installation wizard and that fixed releases 9.3.2, 9.0.12, and 8.8.8 shipped Dec. 1. Quantum’s CatDV downloads page calls CatDV Server 10.8.1 a mandatory security update for newly identified vulnerabilities.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Six Apart",
+          "url": "https://www.movabletype.org/news/2026/12/mt-932-released.html"
+        },
+        {
+          "name": "Quantum",
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+        }
+      ]
+    },
     {
       "id": "kev-servicenow-apple-2026-12-22",
       "subsection": "kev",
@@ -51,30 +77,12 @@
       ]
     },
     {
-      "id": "kev-acronis-2026-12-18",
-      "subsection": "kev",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "CISA’s Acronis Backup flaws stay on the exploited list, due Jan. 1",
-      "summary": "CISA’s Known Exploited Vulnerabilities catalog, at version 2026.12.22 on the morning of Dec. 23, lists two Acronis Backup plugin flaws added Dec. 18 with a federal due date of Jan. 1, 2027. The catalog says CVE-2026-152070 is an improper-authorization flaw and CVE-2026-152079 is an OS command-injection flaw, both in the Acronis Backup plugin for cPanel and WHM and both allowing local privilege escalation. The catalog lists ransomware use as unknown for both entries. CISA’s Dec. 18 alert said the additions were based on evidence of active exploitation.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        }
-      ]
-    },
-    {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
       "date": "2026-12-23",
       "dateLabel": "Dec 17–23",
-      "headline": "Ivanti commercial ITSM stays down; Microsoft tracks Storm-3429 tenant abuse",
-      "summary": "Ivanti’s advisory, last modified Dec. 23, says all commercial ITSM cloud environments remain suspended and that there is no estimated restoration time. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said the ITSM FedRAMP environment has not been taken offline, does not share resources with the commercial landscape, and has shown no impact so far. Microsoft said Dec. 22 that it tracks the activity as Storm-3429, that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets, and that organizations must rotate those secrets themselves because the applications are registered in customer tenants.",
+      "headline": "Ivanti commercial ITSM stays down; FedRAMP environment is still online",
+      "summary": "Ivanti’s advisory, last modified Dec. 23, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said the ITSM FedRAMP environment has not been taken offline, does not share resources with the commercial landscape, and has shown no impact so far. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
       "sources": [
         {
           "name": "Ivanti",
@@ -101,16 +109,20 @@
       ]
     },
     {
-      "id": "state-offline-2026-12-18",
-      "subsection": "incidents",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "State Department takes some systems offline after a potential security incident",
-      "summary": "Ars Technica reported Dec. 18, citing an internal memo obtained by Reuters, that the State Department took some of its systems offline after an undisclosed potential security incident. Ars said the department’s Cyber Incident Response Team investigation is ongoing, and that affected systems are expected to stay offline during investigation and remediation. A State Department spokesperson told ABC News the department was aggressive in patching after the NemesIIS disclosure. Ars said the department has not confirmed whether the incident is related to NemesIIS or whether any intrusion occurred.",
+      "id": "okta-artex-2026-12-23",
+      "subsection": "trends",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 17–23",
+      "headline": "Okta tracks a China-aligned ARTEX cluster hitting chipmakers and agencies",
+      "summary": "Okta said Dec. 17 that it is tracking threat cluster O-UNC-103, which is using agentic offensive frameworks including ARTEX against organizations concentrated in the U.S. semiconductor and media industries. Okta assessed that the cluster is likely aligned with the interests of the People’s Republic of China, based mainly on targeting. Okta said the most common feature of the compromises was possession of credentials for highly privileged accounts, and that multifactor authentication was not required in policy in every intrusion where a password provided access. Tom’s Hardware reported Dec. 23 that Okta described two attack phases, one aimed at semiconductor firms and another at U.S. government regulators, think tanks, telecom carriers, and media organizations.",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+          "name": "Okta",
+          "url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
         }
       ]
     },

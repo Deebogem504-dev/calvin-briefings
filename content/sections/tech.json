@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-23",
-  "covers": "Dec 15–23, 2026",
-  "readFirst": "Covers Dec. 15–23. New: Tom’s Hardware reported Dec. 22 that Phison put post-quantum cryptography into mass-produced E28 and E37T SSD controllers. DefenseScoop reported Dec. 22 that the Army asked industry for autonomous runway-independent resupply drones; that item is on the Army page. Defense News published a Dec. 22 Reuters analysis of China’s orbital missile test; that item is on the DOW page. Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, General Atomics’ Reaper restart, and Epirus’s mobile Leonidas award remain. The compute subsection is empty.",
+  "compiled": "2026-12-24",
+  "covers": "Dec 15–24, 2026",
+  "readFirst": "Covers Dec. 15–24. New: Janes reported Dec. 23 that KrateoSky will deliver 360 Vampire K2 drones to the Defense Department starting in March 2027; that item is on the Army page. Tom’s Hardware’s Dec. 22 Phison post-quantum SSD controllers, Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s mobile Leonidas award remain. The compute subsection is empty. No new Army quantum or space award dated Dec. 23–24 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -71,16 +71,16 @@
       ]
     },
     {
-      "id": "reaper-restart-2026-12-15",
+      "id": "vampire-k2-tech-2026-12-23",
       "subsection": "autonomy",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "General Atomics reopens the Reaper line with its own money",
-      "summary": "Breaking Defense reported Dec. 15 that General Atomics Aeronautical Systems is investing its own funds to reopen the MQ-9A Reaper production line in San Diego, which the company said closed last year for lack of demand. Breaking Defense said the company estimates up to $250 million of its own investment and another $350 million in at-risk forecast expenditures to rebuild the supply chain. Spokesperson C. Mark Brinkley said the line is open and is building the existing Block 5, and that a proposed Block 10 and the company’s Wildfire candidate for the Massed Modular Aircraft program are separate efforts. Breaking Defense said military officials have described a Reaper as costing up to $50 million depending on payload, and have set a goal of about $10 million for the Massed Modular Aircraft air vehicle without mission equipment.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 22–23",
+      "headline": "Janes: Vampire K2 is a sub-55-pound quadcopter for the Drone Dominance buy",
+      "summary": "Janes reported Dec. 23 that KrateoSky is partnering with SkyFall to produce the Vampire unmanned aircraft for the Defense Department Drone Dominance program. KrateoSky’s LisaMarie Cheney told Janes the company will deliver the first 180 systems in March 2027 and complete a 360-system order in April. Cheney said the Vampire K2 is a quadcopter weighing less than 55 pounds, because a hexacopter is hard for a soldier to carry. She said the U.S. design replaced cameras, motors, gimbals, and batteries with non-Chinese parts.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/"
+          "name": "Janes",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/krateosky-details-us-variant-of-skyfall-vampire"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-23",
-  "covers": "Dec 15–23, 2026",
-  "readFirst": "Covers Dec. 15–23. New: Cisco published a Dec. 22 Secure Access post-quantum roadmap. Microsoft published a Dec. 22 Storm-3429 report on stolen Ivanti integration credentials. Newsweek reported Dec. 22 that PLA records show Chinese units sought Nvidia chips; that item is on the AI page. Red Hat’s newsroom showed no new press release dated Dec. 22–23; the Dec. 21 HARBOR item and the Dec. 18 virtualization award remain. Dell, HPE, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 22–23. No newly reported Army or Department of War enterprise software agreement dated Dec. 22–23 was found.",
+  "compiled": "2026-12-24",
+  "covers": "Dec 15–24, 2026",
+  "readFirst": "Covers Dec. 15–24. New: Palo Alto Networks said Dec. 23 that it intends to acquire Terra Security. Cisco published a Dec. 23 post on detecting memory poisoning in AI agents. Red Hat published a Dec. 22 advisory for CVE-2026-11599 in OpenShift AI. Red Hat’s newsroom showed no new press release dated Dec. 23–24; the Dec. 21 HARBOR item and the Dec. 18 Army virtualization award remain. Dell, HPE, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 23–24. No newly reported Army or Department of War enterprise software agreement dated Dec. 23–24 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -71,16 +71,16 @@
       ]
     },
     {
-      "id": "cisco-crimson-ray-2026-12-21",
+      "id": "cisco-quarry-2026-12-23",
       "subsection": "cisco",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "GeekWire: Cisco acquires Crimson Ray for its Splunk unit",
-      "summary": "GeekWire reported Dec. 21 that Cisco acquired Crimson Ray, an AI security startup founded in June 2026, and that the team is joining Cisco’s Splunk business unit. GeekWire said financial terms were not disclosed. The story said Splunk general manager Kamal Hathi announced the deal on LinkedIn Dec. 10. GeekWire said Crimson Ray built software that pulls information from a company’s security systems into one workspace so analysts can investigate alerts and turn a finished investigation into a repeatable agent.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Cisco expands Project Quarry to detect memory poisoning in AI agents",
+      "summary": "Cisco said Dec. 23 that Project Quarry, its open-source detection language for AI agents, can now use declared inputs to connect an agent’s reading of outside content to a later memory write. Cisco said an injected instruction written to memory can shape later sessions, other users of the same agent, and tool calls after the original document is gone. The post said a scanner that inspects only the conversation can miss a memory write that happens through a store or script. Cisco walked through a LangChain support-agent example in which a poisoned ticket write to a refund account is refused when the guard is enabled.",
       "sources": [
         {
-          "name": "GeekWire",
-          "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/"
+          "name": "Cisco",
+          "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents"
         }
       ]
     },
@@ -113,16 +113,16 @@
       ]
     },
     {
-      "id": "nvidia-entity-list-2026-12-20",
+      "id": "nvidia-512m-partner-2026-12-23",
       "subsection": "nvidia",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "Tom’s Hardware: Commerce adds three Japanese AI firms to the Entity List",
-      "summary": "Tom’s Hardware reported Dec. 20 that the Commerce Department added Tokyo-based Ubitus, Visual Technology, and NHP Solution to its Entity List, as part of a batch of 47 entities. Tom’s Hardware said the agency alleged the companies were involved in AI chip diversion and did not disclose which transactions or destinations were involved. Tom’s Hardware said Ubitus received an Nvidia investment in 2024 and a Japanese government grant to build a data center using Nvidia chips. Tom’s Hardware said the listing makes it difficult for the firms to acquire controlled technologies such as Nvidia B300 chips.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Tom’s Hardware: filings show $512 million in Chinese deals for restricted Nvidia chips",
+      "summary": "Tom’s Hardware reported Dec. 23, citing a CBS News investigation, that 23 deals signed between 2023 and August 2026 covered Nvidia AI hardware under U.S. export controls, with a combined value of $512.1 million. Tom’s Hardware said the chips included A100, H200, and Blackwell Ultra B300 GPUs, and that at least $177.5 million worth of hardware was delivered. The story said it is unclear which deals violated export controls, because some companies apparently acquired licenses. Tom’s Hardware said the chip-export package passed by Congress is on President Trump’s desk.",
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls"
         }
       ]
     },
@@ -141,16 +141,16 @@
       ]
     },
     {
-      "id": "microsoft-pqc-partner-2026-12-18",
-      "subsection": "microsoft",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Microsoft says critical products should reach hybrid post-quantum crypto by 2027",
-      "summary": "Microsoft said Dec. 18 that it is accelerating the target to transition critical products and services to hybrid cryptography to the end of 2027. Microsoft said it will introduce new secure-cryptography and PQC readiness initiatives in Microsoft Security Exposure Management and Microsoft Perception in early 2027, to inventory certificates, algorithms, libraries, and dependencies. Microsoft said it joined the Post-Quantum Cryptography Alliance and recently joined Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI, and Oracle in a joint statement supporting faster post-quantum adoption. Microsoft said a roadmap update is planned for late January 2027.",
+      "id": "pan-terra-2026-12-23",
+      "subsection": "paloalto",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Palo Alto Networks says it intends to acquire Terra Security",
+      "summary": "Palo Alto Networks said Dec. 23 that it intends to acquire Terra Security, which it described as a pioneer in agentic offensive security. The company said Terra unifies exposure validation, continuous penetration testing, and red teaming, and that it is already available with Unit 42 Continuous Frontier AI Defense. Palo Alto Networks said Terra will integrate natively into Cortex after the close. The company said the transaction is expected to close in its fiscal third quarter of 2027, subject to customary closing conditions.",
       "sources": [
         {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+          "name": "Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
         }
       ]
     },
@@ -183,6 +183,24 @@
       ]
     },
     {
+      "id": "redhat-rhoai-2026-12-22",
+      "subsection": "other",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22",
+      "headline": "Red Hat rates an OpenShift AI token-theft flaw as Important, CVSS 9.9",
+      "summary": "Red Hat said CVE-2026-11599 is an Important flaw in the Red Hat OpenShift AI odh-model-controller. Red Hat said the controller processes a URL annotation from InferenceService resources without proper validation, and that a user with standard edit permissions can set the annotation to an attacker-controlled URL. Red Hat said that action causes the controller to send its service-account bearer token to the attacker, enabling privilege escalation to cluster-admin. Red Hat’s Dec. 22 advisory RHSA-2026:121471 lists the fix in RHOAI 2.25.15 and says the issue affects deployments with the Model Registry component enabled.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://access.redhat.com/security/cve/cve-2026-11599"
+        },
+        {
+          "name": "Red Hat",
+          "url": "https://access.redhat.com/errata/RHSA-2026:121471"
+        }
+      ]
+    },
+    {
       "id": "redhat-harbor-2026-12-21",
       "subsection": "other",
       "date": "2026-12-21",
@@ -207,24 +225,6 @@
         {
           "name": "Red Hat",
           "url": "https://access.redhat.com/kb/7151216"
-        }
-      ]
-    },
-    {
-      "id": "redhat-pqc-2026-12-18",
-      "subsection": "other",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 16–18",
-      "headline": "Red Hat launches a no-cost post-quantum readiness review",
-      "summary": "Red Hat’s Friday Five on Dec. 18 said the company launched a no-cost Post-Quantum Cryptography Readiness Review through Red Hat Consulting, to inventory cryptographic dependencies, assess a Red Hat estate, and produce a prioritized migration plan. A Red Hat overview dated Dec. 16 says the no-charge review gives leaders a baseline inventory, an analysis of product readiness, and a migration and upgrade plan. That overview says current Red Hat Enterprise Linux, OpenShift, and Ansible Automation Platform releases include post-quantum capabilities that vary by product, version, and component, and that Red Hat is pairing the work with IBM. It also says Red Hat Consulting validates NIST-standardized algorithms during those migrations.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat"
-        },
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/resources/navigate-quantum-safe-cryptography-overview"
         }
       ]
     }

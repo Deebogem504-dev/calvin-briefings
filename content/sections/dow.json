@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-23",
-  "covers": "Dec 16–23, 2026",
-  "readFirst": "Covers Dec. 16–23. New: Politico reported Dec. 22 that incoming Senate Armed Services Chair Jack Reed wants Defense Secretary Pete Hegseth to testify in January on the Iran war. Defense News published a Dec. 22 Reuters analysis saying China fired a missile from orbit in October and that the Pentagon confirmed the test. CBS News reported Dec. 22 that U.S. forces are conducting training events near Guantanamo Bay. The Department of War said Dec. 22 that it completed NOBLE FALCON 26, a nuclear-attribution exercise with NNSA. DefenseScoop reported Dec. 22 that the Space Force issued an RFI for an autonomous tactical fabric. Breaking Defense reported Dec. 22 that the State Department cleared a potential $12 billion Saudi missile-warning satellite sale. The Dec. 22 contracts list led with a $913 million USSOCOM logistics award. No Dec. 23 contracts release was posted as of this morning. No newly reported Department of War enterprise software agreement dated Dec. 22–23 was found.",
+  "compiled": "2026-12-24",
+  "covers": "Dec 16–24, 2026",
+  "readFirst": "Covers Dec. 16–24. New: The Hill reported Dec. 23 that the Joint Staff and SOUTHCOM are planning Cuba military options and that hundreds of Marines are headed to Guantanamo Bay. Newsweek reported Dec. 23 that Hegseth told Fort Bliss troops the department is using counterterrorism networks against designated drug-smuggling groups. Breaking Defense reported Dec. 23 that SpaceX said it slowed Starshield speeds in Ukraine because of contract terms. DefenseScoop reported Dec. 23 on Project Agincourt industry-day concerns about standing up Autonomous Warfare Command, and on a new Air Force autonomy cell. 3D Printing Industry reported Dec. 23 on a Dec. 16 memo barring covered foreign-linked 3D printers. No Dec. 24 contracts release was posted as of this morning. No newly reported Department of War enterprise software agreement dated Dec. 23–24 was found.",
   "subsections": [
     {
       "id": "secwar",
@@ -43,30 +43,16 @@
       ]
     },
     {
-      "id": "senate-nominees-2026-12-21",
+      "id": "hegseth-bliss-2026-12-23",
       "subsection": "secwar",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Senate confirms Space Command and arms-cooperation nominees, skips three defense picks",
-      "summary": "Breaking Defense reported Dec. 21 that the Senate approved a package of Pentagon nominations Sunday on a 50-47 vote. The story said the package included Lt. Gen. David Miller as commander of U.S. Space Command, Adm. John Skillman as vice chief of naval operations, and Daniel Zimmerman as the first assistant secretary of defense for international armaments cooperation. Breaking Defense said Zimmerman would oversee co-development, co-production, co-sustainment, and weapons exportability with allies. The story said Gen. Christopher LaNeve, Lt. Gen. Patrick Frank, and acting Navy Secretary Hung Cao were omitted from the package.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Hegseth tells Fort Bliss troops the department is hunting designated smuggling groups",
+      "summary": "Newsweek reported Dec. 23 that Defense Secretary Pete Hegseth visited Fort Bliss, Texas, to serve Christmas meals to soldiers and personnel assigned to Joint Task Force Southern Border. Newsweek said Hegseth told the troops that networks used against al-Qaeda and ISIS are now being used against designated terrorist organizations in the hemisphere, and that he advised people not to get in a drug boat in the Caribbean or the Eastern Pacific. Army Brig. Gen. Brandon C. Anderson, commanding general of Joint Task Force Southern Border, said the visit reflected the homeland-defense mission. Newsweek said SOUTHCOM reported another Caribbean strike that day that killed two people.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
-        }
-      ]
-    },
-    {
-      "id": "noble-falcon-2026-12-22",
-      "subsection": "secwar",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "War Department completes NOBLE FALCON 26 nuclear-attribution exercise",
-      "summary": "The Department of War said Dec. 22 that its Office of the Deputy Assistant Secretary of War for Nuclear Matters, with the National Nuclear Security Administration, completed NOBLE FALCON 26. The department said the exercise simulated interagency policy processes to support presidential decision-making and rapid nuclear attribution after a domestic or foreign nuclear detonation. Assistant Secretary of War Robert Kadlec said credible, timely, and reliable attribution is key to deterrence. Participants included the Joint Chiefs of Staff, the Army’s 20th CBRNE Command, AFTAC, DTRA, NORTHCOM, EUCOM, State, Justice, Homeland Security, the intelligence community, and national laboratories.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/"
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/pete-hegseth-leads-troops-in-prayer-vows-to-hunt-down-and-kill-smugglers-12864412"
         }
       ]
     },
@@ -85,16 +71,30 @@
       ]
     },
     {
-      "id": "dib-tips-2026-12-21",
+      "id": "autowarcom-2026-12-23",
       "subsection": "acquisition",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "War Department opens a LYNX tip line for defense industrial-base risks",
-      "summary": "The Department of War said Dec. 21 that its Office of Industrial Base Policy launched DIB TIPS, a capability inside LYNX, the department’s supplier engagement platform. The department said companies can use it to raise concerns such as a change in supplier ownership, difficulty sourcing a critical component, unusual foreign interest in a technology, a cyber incident affecting production, or a restricted supplier. Deputy Assistant Secretary of War James Mismash said the tip line is meant to help industry and the department identify emerging industrial-base risks and sustain supply chains. The department said organizations not already using LYNX may register at lynxconnect.io.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Officials say Autowarcom standup hinges on linking theater needs to service budgets",
+      "summary": "DefenseScoop reported Dec. 23 that senior military officials said standing up Autonomous Warfare Command over the next 10 months will depend on resolving disconnects between joint-force theater requirements and service-level budget and buying processes. DefenseScoop said Project Agincourt is building the pathway to create and operationalize the four-star command by October 2027. SOUTHCOM commander Gen. Frank Donovan said joint-force requirements in theater were not connecting with the acquisition process and the budget. Army Brig. Gen. Matt Ross, who commands Joint Interagency Task Force 401, called the counter-drone feedback loop a messy problem and said industry partnerships are needed for a common platform that can be tailored to different uses.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4683022/department-of-war-launches-defense-industrial-base-threats-to-industrial-produc/"
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/"
+        }
+      ]
+    },
+    {
+      "id": "printer-ban-2026-12-23",
+      "subsection": "acquisition",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 16–23",
+      "headline": "War Department tells contracting officers to stop buying covered foreign-linked 3D printers",
+      "summary": "3D Printing Industry reported Dec. 23 that a Department of War memo signed Dec. 16 tells contracting officers how to apply a ban on 3D printers tied to China, Russia, Iran, or North Korea. The story said the memo, issued as class deviation 2027-O0002, states that officers must not procure covered additive manufacturing machines unless an exception applies, and that coverage extends to related services and equipment from a covered company. Three purposes are exempt: intelligence, electronic warfare, and information warfare operations, testing, analysis, or training. The story said John M. Tenaglia signed the memo, which implements Section 849 of the fiscal 2026 defense authorization act and stays in force until the department rescinds it.",
+      "sources": [
+        {
+          "name": "3D Printing Industry",
+          "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/"
         }
       ]
     },
@@ -127,34 +127,30 @@
       ]
     },
     {
-      "id": "cuba-drills-2026-12-22",
+      "id": "cuba-options-2026-12-23",
       "subsection": "ops",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "CBS: U.S. forces train near Guantanamo as Cuba tensions rise",
-      "summary": "CBS News reported Dec. 22 that U.S. military sources confirmed American forces are conducting training events near Guantanamo Bay, including maritime interdictions, personnel recovery, and casualty evacuation. CBS said hundreds of U.S. troops, including Marines and Special Operations forces, are already present in and around Cuba, and that a U.S. naval hospital ship is on its way to Latin America. CBS said the buildup is smaller than the January 2026 carrier deployment before the capture of Nicolás Maduro, but is not normal. Incoming White House press secretary Mike Waltz told CBS the next steps are ultimately President Trump’s choice and did not suggest military action was imminent.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "The Hill: Pentagon is weighing Cuba military options as Marines head to Guantanamo",
+      "summary": "The Hill reported Dec. 23 that the Joint Staff is working with U.S. Southern Command to plan different military options against Cuba, citing two sources familiar with the matter. The Hill said two U.S. officials said the Pentagon is dispatching hundreds of Marines to Naval Station Guantanamo Bay in the next few weeks for training exercises. A Pentagon official told The Hill the movement of forces supports training and exercises and that the department stands ready to execute any mission directed by the commander in chief. SOUTHCOM told The Hill it is conducting maritime and amphibious training in the Caribbean, including near Guantanamo Bay, covering maritime interdiction, personnel recovery, and casualty evacuation.",
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
         }
       ]
     },
     {
-      "id": "saudi-missile-sats-2026-12-22",
+      "id": "starshield-ukraine-2026-12-23",
       "subsection": "ops",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "State clears a potential $12 billion Saudi missile-warning satellite sale",
-      "summary": "Breaking Defense reported Dec. 22 that the State Department approved a potential foreign military sale to Saudi Arabia of a ballistic missile warning and satellite communications system valued at up to $12 billion. Breaking Defense said the deal would include ground control stations and secure communications devices, and that a prime contractor still needs to be selected by competition. The story said Canada was cleared to buy up to 16 UH-60M Black Hawks in a deal valued at up to roughly $1.3 billion, and that the United Kingdom was approved for up to 10 Mark 41 vertical launching systems estimated at up to $115 million. Breaking Defense said each notice starts a 30-day congressional review and that terms are not final.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "SpaceX says it slowed Starshield speeds in Ukraine over contract terms",
+      "summary": "Breaking Defense reported Dec. 23 that SpaceX took responsibility for slowing Starshield speeds in Ukraine, citing what the company described as a violation of contract terms. SpaceX said systems contracted through the Air Force could be used for drone warfare, and that the contract states Starshield is not available for use on aircraft. The company said it set the default speed of Starlink-based communications in Ukraine at 80 mph, Ukraine’s highest road speed limit. Breaking Defense said SpaceX stated that the Air Force confirmed the changes were consistent with the contract, and that the company has briefed members of Congress.",
       "sources": [
         {
           "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/"
+          "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/"
         }
       ]
     }

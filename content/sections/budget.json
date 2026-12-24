@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-23",
-  "covers": "Dec 15–23, 2026",
-  "readFirst": "Covers Dec. 15–23. New: Federal News Network reported Dec. 22 that contractors are heading into 2027 with a delayed defense authorization and another funding deadline in March. ABC News and Politico reported Dec. 22 that President Trump has not committed to signing the AI chip export-control package that had been stripped from the stalled NDAA; that item is on the AI page. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 22–23 was found.",
+  "compiled": "2026-12-24",
+  "covers": "Dec 15–24, 2026",
+  "readFirst": "Covers Dec. 15–24. New: Federal News Network reported Dec. 23 that Congress is on track to carry the unfinished fiscal 2027 defense authorization into the next Congress, and that troops may still see a raise on Jan. 1. Reuters reported Dec. 23 that President Trump has until Jan. 1 to sign or veto the chip export-control package; that item is on the AI page. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 23–24 was found.",
   "subsections": [
     {
       "id": "approps",
@@ -39,6 +39,20 @@
       ]
     },
     {
+      "id": "ndaa-reset-2026-12-23",
+      "subsection": "ndaa",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "Federal News Network: unfinished NDAA is headed for a 2027 reset",
+      "summary": "Federal News Network reported Dec. 23 that lawmakers are on track to fail to approve the yearly defense policy bill by the end of the 119th Congress, and that 2027 would be the first time in the modern NDAA’s history that unfinished negotiations carry into a new Congress. The story said Congress is trying to implement a tiered pay raise of up to 6 percent for most service members and 5 percent for officers at O-4 and above, and that a 3.6 percent bump would apply if neither Congress nor the White House moves a pay plan. House Armed Services Committee Republicans said the Pentagon would be free to close or reduce services at military hospitals if authorities expire. Federal News Network said incoming Senate Armed Services Chair Jack Reed plans January hearings on the Iran war, starting with Defense Secretary Pete Hegseth.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/congress/2026/12/an-unfinished-ndaa-faces-a-political-reset-in-2027/"
+        }
+      ]
+    },
+    {
       "id": "ndaa-contractors-2026-12-22",
       "subsection": "ndaa",
       "date": "2026-12-22",
@@ -63,24 +77,6 @@
         {
           "name": "Stars and Stripes",
           "url": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-senate-2026-12-20",
-      "subsection": "ndaa",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "Senate fails to advance the defense policy bill, 56-42",
-      "summary": "The Senate recorded that cloture on the motion to proceed to S. 4784, the fiscal 2027 National Defense Authorization Act, was rejected on Dec. 20 at 3:17 a.m., 56-42, with two senators not voting. Three-fifths of the Senate was required. Politico reported that Democrats opposed moving forward without provisions to limit President Donald Trump’s ability to wage war on Iran, and that the 56-42 vote fell well short of the 60 votes needed. Politico said Sens. Jack Reed, Jeanne Shaheen, Sheldon Whitehouse, and John Fetterman, and independent Sen. Angus King, voted to proceed, and that incoming House Armed Services Chairman Adam Smith plans a skinny defense bill in January focused on essential pay and expiring authorities.",
-      "sources": [
-        {
-          "name": "U.S. Senate",
-          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm"
-        },
-        {
-          "name": "Politico",
-          "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117"
         }
       ]
     }
