@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 16–24, 2026",
-  "readFirst": "Covers Dec. 16–24. New: The Hill reported Dec. 23 that the Joint Staff and SOUTHCOM are planning Cuba military options and that hundreds of Marines are headed to Guantanamo Bay. Newsweek reported Dec. 23 that Hegseth told Fort Bliss troops the department is using counterterrorism networks against designated drug-smuggling groups. Breaking Defense reported Dec. 23 that SpaceX said it slowed Starshield speeds in Ukraine because of contract terms. DefenseScoop reported Dec. 23 on Project Agincourt industry-day concerns about standing up Autonomous Warfare Command, and on a new Air Force autonomy cell. 3D Printing Industry reported Dec. 23 on a Dec. 16 memo barring covered foreign-linked 3D printers. No Dec. 24 contracts release was posted as of this morning. No newly reported Department of War enterprise software agreement dated Dec. 23–24 was found.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 16–25, 2026",
+  "readFirst": "Covers Dec. 16–25. New: the War Department released its 2026 Cyber Strategy on Dec. 24, including a Cyber Effects as a Service model for pre-qualified companies. Trump told NBC News and reporters on Dec. 24 that his administration will decide in a few weeks whether military action against Cuba is needed. Stars and Stripes reported Dec. 24 that the Pentagon agreed to military aircraft and Guard support for deportation flights. Federal News Network reported Dec. 24 that DoD is seeking comment on contractor profit-policy changes, with comments due Feb. 8. Tom’s Hardware reported Dec. 24 that the 3D-printer ban covers brands including Bambu Lab, Creality, and Elegoo. No Dec. 24 or Dec. 25 contracts release was posted. No newly reported Department of War enterprise software agreement dated Dec. 24–25 was found.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,28 @@
     }
   ],
   "items": [
+    {
+      "id": "cyber-strategy-2026-12-24",
+      "subsection": "secwar",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
+      "summary": "The War Department said Dec. 24 that it released its 2026 Cyber Strategy. Assistant Secretary of War for Cyber Policy Katherine Sutton said cyber will be used as a strategic instrument of national power, and that success will be measured by outcomes for the joint force rather than the number of operations. DefenseScoop said the unclassified summary calls for automating defenses, hunting at machine speed, and a Cyber Effects as a Service model in which industry delivers mission-ready outcomes under department direction. Defense One said Sutton described that model as using Other Transaction Authorities to task pre-qualified companies, and that the summary does not name Russia, Iran, or North Korea.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+        },
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+        }
+      ]
+    },
     {
       "id": "reed-hegseth-2026-12-22",
       "subsection": "secwar",
@@ -90,25 +112,29 @@
       "date": "2026-12-23",
       "dateLabel": "Dec 16–23",
       "headline": "War Department tells contracting officers to stop buying covered foreign-linked 3D printers",
-      "summary": "3D Printing Industry reported Dec. 23 that a Department of War memo signed Dec. 16 tells contracting officers how to apply a ban on 3D printers tied to China, Russia, Iran, or North Korea. The story said the memo, issued as class deviation 2027-O0002, states that officers must not procure covered additive manufacturing machines unless an exception applies, and that coverage extends to related services and equipment from a covered company. Three purposes are exempt: intelligence, electronic warfare, and information warfare operations, testing, analysis, or training. The story said John M. Tenaglia signed the memo, which implements Section 849 of the fiscal 2026 defense authorization act and stays in force until the department rescinds it.",
+      "summary": "3D Printing Industry reported Dec. 23 that a Department of War memo signed Dec. 16 tells contracting officers how to apply a ban on 3D printers tied to China, Russia, Iran, or North Korea. The story said the memo, issued as class deviation 2027-O0002, states that officers must not procure covered additive manufacturing machines unless an exception applies, and that coverage extends to related services and equipment from a covered company. Three purposes are exempt: intelligence, electronic warfare, and information warfare operations, testing, analysis, or training. Tom’s Hardware reported Dec. 24 that the ban covers popular brands including Bambu Lab, Creality, and Elegoo, and that the memo has no expiration date and no general waiver.",
       "sources": [
         {
           "name": "3D Printing Industry",
           "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver"
         }
       ]
     },
     {
-      "id": "erp-consolidate-2026-12-18",
+      "id": "profit-policy-2026-12-24",
       "subsection": "acquisition",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "DoD plans to shrink 12 ERP systems to a handful of standard platforms",
-      "summary": "Federal News Network reported Dec. 18 that the Defense Department is consolidating enterprise resource planning across the military services and defense agencies to reduce technical debt, improve financial accountability, and mitigate cybersecurity risks. Debra Del Mar, a senior financial management systems advisor, said the department currently has 12 ERP systems with a financial-management function that cost about $3 billion a year to operate. She said six are SAP and six are Oracle, that all but one are dramatically customized, and that the target is a standard configuration with no customization. Del Mar said a memo moving through approval would require the services and agencies to commit to that plan, and that the final count will be fewer than 12 and will not be a single department-wide system.",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 10–24",
+      "headline": "DoD asks industry how to rewrite contractor profit and fee policy",
+      "summary": "Federal News Network reported Dec. 24 that the Defense Department is looking to overhaul how it determines contractor profits. The story said a Dec. 10 request for information asks for comment on all aspects of profit and fee policy modernization, including how to reward faster delivery and efficiency and how contractors should document private investment. Federal News Network said the RFI rests on Deputy Defense Secretary Steve Feinberg’s industrial-base memo, which called for margins that reflect value delivered, risk carried, and private capital invested. Comments are due Feb. 8.",
       "sources": [
         {
           "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/12/dod-to-consolidate-its-erp-platforms-into-a-handful-of-systems/"
+          "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy/"
         }
       ]
     },
@@ -123,6 +149,34 @@
         {
           "name": "Defense News",
           "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/"
+        }
+      ]
+    },
+    {
+      "id": "cuba-trump-2026-12-24",
+      "subsection": "ops",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Trump says the U.S. will decide on Cuba military action in a few weeks",
+      "summary": "The Hill reported Dec. 24, citing NBC News, that President Trump said the United States will review whether to take military action in Cuba and will figure it out within a few weeks. Trump told NBC, “We don’t know, but over the next couple of weeks we’ll figure it out,” and “We don’t know if they are making weapons or anything, but we’ll figure it out.” The Hill said Cuban President Miguel Díaz-Canel responded that his country would be “hell on earth for any invader.” The Hill said two U.S. officials had told the paper the Pentagon is dispatching hundreds of Marines to Naval Station Guantanamo Bay for training exercises.",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+        }
+      ]
+    },
+    {
+      "id": "deportation-flights-2026-12-24",
+      "subsection": "ops",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Pentagon agrees to aircraft and Guard support for deportation flights",
+      "summary": "Stars and Stripes reported Dec. 24 that the Defense Department agreed to provide military aircraft and National Guard troops in support of the administration’s deportation campaign, citing documents obtained by the Associated Press. The story said the Pentagon will authorize nine flights a week, that the department would incur the costs of up to six domestic flights a week, and that DHS would reimburse international flights. Stars and Stripes said Military Times reported the department approved 800 flight hours for 2027. The story said that in September the Pentagon approved up to 5,000 National Guard troops for administrative support at ICE facilities.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-24/pentagon-military-aircraft-deportation-flights-23854013.html"
         }
       ]
     },

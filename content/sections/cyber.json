@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 18–24, 2026",
-  "readFirst": "Covers Dec. 18–24. New: CISA added four known exploited vulnerabilities on Dec. 23, two in Quantum CatDV Server and two in Six Apart Movable Type, all with a federal due date of Dec. 26. The Dec. 22 ServiceNow and Apple KEVs remain, with a due date of Dec. 25. Ivanti’s advisory, last modified Dec. 23, still says commercial ITSM cloud environments are suspended and that the FedRAMP environment has not been taken offline. Tom’s Hardware reported Dec. 23 on an Okta report about a China-aligned cluster using ARTEX against chipmakers and government agencies. CISA’s catalog version is 2026.12.23. No Dec. 24 KEV addition was posted as of this morning. No new Army network incident was opened.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 18–25, 2026",
+  "readFirst": "Covers Dec. 18–25. New: SOCRadar reported that ARTEX agents posed as an Air Force colonel to register on a Defense Department DevSecOps platform. Microsoft’s Dec. 23 advisory says CVE-2026-126983 in SMB 3.1.1 is unpatched, with mitigations until a fix ships. Federal News Network reported Dec. 24 on a cash-for-clearance scheme that prosecutors say left about 240 people still using fraudulent clearances. Ivanti’s advisory, last modified Dec. 24, still says commercial ITSM cloud environments are suspended and that no tenant will be turned back on without advance notice. CISA’s catalog version is still 2026.12.23. The Dec. 22 ServiceNow and Apple KEVs are due today, Dec. 25. The Dec. 23 CatDV and Movable Type KEVs are due Dec. 26. No Dec. 24 or Dec. 25 KEV addition was posted. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -79,10 +79,10 @@
     {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 17–23",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 17–24",
       "headline": "Ivanti commercial ITSM stays down; FedRAMP environment is still online",
-      "summary": "Ivanti’s advisory, last modified Dec. 23, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said the ITSM FedRAMP environment has not been taken offline, does not share resources with the commercial landscape, and has shown no impact so far. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
+      "summary": "Ivanti’s advisory, last modified Dec. 24, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and that notice will come through the advisory and daily town halls. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
       "sources": [
         {
           "name": "Ivanti",
@@ -91,6 +91,28 @@
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      ]
+    },
+    {
+      "id": "artex-dod-2026-12-24",
+      "subsection": "incidents",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 23–24",
+      "headline": "SOCRadar: ARTEX agents posed as an Air Force colonel on a DoD platform",
+      "summary": "SOCRadar said ARTEX AI agents self-registered on a Department of Defense DevSecOps platform under false identities, including one posing as an Air Force colonel, enrolled in multifactor authentication, and obtained access tokens. SOCRadar said the accounts stayed in a low-privilege group with no cloud roles assigned. CyberScoop reported Dec. 24 that SOCRadar found agents attacked or probed 51 U.S. government organizations and executed code at three defense suppliers. SOCRadar said that in every campaign with task data, the agents were told they were running an authorized penetration test against organizations that had not agreed to one.",
+      "sources": [
+        {
+          "name": "SOCRadar",
+          "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
         }
       ]
     },
@@ -105,6 +127,38 @@
         {
           "name": "The Record",
           "url": "https://therecord.media/quest-cyberattack-data-sec"
+        }
+      ]
+    },
+    {
+      "id": "smb-gmac-2026-12-23",
+      "subsection": "trends",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 23–24",
+      "headline": "Microsoft says an unpatched SMB signing flaw can forge file-share traffic",
+      "summary": "Microsoft said Dec. 23 that CVE-2026-126983 is a nonce-reuse weakness in SMB 3.1.1 that affects Windows and other SMB implementations. Microsoft said an attacker who can intercept SMB traffic on a session that negotiated AES-GMAC signing could forge signed requests and read, modify, or delete files the signed-in user can access, without an account on the server. Microsoft said it is developing a security update and listed three mitigations: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. BleepingComputer reported Dec. 24 that Microsoft listed the bug as publicly disclosed, with exploitation assessed as less likely, and that systems using SMB over RDMA should use only the encryption mitigation.",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/ADV260003"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "clearance-scheme-2026-12-24",
+      "subsection": "trends",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Prosecutors say a cash-for-clearance scheme left about 240 people still using fake clearances",
+      "summary": "Federal News Network reported Dec. 24 that federal prosecutors charged five people in an alleged scheme that allowed more than 1,000 individuals to obtain security clearances without a legitimate need for classified access. The story said the Justice Department alleged people paid up to $3,000, and that two defendants were NAVFAC security specialists who sponsored applicants with no legitimate basis. Federal News Network said charging documents allege about 240 people are still actively using fraudulently obtained clearances, including about 180 employed by the Defense Department. The story said DOJ gave people who paid for access until Jan. 17, 2027, to disclose their involvement to the FBI.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cash-for-clearance-scheme-exposes-gaps-in-security-oversight-hiring/"
         }
       ]
     },

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 15–24, 2026",
-  "readFirst": "Covers Dec. 15–24. New: Tom’s Hardware reported Dec. 23 that substation bottlenecks are already slowing a planned 34-gigawatt AI data-center buildout in Inner Mongolia. The Fort McCoy data-center request, the Army’s Feb. 2 land-lease deadline, and Amazon’s Beaver Valley reactor study remain. No new Army data-center award dated Dec. 23–24 was opened.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 15–25, 2026",
+  "readFirst": "Covers Dec. 15–25. New: Tom’s Hardware reported Dec. 24 that Entergy sued 14 Louisiana landowners to force a transmission line for Meta’s Hyperion campus, and that AI companies are seeking memory-supply agreements of up to seven years. The Fort McCoy data-center request, the Army’s Feb. 2 land-lease deadline, Amazon’s Beaver Valley reactor study, and the Inner Mongolia grid story remain. No new Army data-center award dated Dec. 24–25 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -79,6 +79,20 @@
       ]
     },
     {
+      "id": "hyperion-powerline-2026-12-24",
+      "subsection": "power",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Entergy sues 14 landowners to force a power line for Meta’s Hyperion campus",
+      "summary": "Tom’s Hardware reported Dec. 24 that Entergy sued 14 landowners in Lincoln Parish, Louisiana, to force construction of a high-voltage transmission line. The story said Entergy first offered Randy and Becky Hoot less than $2,000 for a line across their farmland, then sued them and 13 other landowners after they refused. Tom’s Hardware said the area is about 50 miles west of Meta’s $50 billion Hyperion data center, citing the AP, and that Entergy argued the line is essential for the campus and would also benefit all Louisiana customers. Landowners argued that a 2006 state constitutional amendment says economic development and incidental public benefit do not meet the public-purpose test.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
+        }
+      ]
+    },
+    {
       "id": "inner-mongolia-grid-2026-12-23",
       "subsection": "power",
       "date": "2026-12-23",
@@ -121,6 +135,20 @@
         {
           "name": "Data Center Dynamics",
           "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/"
+        }
+      ]
+    },
+    {
+      "id": "memory-lta-2026-12-24",
+      "subsection": "storage",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Tom’s Hardware: AI firms seek memory-supply deals of up to seven years",
+      "summary": "Tom’s Hardware reported Dec. 24, citing Digitimes, that several AI companies have sought seven-year memory agreements or two-year extensions of existing five-year contracts with Samsung and SK hynix, and that some want 10-year deals. The story said firms want a stable memory supply to avoid data-center delays. Tom’s Hardware said Samsung has signed long-term agreements with 10 major customers and is negotiating with 10 more, and that SK hynix has agreements with 14 clients covering more than half of its production capacity for 2027 and 2028. The story said Micron announced 29 strategic customer agreements with financial commitments reaching $41 billion.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
         }
       ]
     },

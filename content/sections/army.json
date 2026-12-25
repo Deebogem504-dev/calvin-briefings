@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 15–24, 2026",
-  "readFirst": "Covers Dec. 15–24. New: the Dec. 23 war.gov contracts list awarded CX2 a $100 million IDIQ for commercial counter-UAS capabilities. Federal News Network reported Dec. 23 that Army Materiel Command is the Army’s lead integrator for advanced manufacturing, including Group 1 attritable drones. Janes reported Dec. 23 that KrateoSky will deliver 360 Vampire K2 drones to the Defense Department starting in March 2027. The Army’s Dec. 23 data-forum account, the Dec. 22 autonomous resupply request, and the Dec. 18 Red Hat virtualization IDIQ remain. No new NETCOM release dated Dec. 23–24 was opened. No newly reported Army enterprise software license dated Dec. 23–24 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 23–24 was found. The week-ahead subsection is empty.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 15–25, 2026",
+  "readFirst": "Covers Dec. 15–25. New: Army Contracting Command posted a Dec. 23 call for solutions for M-SHORAD Increment 4, with solution briefs due Feb. 5, 2027. ATEC and ACC-Aberdeen posted a Dec. 23 special notice for the ATEC IT support-services recompete, with a tentative Feb. 4 industry day at Aberdeen Proving Ground. Breaking Defense reported Dec. 24 that the Army’s own cyber strategy is still in draft pending the department strategy. The Dec. 23 CX2 counter-drone award, the Dec. 23 data-forum account, and the Dec. 18 Red Hat virtualization IDIQ remain. No Dec. 24 or Dec. 25 war.gov contracts list was posted. No new NETCOM release dated Dec. 24–25 was opened. No newly reported Army enterprise software license dated Dec. 24–25 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 24–25 was found. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -51,16 +51,20 @@
       ]
     },
     {
-      "id": "chiulli-cio-2026-12-18",
-      "subsection": "leadership",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Acting CIO Chiulli wants SSNs out of Army systems in 2027",
-      "summary": "MeriTalk reported Dec. 18 that Army acting Chief Information Officer Gabe Chiulli listed 2027 priorities that include eliminating unnecessary use of Social Security numbers, cutting another 50 to 100 business systems, and laying the groundwork for enterprise-wide agentic AI. Chiulli said the Army has reduced its business-system inventory from the upper 300s to the mid-200s and wants to keep SSNs only where they are required, replacing them elsewhere with Department of Defense identification numbers. He said he hopes to have an SSN removal plan by the end of January. Chiulli said the Army is starting agentic AI with administrative workflows and wants a harness in 2027 that reaches systems average users need.",
+      "id": "mshorad-inc4-2026-12-23",
+      "subsection": "modernization",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23–24",
+      "headline": "Army seeks a lighter M-SHORAD Increment 4 system for light brigades",
+      "summary": "Army Contracting Command at Redstone Arsenal posted a Dec. 23 call for solutions, MOSAIC-26-06, for Maneuver-Short Range Air Defense Increment 4. The notice says light maneuver forces lack a dedicated mobile air-defense capability against unmanned aircraft Groups 1–3 and low-flying rotary- and fixed-wing aircraft, especially during joint forcible entry. The Army wants a C-130-transportable, air-droppable, sling-loadable system that can ride Infantry Squad Vehicles or Robotic Combat Vehicles, and solution briefs are due Feb. 5, 2027. Interesting Engineering reported Dec. 24 that the proposed package could combine counter-drone weapons, conventional air defense, and electronic warfare on a removable pallet.",
       "sources": [
         {
-          "name": "MeriTalk",
-          "url": "https://www.meritalk.com/articles/army-acting-cio-eyes-ssn-removal-it-consolidation-agentic-ai-in-2027/"
+          "name": "GovTribe",
+          "url": "https://govtribe.com/file/government-file/mosaic2606-m-shorad-inc-4-cfs-final-dot-pdf"
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles"
         }
       ]
     },
@@ -107,30 +111,20 @@
       ]
     },
     {
-      "id": "vampire-k2-2026-12-23",
-      "subsection": "modernization",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 22–23",
-      "headline": "Janes: KrateoSky will deliver 360 Vampire K2 drones starting in March",
-      "summary": "Janes reported Dec. 23 that KrateoSky is partnering with Ukrainian company SkyFall to produce the Vampire unmanned aircraft for the Defense Department’s Drone Dominance program. LisaMarie Cheney, KrateoSky’s president of national security, told Janes that the company will deliver the first 180 Vampire systems in March 2027 and complete a 360-system order in April. Cheney said the Vampire K2 is a quadcopter that weighs less than 55 pounds, unlike SkyFall’s hexacopter design. She said the U.S. variant swapped cameras, motors, gimbals, and batteries for non-Chinese parts to meet defense-law restrictions on Chinese components.",
-      "sources": [
-        {
-          "name": "Janes",
-          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/krateosky-details-us-variant-of-skyfall-vampire"
-        }
-      ]
-    },
-    {
-      "id": "australia-uas-marketplace-2026-12-21",
+      "id": "atec-itss-2026-12-23",
       "subsection": "contracts",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Army says Australia placed the first partner order on its drone marketplace",
-      "summary": "The Army said Dec. 21 that its Unmanned Aircraft Systems and Counter-UAS Marketplace received its first order from a partner nation, and that the Army Security Assistance Enterprise is preparing Australia’s Letter of Offer and Acceptance. Assistant Secretary of the Army for Acquisition, Logistics and Technology Brent Ingraham said the web-based Marketplace is live and delivering commercial agility to Australia. The Army said partner nations can request an account, browse pre-cleared solutions, view foreign military sales pricing, and submit orders through the site. The Army said that since pilot testing in March 2026 the Marketplace framework has processed approximately $800 million in transactions.",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23",
+      "headline": "ATEC and ACC-APG plan an IT support recompete, with industry day at Aberdeen",
+      "summary": "Army Contracting Command–Aberdeen Proving Ground posted a Dec. 23 special notice that Army Test and Evaluation Command and ACC-APG plan to recompete Information Technology Support Services. The notice says the Army currently intends to compete the requirement on the Marketplace for the Acquisition of Professional Services, and that the vehicle and timeline remain contingent on MAPS becoming operational. A tentative industry day is set for Feb. 4, 2027, in person at Aberdeen Proving Ground with a Microsoft Teams option, at the unclassified level. The notice requests no capability statements or quotes, lists a response date of Jan. 15, 2027, and estimates solicitation release in spring to summer 2027 and start of performance on Jan. 1, 2028.",
       "sources": [
         {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297617/australia_places_landmark_order_through_u_s_armys_uas_and_counter_uas_digital_marketplace"
+          "name": "GovTribe",
+          "url": "https://govtribe.com/opportunity/federal-contract-opportunity/itss-recompete-special-notice-tentative-industry-day-announcement-itssrecompetenoticedec2026"
+        },
+        {
+          "name": "GovTribe",
+          "url": "https://govtribe.com/file/government-file/itssrecompetenoticedec2026-itss-recompete-special-notice-23-december-2026-dot-pdf"
         }
       ]
     },
@@ -177,6 +171,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+        }
+      ]
+    },
+    {
+      "id": "army-cyber-draft-2026-12-24",
+      "subsection": "network",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "Army cyber strategy is still in draft pending the department strategy",
+      "summary": "Breaking Defense reported Dec. 24 that, with the department cyber strategy now published, the services could be expected to release their own strategies. Brig. Gen. Christine Rummel, director of strategic operations in the Army G-3/5/7, said at a conference in August that the Army strategy exists but is still in draft while the service waits for the Department of War cyber strategy so the two can nest. Breaking Defense said the department document is the first Pentagon cyber strategy since 2023.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/"
         }
       ]
     },

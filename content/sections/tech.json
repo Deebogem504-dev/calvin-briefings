@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 15–24, 2026",
-  "readFirst": "Covers Dec. 15–24. New: Janes reported Dec. 23 that KrateoSky will deliver 360 Vampire K2 drones to the Defense Department starting in March 2027; that item is on the Army page. Tom’s Hardware’s Dec. 22 Phison post-quantum SSD controllers, Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s mobile Leonidas award remain. The compute subsection is empty. No new Army quantum or space award dated Dec. 23–24 was opened.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 15–25, 2026",
+  "readFirst": "Covers Dec. 15–25. New: Army Contracting Command posted a Dec. 23 call for solutions for a lighter M-SHORAD Increment 4 system; that item is on the Army page. DVIDS posted Dec. 24 that Naval Surface Warfare Center Port Hueneme will lead logistics and engineering for the Joint Laser Weapon System. Janes’s Dec. 23 Vampire K2 item remains. Tom’s Hardware’s Dec. 22 Phison post-quantum SSD controllers, Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s mobile Leonidas award remain. The compute subsection is empty. No new Army quantum award dated Dec. 24–25 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -95,6 +95,20 @@
         {
           "name": "Epirus",
           "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
+        }
+      ]
+    },
+    {
+      "id": "jlws-nswc-2026-12-24",
+      "subsection": "space",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 23–24",
+      "headline": "Navy warfare center takes logistics and engineering lead for a joint laser",
+      "summary": "DVIDS posted Dec. 24 a Naval Surface Warfare Center Port Hueneme story dated Dec. 23 saying the Office of the Under Secretary of War for Research and Engineering tasked the center’s directed-energy team with logistics and engineering for the Joint Laser Weapon System. The story said the program is developing containerized lasers that scale from 150 kilowatts in initial prototypes to 500 kilowatts, citing a Department of War release. It said the containers are meant to integrate across ground and naval platforms. The center said it has started engaging design agents Lockheed Martin and nLIGHT, and that test planning will include Army and Air Force needs.",
+      "sources": [
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/news/582132/pentagon-taps-warfare-centers-directed-energy-team-lead-logistics-engineering-joint-laser-weapon-system"
         }
       ]
     },

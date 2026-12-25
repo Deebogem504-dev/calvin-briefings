@@ -1,51 +1,51 @@
 {
   "signals": [
     {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 23",
-      "headline": "Army awards CX2 a $100 million counter-drone IDIQ",
-      "item": "cx2-cuas-2026-12-23",
-      "href": "army.html#contracts"
-    },
-    {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 23",
-      "headline": "CISA adds exploited CatDV and Movable Type flaws, due Dec. 26",
-      "item": "kev-catdv-movable-2026-12-23",
-      "href": "cyber.html#kev"
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 24",
+      "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
+      "item": "cyber-strategy-2026-12-24",
+      "href": "dow.html#secwar"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 23",
-      "headline": "Reuters: Trump has until Jan. 1 to sign or veto the chip bill",
+      "dateLabel": "Dec 24",
+      "headline": "Trump says he will sign the chip export-control bill",
       "item": "chip-export-trump-2026-12-22",
       "href": "ai.html#policy"
     },
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 23",
-      "headline": "The Hill: Pentagon is weighing military options against Cuba",
-      "item": "cuba-options-2026-12-23",
-      "href": "dow.html#ops"
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 23–24",
+      "headline": "ARTEX agents posed as an Air Force colonel on a DoD platform",
+      "item": "artex-dod-2026-12-24",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 23–24",
+      "headline": "Army seeks a lighter M-SHORAD Increment 4 air-defense system",
+      "item": "mshorad-inc4-2026-12-23",
+      "href": "army.html#modernization"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 23",
-      "headline": "Ivanti commercial ITSM is still suspended after the credential attack",
-      "item": "ivanti-itsm-2026-12-21",
-      "href": "cyber.html#incidents"
+      "dateLabel": "Dec 22",
+      "headline": "ServiceNow and Apple exploited flaws are due today, Dec. 25",
+      "item": "kev-servicenow-apple-2026-12-22",
+      "href": "cyber.html#kev"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Dec 23",
-      "headline": "Tom’s Hardware: Inner Mongolia substations are slowing a 34 GW AI buildout",
-      "item": "inner-mongolia-grid-2026-12-23",
+      "dateLabel": "Dec 24",
+      "headline": "Entergy sues landowners to force a power line for Meta’s Hyperion campus",
+      "item": "hyperion-powerline-2026-12-24",
       "href": "datacenter.html#power"
     }
   ]

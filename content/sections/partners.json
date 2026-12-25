@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-24",
-  "covers": "Dec 15–24, 2026",
-  "readFirst": "Covers Dec. 15–24. New: Palo Alto Networks said Dec. 23 that it intends to acquire Terra Security. Cisco published a Dec. 23 post on detecting memory poisoning in AI agents. Red Hat published a Dec. 22 advisory for CVE-2026-11599 in OpenShift AI. Red Hat’s newsroom showed no new press release dated Dec. 23–24; the Dec. 21 HARBOR item and the Dec. 18 Army virtualization award remain. Dell, HPE, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 23–24. No newly reported Army or Department of War enterprise software agreement dated Dec. 23–24 was found.",
+  "compiled": "2026-12-25",
+  "covers": "Dec 15–25, 2026",
+  "readFirst": "Covers Dec. 15–25. New: The Register reported Dec. 24 that HPE’s VM Essentials is running at nearly 2,800 customers on about 1.8 million cores. Microsoft’s Dec. 23 SMB advisory is on the Cyber page. Red Hat published a Dec. 25 Friday Five roundup and had no new Army or Department of War award dated Dec. 24–25; the Dec. 22 OpenShift AI advisory, the Dec. 21 HARBOR item, and the Dec. 18 Army virtualization award remain. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 24–25. No newly reported Army or Department of War enterprise software agreement dated Dec. 24–25 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -85,6 +85,20 @@
       ]
     },
     {
+      "id": "hpe-vme-2026-12-24",
+      "subsection": "hpe",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24",
+      "headline": "The Register: HPE VM Essentials is running on about 1.8 million cores",
+      "summary": "The Register reported Dec. 24 that HPE said nearly 2,800 customers are running VM Essentials on roughly 1.8 million cores through more than 1,100 resale partners. The story said that is up from 2,000 customers and one million cores HPE confirmed six months earlier. HPE CTO Fidelma Russo told The Register that customers have in certain cases preferred VM Essentials and Morpheus, while HPE still ships a lot of VMware. The Register said HPE is talking to large enterprises about the product, including a 40,000-VM contract under negotiation.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345"
+        }
+      ]
+    },
+    {
       "id": "hpe-pqc-2026-12-18",
       "subsection": "hpe",
       "date": "2026-12-18",
@@ -109,20 +123,6 @@
         {
           "name": "StorageReview",
           "url": "https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-512m-partner-2026-12-23",
-      "subsection": "nvidia",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Tom’s Hardware: filings show $512 million in Chinese deals for restricted Nvidia chips",
-      "summary": "Tom’s Hardware reported Dec. 23, citing a CBS News investigation, that 23 deals signed between 2023 and August 2026 covered Nvidia AI hardware under U.S. export controls, with a combined value of $512.1 million. Tom’s Hardware said the chips included A100, H200, and Blackwell Ultra B300 GPUs, and that at least $177.5 million worth of hardware was delivered. The story said it is unclear which deals violated export controls, because some companies apparently acquired licenses. Tom’s Hardware said the chip-export package passed by Congress is on President Trump’s desk.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls"
         }
       ]
     },
@@ -215,16 +215,16 @@
       ]
     },
     {
-      "id": "redhat-logging-2026-12-20",
+      "id": "redhat-friday-five-2026-12-25",
       "subsection": "other",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "Red Hat tells OpenShift admins to patch Logging Operator privilege flaws",
-      "summary": "Red Hat said in a knowledge-base article updated Dec. 20 that CVE-2026-133354 and CVE-2026-154329 affect OpenShift clusters that use the Red Hat OpenShift Logging Operator. Red Hat said the issues apply to OpenShift Container Platform 4.17 or later, and that fixed Logging Operator releases are 6.0.19, 6.2.16, 6.6.4, and 6.7.2. Red Hat said that on affected versions a project administrator or editor who creates a ClusterLogForwarder can cause the operator to grant cluster-wide read access to pods, namespaces, and nodes. Red Hat said administrators should restrict who can create or change those forwarders and can use a ValidatingAdmissionPolicy until they install the fix.",
+      "date": "2026-12-25",
+      "dateLabel": "Dec 25",
+      "headline": "Red Hat’s Friday Five highlights Lightwell fixes and open-model work",
+      "summary": "Red Hat published a Dec. 25 Friday Five noting that CEO Matt Hicks told CNBC that Lightwell, a joint Red Hat and IBM initiative, uses AI to address open-source vulnerabilities and has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. The roundup said Red Hat and IBM reported that Lightwell identified and remediated more than 1,000 previously unknown Java vulnerabilities. It also pointed to Red Hat commentary on open models versus open-source software, and to collaboration with NVIDIA and others in the asago community on turning AI policies into threat scenarios, tests, and controls.",
       "sources": [
         {
           "name": "Red Hat",
-          "url": "https://access.redhat.com/kb/7151216"
+          "url": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat"
         }
       ]
     }

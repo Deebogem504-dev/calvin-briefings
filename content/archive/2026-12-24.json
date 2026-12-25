@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-24",
+  "title": "December 24, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 23",
+      "headline": "Army awards CX2 a $100 million counter-drone IDIQ",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 23",
+      "headline": "CISA adds exploited CatDV and Movable Type flaws, due Dec. 26",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Six Apart",
+          "url": "https://www.movabletype.org/news/2026/12/mt-932-released.html"
+        },
+        {
+          "name": "Quantum",
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 23",
+      "headline": "Reuters: Trump has until Jan. 1 to sign or veto the chip bill",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 23",
+      "headline": "The Hill: Pentagon is weighing military options against Cuba",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 23",
+      "headline": "Ivanti commercial ITSM is still suspended after the credential attack",
+      "sources": [
+        {
+          "name": "Ivanti",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 23",
+      "headline": "Tom’s Hardware: Inner Mongolia substations are slowing a 34 GW AI buildout",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity"
+        }
+      ]
+    }
+  ]
+}
