@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 24",
-      "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
-      "item": "cyber-strategy-2026-12-24",
-      "href": "dow.html#secwar"
-    },
-    {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 24",
-      "headline": "Trump says he will sign the chip export-control bill",
+      "dateLabel": "Dec 24–27",
+      "headline": "Trump says he will not sign the chip bill but will let it become law",
       "item": "chip-export-trump-2026-12-22",
       "href": "ai.html#policy"
     },
     {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 23–24",
-      "headline": "ARTEX agents posed as an Air Force colonel on a DoD platform",
-      "item": "artex-dod-2026-12-24",
-      "href": "cyber.html#incidents"
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 26",
+      "headline": "Air Force tankers land in Florida as Trump weighs Cuba action",
+      "item": "cuba-tankers-2026-12-26",
+      "href": "dow.html#ops"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 23–24",
-      "headline": "Army seeks a lighter M-SHORAD Increment 4 air-defense system",
-      "item": "mshorad-inc4-2026-12-23",
+      "dateLabel": "Dec 28",
+      "headline": "Army ATHENA-R spy plane flies coast to coast across South Korea",
+      "item": "athena-korea-2026-12-28",
       "href": "army.html#modernization"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 22",
-      "headline": "ServiceNow and Apple exploited flaws are due today, Dec. 25",
-      "item": "kev-servicenow-apple-2026-12-22",
-      "href": "cyber.html#kev"
+      "dateLabel": "Dec 17–26",
+      "headline": "Ivanti commercial ITSM is still suspended after the Dec. 26 update",
+      "item": "ivanti-itsm-2026-12-21",
+      "href": "cyber.html#incidents"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 27",
+      "headline": "Google starts cryptanalysis safeguards on Gemini Carbon and Neon",
+      "item": "gemini-crypto-2026-12-27",
+      "href": "ai.html#google"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Dec 24",
-      "headline": "Entergy sues landowners to force a power line for Meta’s Hyperion campus",
-      "item": "hyperion-powerline-2026-12-24",
-      "href": "datacenter.html#power"
+      "dateLabel": "Dec 23–27",
+      "headline": "Army says the county data-center moratorium does not cover Fort McCoy",
+      "item": "mccoy-moratorium-2026-12-27",
+      "href": "datacenter.html#capacity"
     }
   ]
 }

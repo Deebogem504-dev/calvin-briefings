@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 16–25, 2026",
-  "readFirst": "Covers Dec. 16–25. New: the War Department released its 2026 Cyber Strategy on Dec. 24, including a Cyber Effects as a Service model for pre-qualified companies. Trump told NBC News and reporters on Dec. 24 that his administration will decide in a few weeks whether military action against Cuba is needed. Stars and Stripes reported Dec. 24 that the Pentagon agreed to military aircraft and Guard support for deportation flights. Federal News Network reported Dec. 24 that DoD is seeking comment on contractor profit-policy changes, with comments due Feb. 8. Tom’s Hardware reported Dec. 24 that the 3D-printer ban covers brands including Bambu Lab, Creality, and Elegoo. No Dec. 24 or Dec. 25 contracts release was posted. No newly reported Department of War enterprise software agreement dated Dec. 24–25 was found.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: the Miami Herald reported Dec. 26 that more than a dozen Air Force tankers flew to Florida and a Navy ship was spotted off Cuba as Trump weighs military action. The Hill reported Dec. 27, citing The New York Times, that a secret Air Force RAND study found the Iran war exposed U.S. vulnerabilities against China. Claims Journal published a Dec. 28 Bloomberg account of the Dec. 24 cyber strategy. Federal News Network reported Dec. 25 that agencies are turning to oral presentations as contractors use AI to write proposals. No Dec. 24–28 contracts release was posted. No newly reported Department of War enterprise software agreement dated Dec. 25–28 was found. No new Golden Dome award dated Dec. 25–28 was opened.",
   "subsections": [
     {
       "id": "secwar",
@@ -31,10 +31,10 @@
     {
       "id": "cyber-strategy-2026-12-24",
       "subsection": "secwar",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 24–28",
       "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
-      "summary": "The War Department said Dec. 24 that it released its 2026 Cyber Strategy. Assistant Secretary of War for Cyber Policy Katherine Sutton said cyber will be used as a strategic instrument of national power, and that success will be measured by outcomes for the joint force rather than the number of operations. DefenseScoop said the unclassified summary calls for automating defenses, hunting at machine speed, and a Cyber Effects as a Service model in which industry delivers mission-ready outcomes under department direction. Defense One said Sutton described that model as using Other Transaction Authorities to task pre-qualified companies, and that the summary does not name Russia, Iran, or North Korea.",
+      "summary": "The War Department said Dec. 24 that it released its 2026 Cyber Strategy. Assistant Secretary of War for Cyber Policy Katherine Sutton said cyber will be used as a strategic instrument of national power, and that success will be measured by outcomes for the joint force rather than the number of operations. DefenseScoop said the unclassified summary calls for automating defenses, hunting at machine speed, and a Cyber Effects as a Service model in which industry delivers mission-ready outcomes under department direction. Claims Journal published a Dec. 28 Bloomberg account saying the strategy calls for joint and real-time information sharing, threat hunting, active defense, and adversary disruption with private industry, and that Defense Secretary Pete Hegseth wrote that the department will no longer remain in a defensive crouch in cyberspace.",
       "sources": [
         {
           "name": "Department of War",
@@ -45,8 +45,8 @@
           "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
         },
         {
-          "name": "Defense One",
-          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+          "name": "Claims Journal",
+          "url": "https://www.claimsjournal.com/news/national/2026/12/28/342009.htm"
         }
       ]
     },
@@ -79,6 +79,20 @@
       ]
     },
     {
+      "id": "ai-orals-2026-12-25",
+      "subsection": "acquisition",
+      "date": "2026-12-25",
+      "dateLabel": "Dec 25",
+      "headline": "Agencies turn to oral presentations as contractors use AI to write proposals",
+      "summary": "Federal News Network reported Dec. 25 that as government contractors increasingly use artificial intelligence to write proposal responses, industry experts say the government is turning to oral presentations to evaluate contractors. Professional Services Council volunteer Andrea McCarthy said orals force companies to show the program manager and technical lead who would be billable on the contract. Federal News Network said PSC volunteers found agencies tend to use AI in market research rather than proposal evaluations, and that there are no specific federal acquisition rules governing how agencies can use AI in procurement. The story said industry calls for such rules followed a lawsuit alleging that the Army misused AI in bid evaluation.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations/"
+        }
+      ]
+    },
+    {
       "id": "space-force-atf-2026-12-22",
       "subsection": "acquisition",
       "date": "2026-12-22",
@@ -103,24 +117,6 @@
         {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/"
-        }
-      ]
-    },
-    {
-      "id": "printer-ban-2026-12-23",
-      "subsection": "acquisition",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 16–23",
-      "headline": "War Department tells contracting officers to stop buying covered foreign-linked 3D printers",
-      "summary": "3D Printing Industry reported Dec. 23 that a Department of War memo signed Dec. 16 tells contracting officers how to apply a ban on 3D printers tied to China, Russia, Iran, or North Korea. The story said the memo, issued as class deviation 2027-O0002, states that officers must not procure covered additive manufacturing machines unless an exception applies, and that coverage extends to related services and equipment from a covered company. Three purposes are exempt: intelligence, electronic warfare, and information warfare operations, testing, analysis, or training. Tom’s Hardware reported Dec. 24 that the ban covers popular brands including Bambu Lab, Creality, and Elegoo, and that the memo has no expiration date and no general waiver.",
-      "sources": [
-        {
-          "name": "3D Printing Industry",
-          "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/"
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver"
         }
       ]
     },
@@ -153,6 +149,34 @@
       ]
     },
     {
+      "id": "cuba-tankers-2026-12-26",
+      "subsection": "ops",
+      "date": "2026-12-26",
+      "dateLabel": "Dec 26",
+      "headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+      "summary": "The Miami Herald reported Dec. 26 that more than a dozen U.S. Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, and that a U.S. Navy ship was spotted off Cuba’s coast, as President Trump weighs military action. The Herald said at least eight KC-135 Stratotankers landed at MacDill Air Force Base in Tampa and eight KC-46A Pegasus planes arrived at Cecil Airport in Jacksonville, citing open-source flight-tracking data, and that the Pentagon has not publicly explained the flights. The story said U.S. Southern Command announced exercises in the Caribbean, including near Guantanamo Bay. The Herald said Trump told reporters Thursday he would decide within weeks whether to use force.",
+      "sources": [
+        {
+          "name": "Miami Herald",
+          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
+        }
+      ]
+    },
+    {
+      "id": "iran-rand-2026-12-27",
+      "subsection": "ops",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 27",
+      "headline": "The Hill: secret Air Force study says the Iran war exposed gaps against China",
+      "summary": "The Hill reported Dec. 27 that a secret Air Force study found the Iran war exposed American military vulnerabilities against China, citing a New York Times report released Sunday. The Hill said the Times reported that the study, created by RAND Corporation analysts, found faults in planning, targeting, and communications at the beginning of the war, and that commanders misjudged the number of munitions needed. The Hill said the study found the first weeks of bombing caused an apparent offensive weapons deficit that would take an estimated five to 10 years to resupply to the amount needed for a war against China. Pentagon chief spokesperson Sean Parnell told The Hill that U.S. forces in the Middle East have achieved historic success in fulfilling the president’s military objectives.",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+        }
+      ]
+    },
+    {
       "id": "cuba-trump-2026-12-24",
       "subsection": "ops",
       "date": "2026-12-24",
@@ -177,34 +201,6 @@
         {
           "name": "Stars and Stripes",
           "url": "https://www.stripes.com/theaters/us/2026-12-24/pentagon-military-aircraft-deportation-flights-23854013.html"
-        }
-      ]
-    },
-    {
-      "id": "cuba-options-2026-12-23",
-      "subsection": "ops",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "The Hill: Pentagon is weighing Cuba military options as Marines head to Guantanamo",
-      "summary": "The Hill reported Dec. 23 that the Joint Staff is working with U.S. Southern Command to plan different military options against Cuba, citing two sources familiar with the matter. The Hill said two U.S. officials said the Pentagon is dispatching hundreds of Marines to Naval Station Guantanamo Bay in the next few weeks for training exercises. A Pentagon official told The Hill the movement of forces supports training and exercises and that the department stands ready to execute any mission directed by the commander in chief. SOUTHCOM told The Hill it is conducting maritime and amphibious training in the Caribbean, including near Guantanamo Bay, covering maritime interdiction, personnel recovery, and casualty evacuation.",
-      "sources": [
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
-        }
-      ]
-    },
-    {
-      "id": "starshield-ukraine-2026-12-23",
-      "subsection": "ops",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "SpaceX says it slowed Starshield speeds in Ukraine over contract terms",
-      "summary": "Breaking Defense reported Dec. 23 that SpaceX took responsibility for slowing Starshield speeds in Ukraine, citing what the company described as a violation of contract terms. SpaceX said systems contracted through the Air Force could be used for drone warfare, and that the contract states Starshield is not available for use on aircraft. The company said it set the default speed of Starlink-based communications in Ukraine at 80 mph, Ukraine’s highest road speed limit. Breaking Defense said SpaceX stated that the Air Force confirmed the changes were consistent with the contract, and that the company has briefed members of Congress.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/"
         }
       ]
     }

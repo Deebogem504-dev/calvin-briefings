@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 15–25, 2026",
-  "readFirst": "Covers Dec. 15–25. New: Army Contracting Command posted a Dec. 23 call for solutions for a lighter M-SHORAD Increment 4 system; that item is on the Army page. DVIDS posted Dec. 24 that Naval Surface Warfare Center Port Hueneme will lead logistics and engineering for the Joint Laser Weapon System. Janes’s Dec. 23 Vampire K2 item remains. Tom’s Hardware’s Dec. 22 Phison post-quantum SSD controllers, Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s mobile Leonidas award remain. The compute subsection is empty. No new Army quantum award dated Dec. 24–25 was opened.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: Interesting Engineering reported Dec. 22 that an MIT Lincoln Laboratory diamond quantum sensor doubled magnetic-navigation accuracy in flight tests, and that the lab is working with Army Research Laboratory to tune it for Army use. Tom’s Hardware reported Dec. 27 that Finland and NATO allies monitored a Russian-flagged tanker after a tip about a possible undersea-cable sabotage plan. Weekly cleanup removed Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s Dec. 15 mobile Leonidas award. The compute subsection is empty. No new Army quantum award dated Dec. 25–28 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "id": "magnav-army-2026-12-22",
+      "subsection": "quantum",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 18–22",
+      "headline": "MIT sensor doubles magnetic-navigation accuracy; Army lab is tuning it",
+      "summary": "Interesting Engineering reported Dec. 22 that a diamond-based quantum sensor developed by MIT Lincoln Laboratory delivered twice the accuracy of conventional magnetic navigation sensors during flight tests in typical conditions. The story said existing MagNav units measure only field strength, while the MIT sensor also measures direction, and that flight tests in 2022 showed it working where scalar measurements fail. Interesting Engineering said the laboratory transferred the sensor to Frequency Electronics in 2025 as part of a Defense Innovation Unit program, and that Leidos is developing algorithms that use the new measurements. The story said the lab is also working with the U.S. Army Research Laboratory to tune the device for Army use, and that the MIT announcement provides no details on when the system might enter service.",
+      "sources": [
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup"
+        }
+      ]
+    },
+    {
       "id": "phison-pqc-2026-12-22",
       "subsection": "quantum",
       "date": "2026-12-22",
@@ -39,34 +53,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start"
-        }
-      ]
-    },
-    {
-      "id": "microsoft-pqc-2026-12-18",
-      "subsection": "quantum",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Microsoft moves its post-quantum target for critical products to the end of 2027",
-      "summary": "Microsoft said Dec. 18 that it is accelerating its target to transition critical products and services to hybrid cryptography, combining classical and post-quantum algorithms, from 2029 to the end of 2027. Mark Russinovich, CTO and deputy CISO of Microsoft Azure, said recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind classical cryptography. Microsoft said it joined the Linux Foundation Post-Quantum Cryptography Alliance and will help stand up a cryptographic-agility effort. Microsoft said it will provide an update on its plan and roadmap in late January 2027.",
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
-        }
-      ]
-    },
-    {
-      "id": "bis-quantum-2026-12-15",
-      "subsection": "quantum",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Commerce requires licenses for quantum gear and backside-power chip tools",
-      "summary": "The Federal Register published an interim final rule on Dec. 15 in which the Bureau of Industry and Security implements a worldwide licensing requirement on selected quantum and semiconductor commodities, software, and technology. The bureau named large-scale helium refrigeration systems, cryogenic electronic-computer design-automation software, ultra-stable resonator cavities, and backside power delivery software and technology. The rule adds four new Export Control Classification Numbers, is effective Dec. 15, 2026, and says license applications will be reviewed case by case. Comments are due Feb. 16, 2027.",
-      "sources": [
-        {
-          "name": "Federal Register",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
         }
       ]
     },
@@ -85,16 +71,16 @@
       ]
     },
     {
-      "id": "epirus-mobile-tech-2026-12-15",
-      "subsection": "autonomy",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "Epirus says a mobile Leonidas award targets swarms and fiber-optic drones",
-      "summary": "Epirus said Dec. 15 that an $18 million Army award will develop and deliver mobile configurations of its Leonidas high-power microwave platform. Epirus said the program will transition from two fixed-base Leonidas platforms to an undisclosed mix of Leonidas Ground Vehicle configurations and Leonidas Medium units. The company said the mobile systems are meant to support concepts of employment for swarm and fiber-optic-controlled drone defeat. Epirus said it will support and deliver the mobile configurations through the end of calendar 2027.",
+      "id": "undersea-cable-2026-12-27",
+      "subsection": "space",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 27",
+      "headline": "Tom’s Hardware: NATO allies monitored a tanker after a Baltic cable-sabotage tip",
+      "summary": "Tom’s Hardware reported Dec. 27 that a seafarer tipped off Finnish authorities that the crew of a Russian shadow vessel was planning to drag the ship’s anchor across undersea cables in the Gulf of Finland. The story said Finland and several NATO allies monitored the ship from the Gulf of Finland to the Atlantic Ocean without incident, citing Foreign Policy. Tom’s Hardware said it remains unclear whether the seafarer was a whistleblower or a provocateur testing Baltic reactions. The story said suspected sabotage of undersea cables has increased, and that European navies have started boarding ships suspected of sabotage.",
       "sources": [
         {
-          "name": "Epirus",
-          "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident"
         }
       ]
     },

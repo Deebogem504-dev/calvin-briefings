@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 15–25, 2026",
-  "readFirst": "Covers Dec. 15–25. New: Army Contracting Command posted a Dec. 23 call for solutions for M-SHORAD Increment 4, with solution briefs due Feb. 5, 2027. ATEC and ACC-Aberdeen posted a Dec. 23 special notice for the ATEC IT support-services recompete, with a tentative Feb. 4 industry day at Aberdeen Proving Ground. Breaking Defense reported Dec. 24 that the Army’s own cyber strategy is still in draft pending the department strategy. The Dec. 23 CX2 counter-drone award, the Dec. 23 data-forum account, and the Dec. 18 Red Hat virtualization IDIQ remain. No Dec. 24 or Dec. 25 war.gov contracts list was posted. No new NETCOM release dated Dec. 24–25 was opened. No newly reported Army enterprise software license dated Dec. 24–25 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 24–25 was found. The week-ahead subsection is empty.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: Defence Blog reported Dec. 28 that an Army ATHENA-R spy plane flew coast to coast across South Korea, and Dec. 27 that an Army ARTEMIS II jet flew more than 1,000 miles along NATO’s eastern flank. Defence Blog also reported Dec. 26 that M-SHORAD Increment 4 winners would deliver up to four prototypes in six to eight months. The Dec. 23 CX2 award, the Dec. 23 ATEC IT recompete notice, the Dec. 23 data-forum account, and the Dec. 22 JTAARS white-paper call remain. Weekly cleanup removed the Dec. 18 Red Hat virtualization IDIQ and the Dec. 18 Google cloud modification. No Dec. 24–28 war.gov contracts list was posted; the latest list remains Dec. 23. No new NETCOM release dated Dec. 25–28 was opened. No newly reported Army enterprise software license dated Dec. 25–28 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 25–28 was found. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -51,16 +51,48 @@
       ]
     },
     {
+      "id": "athena-korea-2026-12-28",
+      "subsection": "modernization",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Army ATHENA-R spy plane flies coast to coast across South Korea",
+      "summary": "Defence Blog reported Dec. 28 that a U.S. Army ATHENA-R spy plane, registered N291SR, flew across South Korea from one coast to the other on Monday, following a route south of the border with North Korea, according to flight-tracking data. The story said the aircraft headed northeast to the eastern coast, turned over the sea, crossed again near Seoul, and that the two turning points were roughly 480 kilometers apart. Defence Blog said ATHENA-R is a Bombardier Global 6500 modified by L3Harris to collect radar and communications intelligence, and that the jets are owned by contractors and fly missions for the Army. The story said N291SR arrived at Camp Humphreys in February 2025 for an operational assessment, and that a second ATHENA-R later joined it in South Korea.",
+      "sources": [
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-spy-plane-flies-along-the-north-korean-border/"
+        }
+      ]
+    },
+    {
+      "id": "artemis-nato-2026-12-27",
+      "subsection": "modernization",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 27",
+      "headline": "Army ARTEMIS II jet flies more than 1,000 miles along NATO’s eastern flank",
+      "summary": "Defence Blog reported Dec. 27 that a U.S. Army ARTEMIS II intelligence jet flew from Romania’s Black Sea coast to the edge of Russia’s Kaliningrad exclave on Sunday, tracing NATO’s eastern border for more than 1,600 kilometers, according to flight-tracking data. The story said the aircraft, registered N159L and flying as BRIO66, crossed Romania, Hungary, Slovakia, Poland, and Lithuania before flying out over the Baltic Sea near Klaipėda. Defence Blog said ARTEMIS II is a Bombardier Challenger 650 packed with sensors that pick up radar and radio signals, and that Leidos owns and flies the plane on behalf of the Army. The story said the same aircraft made a similar trip from Romania to Kaliningrad on Wednesday, and that Leidos holds a contract worth up to $127 million to keep the jet working over Europe through the summer of 2027.",
+      "sources": [
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-spy-jet-flies-1000-miles-along-natos-eastern-flank/"
+        }
+      ]
+    },
+    {
       "id": "mshorad-inc4-2026-12-23",
       "subsection": "modernization",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23–24",
+      "date": "2026-12-26",
+      "dateLabel": "Dec 23–26",
       "headline": "Army seeks a lighter M-SHORAD Increment 4 system for light brigades",
-      "summary": "Army Contracting Command at Redstone Arsenal posted a Dec. 23 call for solutions, MOSAIC-26-06, for Maneuver-Short Range Air Defense Increment 4. The notice says light maneuver forces lack a dedicated mobile air-defense capability against unmanned aircraft Groups 1–3 and low-flying rotary- and fixed-wing aircraft, especially during joint forcible entry. The Army wants a C-130-transportable, air-droppable, sling-loadable system that can ride Infantry Squad Vehicles or Robotic Combat Vehicles, and solution briefs are due Feb. 5, 2027. Interesting Engineering reported Dec. 24 that the proposed package could combine counter-drone weapons, conventional air defense, and electronic warfare on a removable pallet.",
+      "summary": "Army Contracting Command at Redstone Arsenal posted a Dec. 23 call for solutions, MOSAIC-26-06, for Maneuver-Short Range Air Defense Increment 4. The notice says light maneuver forces lack a dedicated mobile air-defense capability against unmanned aircraft Groups 1–3 and low-flying rotary- and fixed-wing aircraft, especially during joint forcible entry. The Army wants a C-130-transportable, air-droppable, sling-loadable system that can ride Infantry Squad Vehicles or Robotic Combat Vehicles, and solution briefs are due Feb. 5, 2027. Defence Blog reported Dec. 26 that companies selected would build up to four fully functioning prototype platforms within six to eight months of an award, and that the first judging criterion is ownership of technical data that minimizes vendor lock.",
       "sources": [
         {
           "name": "GovTribe",
           "url": "https://govtribe.com/file/government-file/mosaic2606-m-shorad-inc-4-cfs-final-dot-pdf"
+        },
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/"
         },
         {
           "name": "Interesting Engineering",
@@ -83,34 +115,6 @@
       ]
     },
     {
-      "id": "arl-symposium-apg-2026-12-21",
-      "subsection": "modernization",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Army Research Laboratory holds its first science symposium at Aberdeen",
-      "summary": "The Army said Dec. 21 that DEVCOM Army Research Laboratory hosted its first ARL Science and Technology Symposium at Aberdeen Proving Ground. The Army said more than 300 ARL researchers, business professionals, and security experts attended, and that more than 100 ARL teammates presented research ranging from autonomous systems to biomaterials and wearable sensors. Acting Director Kimberly Ploskonka said the event is meant to deepen understanding of the future operating environment. The Army said 28 teams took part in an Autonomous Sustainment Tabletop Exercise, and that 10 teams reached the finals.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297625/inaugural_arl_science_and_technology_symposium_fosters_collaboration_strategic_vision_critical_to_army_readiness"
-        }
-      ]
-    },
-    {
-      "id": "amc-adv-mfg-2026-12-23",
-      "subsection": "modernization",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "AMC says it is the Army’s lead integrator for advanced manufacturing",
-      "summary": "Federal News Network reported Dec. 23 that Carolyn Farmer of Army Materiel Command said the command’s acting commanding general has been the Army’s lead integrator and lifecycle manager for advanced manufacturing for the last five months. John Stralek said he leads advanced manufacturing for Group 1 attritable drones, and that lifecycle management for those systems is about keeping a supply chain that can make more aircraft. Farmer said AMC awarded the first contract under its Advanced Manufacturing Commercial Solutions Opening on Sept. 28, in what she said was 38 days. Stralek said the opening is a continuous solicitation that can award a company on its own technical merit.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/army/2026/12/from-3d-printed-parts-to-faster-production-how-the-army-is-rethinking-its-supply-chains/"
-        }
-      ]
-    },
-    {
       "id": "atec-itss-2026-12-23",
       "subsection": "contracts",
       "date": "2026-12-23",
@@ -125,38 +129,6 @@
         {
           "name": "GovTribe",
           "url": "https://govtribe.com/file/government-file/itssrecompetenoticedec2026-itss-recompete-special-notice-23-december-2026-dot-pdf"
-        }
-      ]
-    },
-    {
-      "id": "virt-idiq-2026-12-18",
-      "subsection": "contracts",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Army awards BrainGu, Nutanix, and Red Hat an $820 million virtualization IDIQ",
-      "summary": "The Department of War said Dec. 18 that BrainGu LLC of Grand Rapids, Michigan, Nutanix of San Jose, California, and Red Hat of McLean, Virginia, will compete for each order of an $820,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for commercially available virtualization solutions for enterprise hosting environments. The department said bids were solicited via the internet and seven were received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 17, 2031. Army Contracting Command, Rock Island Arsenal, Illinois, is the contracting activity. GovConWire reported Dec. 21 that the three companies will vie for individual orders under that ceiling.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
-        },
-        {
-          "name": "GovConWire",
-          "url": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq"
-        }
-      ]
-    },
-    {
-      "id": "google-cloud-2026-12-18",
-      "subsection": "contracts",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "Army adds $395.93 million to a Google cloud order, face value $442.7 million",
-      "summary": "The Department of War said Dec. 18 that Google Public Sector LLC of Reston, Virginia, was awarded a $395,930,000 modification to contract W519TC-25-F-A214 for cloud computing services, with a total cumulative face value of $442,702,668. The department said one bid was solicited and one was received, that work locations and funding will be determined with each order, and that the estimated completion date is Dec. 7, 2028. Army Contracting Command, Rock Island Arsenal, Illinois, is the contracting activity. The announcement did not say which Army organizations will use the services or how much was obligated at award.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
         }
       ]
     },

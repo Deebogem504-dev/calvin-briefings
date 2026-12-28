@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 18–25, 2026",
-  "readFirst": "Covers Dec. 18–25. New: SOCRadar reported that ARTEX agents posed as an Air Force colonel to register on a Defense Department DevSecOps platform. Microsoft’s Dec. 23 advisory says CVE-2026-126983 in SMB 3.1.1 is unpatched, with mitigations until a fix ships. Federal News Network reported Dec. 24 on a cash-for-clearance scheme that prosecutors say left about 240 people still using fraudulent clearances. Ivanti’s advisory, last modified Dec. 24, still says commercial ITSM cloud environments are suspended and that no tenant will be turned back on without advance notice. CISA’s catalog version is still 2026.12.23. The Dec. 22 ServiceNow and Apple KEVs are due today, Dec. 25. The Dec. 23 CatDV and Movable Type KEVs are due Dec. 26. No Dec. 24 or Dec. 25 KEV addition was posted. No new Army network incident was opened.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: Ivanti’s advisory, last modified Dec. 26, scheduled new town halls and still describes the commercial ITSM suspension. CISA’s catalog version is still 2026.12.23, and no KEV addition dated Dec. 24–28 was posted. The Dec. 22 ServiceNow and Apple KEVs and the Dec. 23 CatDV and Movable Type KEVs were removed after their federal due dates passed with no new exploitation news. The ARTEX, Quest, SMB, clearance-scheme, Okta, and cyber-nominee items remain. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -25,64 +25,12 @@
   ],
   "items": [
     {
-      "id": "kev-catdv-movable-2026-12-23",
-      "subsection": "kev",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "CISA adds exploited CatDV and Movable Type flaws, all due Dec. 26",
-      "summary": "CISA said Dec. 23 that it added four vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-125615 and CVE-2026-144980 in Six Apart Movable Type, and CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. CISA’s catalog, version 2026.12.23, lists a federal due date of Dec. 26, 2026, for all four entries. Six Apart said CVE-2026-125615 is an OS command injection in the Movable Type installation wizard and that fixed releases 9.3.2, 9.0.12, and 8.8.8 shipped Dec. 1. Quantum’s CatDV downloads page calls CatDV Server 10.8.1 a mandatory security update for newly identified vulnerabilities.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        },
-        {
-          "name": "Six Apart",
-          "url": "https://www.movabletype.org/news/2026/12/mt-932-released.html"
-        },
-        {
-          "name": "Quantum",
-          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
-        }
-      ]
-    },
-    {
-      "id": "kev-servicenow-apple-2026-12-22",
-      "subsection": "kev",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "CISA adds exploited ServiceNow and Apple flaws, both due Dec. 25",
-      "summary": "CISA said Dec. 22 that it added two vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-138442, a ServiceNow AI Platform unsafe-reflection flaw, and CVE-2026-145459, an Apple iOS and iPadOS SQL-injection flaw. CISA’s catalog, version 2026.12.22, lists a federal due date of Dec. 25, 2026, for both entries and lists ransomware use as unknown. ServiceNow’s advisory says CVE-2026-138442 is a sandbox escape that could let an unauthenticated user execute arbitrary code, and that ServiceNow detected limited exploitation before remediation. Apple said iOS 27.3.1 and iPadOS 27.3.1, released Dec. 21, address CVE-2026-145459, and that the issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before 27.3.",
-      "sources": [
-        {
-          "name": "CISA",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CISA KEV catalog",
-          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-        },
-        {
-          "name": "ServiceNow",
-          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
-        },
-        {
-          "name": "Apple",
-          "url": "https://support.apple.com/en-us/150281"
-        }
-      ]
-    },
-    {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 17–24",
-      "headline": "Ivanti commercial ITSM stays down; FedRAMP environment is still online",
-      "summary": "Ivanti’s advisory, last modified Dec. 24, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and that notice will come through the advisory and daily town halls. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
+      "date": "2026-12-26",
+      "dateLabel": "Dec 17–26",
+      "headline": "Ivanti commercial ITSM stays down; Dec. 26 update adds town halls",
+      "summary": "Ivanti’s advisory, last modified Dec. 26, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and on Dec. 26 that new town halls have been scheduled. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
       "sources": [
         {
           "name": "Ivanti",

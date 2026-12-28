@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 16–25, 2026",
-  "readFirst": "Covers Dec. 16–25. New: Trump said Dec. 24 that he will sign the chip export-control bill and will not veto it. Google updated its Gemini Helium post on Dec. 23 to add Helium for cyber for approved Fairwind accounts. METR published a Dec. 22 control assessment saying Anthropic’s monitoring would likely miss well-executed attempts to create rogue internal agent deployments. OpenAI’s EIM-1 report says the company resumed internal use of that model under more restrictive conditions. Tom’s Hardware reported Dec. 24 on a claimed scrap-smuggling route for Nvidia servers and on a U.S. data-center loophole for Chinese access to AI GPUs. The Dec. 22 METR cheating assessment and the Dec. 23 Nvidia $512 million filings story remain.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: Trump said Dec. 27 that he will not sign the Export Controls Modernization Act but will allow it to become law without his signature. Google DeepMind said Dec. 27 that it started rolling out cryptanalysis safeguards on Gemini Carbon and Neon. Tom’s Hardware reported Dec. 27 that Jensen Huang said Nvidia will become a frontier model company and will rent some AI hardware, and Dec. 26 that China standardized rare-earth penalty rules. Anthropic and OpenAI newsrooms showed no new official post dated Dec. 25–28. Weekly cleanup removed items dated before Dec. 21. The Dec. 22 DLA digital-employees item was dropped to stay within the section count. The open and local models and AI in defense subsections are empty.",
   "subsections": [
     {
       "id": "anthropic",
@@ -111,6 +111,20 @@
       ]
     },
     {
+      "id": "gemini-crypto-2026-12-27",
+      "subsection": "google",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 27",
+      "headline": "Google starts rolling out cryptanalysis safeguards on Gemini Carbon and Neon",
+      "summary": "Google DeepMind said Dec. 27 that it has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon, intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity gaps that affect cryptography. DeepMind said it will update its Generative AI Prohibited Use Policy to make explicit that using its models to reduce the security of widely used cryptography is prohibited. DeepMind said defenders can still use Gemini to port code to post-quantum cryptography and to secure software with cryptographic libraries. DeepMind said the guardrails can occasionally produce unnecessary refusals and that it is refining them to reduce false positives.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
       "id": "gemini-helium-cyber-2026-12-23",
       "subsection": "google",
       "date": "2026-12-23",
@@ -125,16 +139,16 @@
       ]
     },
     {
-      "id": "deepmind-oversight-2026-12-21",
-      "subsection": "google",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Google DeepMind starts rolling out a security oversight agent for AI agents",
-      "summary": "Google DeepMind said Dec. 21 that its security oversight agent inspects autonomous agent actions before they run, combining rule-based code, Google tools such as Open Source Insights, and selective AI reasoning. DeepMind said the system already protects tens of millions of live internal developer actions, and that an initial rollout has begun in Google Antigravity Auto mode and for code execution in the Gemini app. DeepMind said that in one adversarial test, attacks went through four times less often than with a purely AI-based monitor, and that the system lets nearly 99 percent of actions in live internal workflows pass without interruption. DeepMind said Gray Swan evaluations on Gemini 3.8 Flash found nearly three times fewer successful prompt-injection attacks when the oversight agent was paired with existing safeguards.",
+      "id": "nvidia-frontier-2026-12-27",
+      "subsection": "nvidia",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 27",
+      "headline": "Tom’s Hardware: Huang says Nvidia will be a frontier model company and rent some chips",
+      "summary": "Tom’s Hardware reported Dec. 27 that Nvidia CEO Jensen Huang told the No Priors podcast that Nvidia is going to be a frontier AI model company, and that it already leads in physical AI, robotics, biology, and transportation. Tom’s Hardware said Huang conceded Nvidia trails rivals in large language models and intends to close that gap with Nemotron-4, offering open foundation models that partners such as Cognition, Mistral, and Perplexity can fine-tune. The story said Huang said that wherever there are questions, Nvidia will retain ownership of its technology and rent the product rather than sell it. Tom’s Hardware said Huang said Nvidia will have to monitor some of those assets for decades, through disposal.",
       "sources": [
         {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
         }
       ]
     },
@@ -155,22 +169,36 @@
     {
       "id": "chip-export-trump-2026-12-22",
       "subsection": "policy",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 21–24",
-      "headline": "Trump says he will sign the chip export-control bill and will not veto it",
-      "summary": "NBC News reported Dec. 24 that President Donald Trump said he will sign sweeping new export controls that Congress unanimously passed, telling the network “I’m going to sign it” and “I’m not going to do a veto.” NBC said Trump later told reporters the United States wants to guard elite chips and sell more standard chips, and that he would read the bill carefully that night. Reuters reported Dec. 24 that Trump received the bill on Dec. 21 and that his deadline to approve or veto it is Jan. 1. CBS News reported that Trump said at Mar-a-Lago he would read the bill and then sign it.",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 24–27",
+      "headline": "Trump says he will not sign the chip export-control bill but will let it become law",
+      "summary": "NBC News reported Dec. 27 that President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 because it is not necessary and does serious damage to the U.S. relationship with China, and that he would allow the legislation to move forward without his signature. NBC said the bill was transmitted to Trump on Dec. 21 after both chambers passed it unanimously, and that it would become law if he neither signed nor vetoed it by Jan. 1. ABC News reported Dec. 27 that the House passed the measure 331-0, and that the bill would bar Commerce from licensing restricted chips such as Nvidia Blackwell to companies in China while allowing covered chips such as the H200 with 15 days’ notice to Congress. Tom’s Hardware reported Dec. 27, citing Axios, that a White House message to Republican lawmakers warned the restrictions could spur a Chinese attack on Taiwan.",
       "sources": [
         {
           "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+          "url": "https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+        }
+      ]
+    },
+    {
+      "id": "rare-earth-miit-2026-12-26",
+      "subsection": "policy",
+      "date": "2026-12-26",
+      "dateLabel": "Dec 23–26",
+      "headline": "Tom’s Hardware: China sets nationwide fines for rare-earth quota violations",
+      "summary": "Tom’s Hardware reported Dec. 26 that China’s Ministry of Industry and Information Technology introduced nationwide standards for penalties against companies that violate rare-earth production quotas and supply-chain traceability requirements. The story said the six-page document took effect Dec. 23 and sets quantitative criteria for six categories of violations. Tom’s Hardware said miners that exceed annual quotas by more than 30 percent face fines of eight to 10 times illegal proceeds and must suspend operations. The story said the rules do not add new production or export restrictions, but could make it harder to supply rare earths outside government-controlled channels amid U.S. tightening of chip-tool export controls.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
         }
       ]
     },
@@ -185,34 +213,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub"
-        }
-      ]
-    },
-    {
-      "id": "wh-ai-laws-2026-12-22",
-      "subsection": "policy",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "White House tells agencies to enforce existing laws against AI risks",
-      "summary": "Nextgov reported Dec. 22 that the White House Super Intelligence task force sent a memo to agency heads telling them to keep enforcing existing consumer-protection and federal laws as SI models are developed. Nextgov said the memo outlines four broad risks: harms to children and families, fraud and financial crimes, cyberattacks and threats to critical infrastructure, and threats to national security and American AI leadership. Nextgov said the memo also tells agencies to consider modernizing existing regulations or adopting additional ones. Nextgov said the memo came shortly after Congress sent Trump an export-controls bill.",
-      "sources": [
-        {
-          "name": "Nextgov",
-          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/"
-        }
-      ]
-    },
-    {
-      "id": "dla-agents-2026-12-22",
-      "subsection": "defense-ai",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "DLA CIO says AI agents will need to be managed like digital employees",
-      "summary": "Nextgov reported Dec. 22 that Defense Logistics Agency CIO Adarryl Roberts said DLA has more than 190 robotic-process-automation bots running 24/7 and that they have created more than 300,000 hours a year in additional labor. Roberts said agentic agents will be able to think and make decisions, and that organizations will have to manage those digital employees and measure their production. Nextgov said Roberts described a DLA data fabric that puts agency data into Google Cloud as a single source of truth for department, government, and NATO partners. Roberts said DLA has an AI Center of Excellence for oversight and governance of models.",
-      "sources": [
-        {
-          "name": "Nextgov",
-          "url": "https://www.nextgov.com/people/2026/12/growing-digital-employees-and-tech-savvy-humans-dla/417829/"
         }
       ]
     }

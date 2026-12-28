@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 15–25, 2026",
-  "readFirst": "Covers Dec. 15–25. No new WWT blog post dated Dec. 23–25 was found; the newest listed post remains the Dec. 20 NSPM-19 note. The Dec. 22 Horizon3 NodeZero item, the Dec. 20 NSPM-19 post, the Dec. 17 NX-OS post, and the Dec. 16 GTC Washington post remain. The leadership, conference, and signal-mapping subsections are empty.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. No new WWT blog post dated Dec. 23–28 was found; the newest listed post remains the Dec. 20 NSPM-19 note, which weekly cleanup removed because it is older than seven days. The Dec. 22 Horizon3 NodeZero item remains. Weekly cleanup also removed the Dec. 17 NX-OS post and the Dec. 16 GTC Washington post. The leadership, conference, and signal-mapping subsections are empty. The section is short of its usual minimum after the cleanup.",
   "subsections": [
     {
       "id": "content",
@@ -39,48 +39,6 @@
         {
           "name": "Horizon3",
           "url": "https://horizon3.ai/news/press-release/wwt-used-horizon3s-nodezero-to-compromise-an-ai-account-2-minutes-10-seconds-after-first-exploit/"
-        }
-      ]
-    },
-    {
-      "id": "wwt-nspm19-2026-12-20",
-      "subsection": "content",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20",
-      "headline": "WWT explains NSPM-19 deadlines for federal civilian cyber inventories",
-      "summary": "WWT published a Dec. 20 post on National Security Presidential Memorandum 19, which it said the White House issued Dec. 11. WWT said the memo requires each federal civilian agency to name an Action Officer by Dec. 26, produce a dynamically maintained inventory of internet-facing IT and operational technology by Jan. 10, and complete a risk-prioritized assessment within 90 days. WWT said the memo binds federal civilian agencies and expressly excludes the military departments and actions involving national security systems, which it said are governed by NSPM-12. WWT said the memo sets no mandatory requirements for private operators and appropriates no new money.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/nspm-19-what-the-new-federal-cyber-clock-means-inside-government-and-beyond"
-        }
-      ]
-    },
-    {
-      "id": "wwt-nxos-swim-2026-12-17",
-      "subsection": "content",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17",
-      "headline": "WWT walks through NX-OS upgrades that keep redundant Nexus switches up",
-      "summary": "WWT published a Dec. 17 post on Cisco Nexus Dashboard Software Image Management, which upgrades NX-OS across a fabric in update groups. WWT said update groups keep virtual port-channel peers from reloading together, and that serial execution upgrades redundant spines and border gateways one at a time. WWT said the Prepare step stages and validates the image without a reload, so most of the work can happen before the change window, and that maintenance mode takes each switch out of the fabric’s routing before it reloads. WWT said Live Protect can mitigate some vulnerabilities on a running switch until the next window, and that the permanent fix is still an upgrade.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/upgrading-nx-os-at-scale-with-cisco-nexus-dashboard-software-image-management"
-        }
-      ]
-    },
-    {
-      "id": "wwt-gtc-dc-2026-12-16",
-      "subsection": "content",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "headline": "WWT’s GTC DC notes put governance, power, and edge vision ahead of new models",
-      "summary": "WWT published a Dec. 16 post on NVIDIA GTC Washington, held Nov. 30 to Dec. 3. WWT said Justin Boitano, NVIDIA’s vice president of enterprise computing, described OpenShell as a secure runtime that controls what an AI agent can access, and that Dell’s Hugo Umana said sovereign AI starts by seeing and governing data in place, including for air-gapped deployments. WWT said NVIDIA’s DSX AI Factory packages Vera Rubin computing, networking, power, and liquid cooling into containers that can be deployed in as little as 14 days at a prepared site. WWT said its own session, with Federal SI advisor Aaron Palermo and NVIDIA’s Forrest Bussler, walked through using agents to build vision models for airspace monitoring, from a general-purpose check down to a lightweight model on a field device.",
-      "sources": [
-        {
-          "name": "WWT",
-          "url": "https://www.wwt.com/blog/nvidia-gtc-dc-five-insights-for-putting-ai-into-production"
         }
       ]
     }

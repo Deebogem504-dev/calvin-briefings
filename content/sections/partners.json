@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 15–25, 2026",
-  "readFirst": "Covers Dec. 15–25. New: The Register reported Dec. 24 that HPE’s VM Essentials is running at nearly 2,800 customers on about 1.8 million cores. Microsoft’s Dec. 23 SMB advisory is on the Cyber page. Red Hat published a Dec. 25 Friday Five roundup and had no new Army or Department of War award dated Dec. 24–25; the Dec. 22 OpenShift AI advisory, the Dec. 21 HARBOR item, and the Dec. 18 Army virtualization award remain. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 24–25. No newly reported Army or Department of War enterprise software agreement dated Dec. 24–25 was found.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. Weekly cleanup removed HPE’s Dec. 18 post-quantum post. Red Hat’s Dec. 25 Friday Five, the Dec. 22 OpenShift AI advisory, and the Dec. 21 HARBOR item remain; no new Red Hat Army or Department of War award dated Dec. 25–28 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 25–28. HPE’s newsroom showed no new post after Dec. 18. No newly reported Army or Department of War enterprise software agreement dated Dec. 25–28 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -99,20 +99,6 @@
       ]
     },
     {
-      "id": "hpe-pqc-2026-12-18",
-      "subsection": "hpe",
-      "date": "2026-12-18",
-      "dateLabel": "Dec 18",
-      "headline": "HPE says organizations should inventory cryptography and start the PQC move now",
-      "summary": "HPE said Dec. 18 that organizations should inventory the cryptography they rely on and begin moving to approved post-quantum algorithms, rather than wait for a cryptographically relevant quantum computer or for AI to find weaknesses in current algorithms. HPE Deputy CTO Andrew Wheeler said NIST has finalized FIPS 203, 204, and 205, and that U.S. Executive Order 14412 sets federal migration milestones that include initial pilots by the end of 2027. HPE said it is delivering post-quantum capabilities starting at the silicon level, including iLO, and extending them to Alletra Fibre Channel storage and Juniper SRX firewalls. HPE said its cybersecurity service offers a standalone PQC readiness report and roadmap.",
-      "sources": [
-        {
-          "name": "HPE",
-          "url": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-time-to-implement-post-quantum-cryptography-is-now.html"
-        }
-      ]
-    },
-    {
       "id": "netapp-ef80l-partner-2026-12-21",
       "subsection": "netapp",
       "date": "2026-12-21",
@@ -183,6 +169,20 @@
       ]
     },
     {
+      "id": "redhat-friday-five-2026-12-25",
+      "subsection": "other",
+      "date": "2026-12-25",
+      "dateLabel": "Dec 25",
+      "headline": "Red Hat’s Friday Five highlights Lightwell fixes and open-model work",
+      "summary": "Red Hat published a Dec. 25 Friday Five noting that CEO Matt Hicks told CNBC that Lightwell, a joint Red Hat and IBM initiative, uses AI to address open-source vulnerabilities and has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. The roundup said Red Hat and IBM reported that Lightwell identified and remediated more than 1,000 previously unknown Java vulnerabilities. It also pointed to Red Hat commentary on open models versus open-source software, and to collaboration with NVIDIA and others in the asago community on turning AI policies into threat scenarios, tests, and controls.",
+      "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat"
+        }
+      ]
+    },
+    {
       "id": "redhat-rhoai-2026-12-22",
       "subsection": "other",
       "date": "2026-12-22",
@@ -211,20 +211,6 @@
         {
           "name": "Red Hat",
           "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-open-hybrid-cloud-technologies-harbor-accelerate-development-software-medical-device"
-        }
-      ]
-    },
-    {
-      "id": "redhat-friday-five-2026-12-25",
-      "subsection": "other",
-      "date": "2026-12-25",
-      "dateLabel": "Dec 25",
-      "headline": "Red Hat’s Friday Five highlights Lightwell fixes and open-model work",
-      "summary": "Red Hat published a Dec. 25 Friday Five noting that CEO Matt Hicks told CNBC that Lightwell, a joint Red Hat and IBM initiative, uses AI to address open-source vulnerabilities and has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. The roundup said Red Hat and IBM reported that Lightwell identified and remediated more than 1,000 previously unknown Java vulnerabilities. It also pointed to Red Hat commentary on open models versus open-source software, and to collaboration with NVIDIA and others in the asago community on turning AI policies into threat scenarios, tests, and controls.",
-      "sources": [
-        {
-          "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat"
         }
       ]
     }

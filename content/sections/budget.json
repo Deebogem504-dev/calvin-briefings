@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-25",
-  "covers": "Dec 15–25, 2026",
-  "readFirst": "Covers Dec. 15–25. Trump said Dec. 24 that he will sign the chip export-control package; that item is on the AI page. The Dec. 23 Federal News Network NDAA reset story, the Dec. 22 contractor warning, and the Dec. 21 Senate adjournment remain. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 24–25 was found.",
+  "compiled": "2026-12-28",
+  "covers": "Dec 21–28, 2026",
+  "readFirst": "Covers Dec. 21–28. New: Alabama Public Radio reported Dec. 26, citing the Associated Press, that House Armed Services Chairman Mike Rogers is pushing Congress to return Monday to reconsider the stalled $1.15 trillion NDAA. The Dec. 23 Federal News Network NDAA reset story, the Dec. 22 contractor warning, and the Dec. 21 Senate adjournment remain. Weekly cleanup removed the Dec. 15 Washington Post story on a Pentagon request for about $50 billion more for AI. The appropriations subsection is empty after that cleanup. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 25–28 was found.",
   "subsections": [
     {
       "id": "approps",
@@ -25,16 +25,16 @@
   ],
   "items": [
     {
-      "id": "pentagon-ai-50b-2026-12-15",
-      "subsection": "approps",
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "headline": "The Post says the Pentagon wants about $50 billion more for AI",
-      "summary": "The Washington Post reported Dec. 15 that shortages of computing power and funding, and broader security concerns, are obstacles as the government integrates artificial intelligence into classified military and intelligence networks. The Post said the Trump administration is asking Congress for about $50 billion in additional AI-related funding for the Defense Department, according to two current and two former U.S. officials. The Post said the entire U.S. intelligence budget for the fiscal year that ended Sept. 30 was $109 billion.",
+      "id": "ndaa-rogers-2026-12-26",
+      "subsection": "ndaa",
+      "date": "2026-12-26",
+      "dateLabel": "Dec 26",
+      "headline": "Rogers presses Congress to return Monday and reconsider the stalled NDAA",
+      "summary": "Alabama Public Radio reported Dec. 26, citing the Associated Press, that House Armed Services Committee Chairman Mike Rogers of Alabama is pushing for Congress to return to Washington on Monday to reconsider the stalled $1.15 trillion National Defense Authorization Act. The story said the bill failed in the House 205-216 on Dec. 16 and in the Senate 56-42 on Dec. 20, over disagreements on the war with Iran. Alabama Public Radio said Democrats have preferred to tackle the defense bill next year, when they take charge in January. The story said the funding is allocated separately through appropriations, which would be tackled next year.",
       "sources": [
         {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+          "name": "Alabama Public Radio",
+          "url": "https://www.apr.org/news/2026-12-26/alabama-u-s-house-member-tries-to-rally-congress-to-pass-the-pentagon-budget"
         }
       ]
     },

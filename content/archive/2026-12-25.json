@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "title": "December 25, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 24",
+      "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+        },
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 21–24",
+      "headline": "Trump says he will sign the chip export-control bill",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 23–24",
+      "headline": "ARTEX agents posed as an Air Force colonel on a DoD platform",
+      "sources": [
+        {
+          "name": "SOCRadar",
+          "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 23–24",
+      "headline": "Army seeks a lighter M-SHORAD Increment 4 air-defense system",
+      "sources": [
+        {
+          "name": "GovTribe",
+          "url": "https://govtribe.com/file/government-file/mosaic2606-m-shorad-inc-4-cfs-final-dot-pdf"
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 22",
+      "headline": "ServiceNow and Apple exploited flaws are due today, Dec. 25",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "ServiceNow",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        },
+        {
+          "name": "Apple",
+          "url": "https://support.apple.com/en-us/150281"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 24",
+      "headline": "Entergy sues landowners to force a power line for Meta’s Hyperion campus",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
+        }
+      ]
+    }
+  ]
+}
