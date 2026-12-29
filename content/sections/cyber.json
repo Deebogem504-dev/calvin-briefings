@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: Ivanti’s advisory, last modified Dec. 26, scheduled new town halls and still describes the commercial ITSM suspension. CISA’s catalog version is still 2026.12.23, and no KEV addition dated Dec. 24–28 was posted. The Dec. 22 ServiceNow and Apple KEVs and the Dec. 23 CatDV and Movable Type KEVs were removed after their federal due dates passed with no new exploitation news. The ARTEX, Quest, SMB, clearance-scheme, Okta, and cyber-nominee items remain. No new Army network incident was opened.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: CISA added three exploited vulnerabilities on Dec. 28 — SonicWall SMA1000, Six Apart Movable Type, and Rocket Terminal Emulator — with a federal due date of Dec. 31. Ivanti’s advisory, last modified Dec. 28, added a FAQ on personalized maintenance pages and still describes the commercial ITSM suspension. The Quest Diagnostics item was dropped to keep the incidents subsection at four. No new Army network incident was opened. No CISA KEV addition dated Dec. 29 was posted; the catalog version is 2026.12.28.",
   "subsections": [
     {
       "id": "kev",
@@ -25,12 +25,38 @@
   ],
   "items": [
     {
+      "id": "kev-sonicwall-mt-rocket-2026-12-28",
+      "subsection": "kev",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "CISA adds exploited SonicWall, Movable Type, and Rocket flaws, due Dec. 31",
+      "summary": "CISA said Dec. 28 that it added three vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2026-139968 in Six Apart Movable Type, CVE-2026-152654 in SonicWall SMA1000 appliances, and CVE-2026-155261 in Rocket Software Rocket Terminal Emulator. CISA’s catalog lists a federal due date of Dec. 31, 2026, for all three. SonicWall’s Dec. 17 notice said CVE-2026-152654 is a critical management-API authentication bypass in SMA 1000 firmware 12.4.3-03670 and older, fixed in 12.4.3-04052. Six Apart released Movable Type 9.3.3, 9.0.13, and 8.8.9 on Dec. 22 after finding a Listing Framework flaw that could allow arbitrary code execution.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "SonicWall",
+          "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+        },
+        {
+          "name": "Six Apart",
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        }
+      ]
+    },
+    {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
-      "date": "2026-12-26",
-      "dateLabel": "Dec 17–26",
-      "headline": "Ivanti commercial ITSM stays down; Dec. 26 update adds town halls",
-      "summary": "Ivanti’s advisory, last modified Dec. 26, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and on Dec. 26 that new town halls have been scheduled. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 17–28",
+      "headline": "Ivanti commercial ITSM stays down after the Dec. 28 advisory update",
+      "summary": "Ivanti’s advisory, last modified Dec. 28, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and on Dec. 28 that it added FAQ 29 on whether it can provide a personalized maintenance page for each customer tenant. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
       "sources": [
         {
           "name": "Ivanti",
@@ -61,20 +87,6 @@
         {
           "name": "The Register",
           "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
-        }
-      ]
-    },
-    {
-      "id": "quest-breach-2026-12-21",
-      "subsection": "incidents",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Quest Diagnostics says a cyberattack exposed data on 2.45 million people",
-      "summary": "The Record reported Dec. 21 that Quest Diagnostics filed notice with the Securities and Exchange Commission late Friday saying hackers breached its Quanum Lab Services Manager system. The Record said the stolen patient information includes Social Security numbers, test orders, diagnosis codes and results, health insurance information, and contact data. Quest said it plans to notify the 2.45 million people affected by mail and that the incident did not disrupt business operations. The Record said Quest took the platform offline for several days in October after discovering unauthorized access, and that no hacking group took credit.",
-      "sources": [
-        {
-          "name": "The Record",
-          "url": "https://therecord.media/quest-cyberattack-data-sec"
         }
       ]
     },

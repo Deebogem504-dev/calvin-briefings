@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: the Miami Herald reported Dec. 26 that more than a dozen Air Force tankers flew to Florida and a Navy ship was spotted off Cuba as Trump weighs military action. The Hill reported Dec. 27, citing The New York Times, that a secret Air Force RAND study found the Iran war exposed U.S. vulnerabilities against China. Claims Journal published a Dec. 28 Bloomberg account of the Dec. 24 cyber strategy. Federal News Network reported Dec. 25 that agencies are turning to oral presentations as contractors use AI to write proposals. No Dec. 24–28 contracts release was posted. No newly reported Department of War enterprise software agreement dated Dec. 25–28 was found. No new Golden Dome award dated Dec. 25–28 was opened.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: Breaking Defense and DefenseScoop reported Dec. 28 that four F-35As struck a weapons facility at the port of Havana, and NBC News reported Dec. 29 that Trump said the attack was not the end of the campaign. The Dec. 28 war.gov list included a shared $1.42 billion RETS engineering IDIQ. Tom’s Hardware reported Dec. 28 that the Defense Department removed CXMT from its list of Chinese military companies. The earlier Cuba tanker and Trump-timeline items were dropped after the strike. The Dec. 22 Space Force data-fabric item and the Dec. 24 profit-policy item were dropped to stay within the subsection count. No new Golden Dome award dated Dec. 28–29 was opened. No newly reported Department of War enterprise software agreement dated Dec. 28–29 was found.",
   "subsections": [
     {
       "id": "secwar",
@@ -93,16 +93,34 @@
       ]
     },
     {
-      "id": "space-force-atf-2026-12-22",
+      "id": "rets-idiq-2026-12-28",
       "subsection": "acquisition",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Space Force seeks industry input on an autonomous tactical data fabric",
-      "summary": "DefenseScoop reported Dec. 22 that the Space Force issued a Dec. 16 request for information for an autonomous tactical fabric meant to connect siloed systems across classification levels. DefenseScoop said the RFI describes a possible multi-billion-dollar program over five years and notes that no dollars have been committed. The story said industry replies are due Jan. 29, and that officials want open application programming interfaces, echoing the Army’s Operation Jailbreak data-sharing sprint. DefenseScoop said Air Force fiscal 2027 budget documents include a $1.5 billion research and development new-start line and $5.5 billion through 2031, while noting the budget is not enacted and a continuing resolution funds the government through March 19, 2027.",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 28–29",
+      "headline": "Pentagon awards six small businesses a shared $1.42 billion RETS IDIQ",
+      "summary": "The Department of War said Dec. 28 that Abacus Technology, Innovation Pathways, NOU Systems, Business Integra Technology Solutions, CORE4CE, and Logic Gate JV were awarded a multiple-award indefinite-delivery/indefinite-quantity contract with a shared ceiling of $1.4 billion for research, development, test, and evaluation engineering and technical support. The department listed the contract amount as $1,423,793,386 and said $3,000 per awardee was obligated at award, with work at the Pentagon, the Mark Center, and other National Capital Region sites through Jan. 31, 2031. GovConWire reported Dec. 29 that Washington Headquarters Services competed the vehicle as a total small-business set-aside, and that the scope includes artificial intelligence, quantum computing, autonomous systems, and cybersecurity.",
       "sources": [
         {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions/"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/"
+        },
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/whs-rets-idiq-six-small-business-awards"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-1260h-2026-12-28",
+      "subsection": "acquisition",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Pentagon removes Chinese memory maker CXMT from its military-companies list",
+      "summary": "Tom’s Hardware reported Dec. 28 that the U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies. The story said the list prevents companies that work with the Pentagon from using devices with CXMT memory chips, and that from June 2027 companies contracting with the Pentagon will be barred from purchasing products that include components from listed firms. Tom’s Hardware said CXMT was added in January 2025 and sued the Pentagon in August 2026, and that the removal followed an appeal brought by Chinese lidar company Hesai. The story said a separate federal law restricting government-associated agencies from buying products containing CXMT chips remains in place until December 2027, and that the company can be put back on the list.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
         }
       ]
     },
@@ -121,20 +139,6 @@
       ]
     },
     {
-      "id": "profit-policy-2026-12-24",
-      "subsection": "acquisition",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 10–24",
-      "headline": "DoD asks industry how to rewrite contractor profit and fee policy",
-      "summary": "Federal News Network reported Dec. 24 that the Defense Department is looking to overhaul how it determines contractor profits. The story said a Dec. 10 request for information asks for comment on all aspects of profit and fee policy modernization, including how to reward faster delivery and efficiency and how contractors should document private investment. Federal News Network said the RFI rests on Deputy Defense Secretary Steve Feinberg’s industrial-base memo, which called for margins that reflect value delivered, risk carried, and private capital invested. Comments are due Feb. 8.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy/"
-        }
-      ]
-    },
-    {
       "id": "china-orbital-2026-12-22",
       "subsection": "goldendome",
       "date": "2026-12-22",
@@ -149,16 +153,28 @@
       ]
     },
     {
-      "id": "cuba-tankers-2026-12-26",
+      "id": "cuba-strike-2026-12-28",
       "subsection": "ops",
-      "date": "2026-12-26",
-      "dateLabel": "Dec 26",
-      "headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
-      "summary": "The Miami Herald reported Dec. 26 that more than a dozen U.S. Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, and that a U.S. Navy ship was spotted off Cuba’s coast, as President Trump weighs military action. The Herald said at least eight KC-135 Stratotankers landed at MacDill Air Force Base in Tampa and eight KC-46A Pegasus planes arrived at Cecil Airport in Jacksonville, citing open-source flight-tracking data, and that the Pentagon has not publicly explained the flights. The story said U.S. Southern Command announced exercises in the Caribbean, including near Guantanamo Bay. The Herald said Trump told reporters Thursday he would decide within weeks whether to use force.",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 28–29",
+      "headline": "U.S. F-35s strike a Havana weapons site; Trump says the campaign is not finished",
+      "summary": "Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on a weapons facility at the port of Havana that the Pentagon described as part of Cuba’s unmanned weapons program. DefenseScoop said Gen. Dan Caine told reporters the SOUTHCOM-led strike hit at 1:57 a.m. Eastern, that Trump ordered the operation at 1:25 a.m., and that Cuban President Miguel Díaz-Canel said one person was injured. Nextgov/FCW reported Dec. 28 that Director of National Intelligence Jay Clayton said spy agencies had flagged overseas purchases tied to Cuba’s drone program, while Trump said the United States had no intelligence of an imminent Cuban attack. NBC News reported Dec. 29 that Trump said “phase 1 is not the end” and that he still may “go all the way,” and that Cuba severed diplomatic ties with the United States.",
       "sources": [
         {
-          "name": "Miami Herald",
-          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
+        },
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/defense/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/417999/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
         }
       ]
     },
@@ -173,20 +189,6 @@
         {
           "name": "The Hill",
           "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "cuba-trump-2026-12-24",
-      "subsection": "ops",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Trump says the U.S. will decide on Cuba military action in a few weeks",
-      "summary": "The Hill reported Dec. 24, citing NBC News, that President Trump said the United States will review whether to take military action in Cuba and will figure it out within a few weeks. Trump told NBC, “We don’t know, but over the next couple of weeks we’ll figure it out,” and “We don’t know if they are making weapons or anything, but we’ll figure it out.” The Hill said Cuban President Miguel Díaz-Canel responded that his country would be “hell on earth for any invader.” The Hill said two U.S. officials had told the paper the Pentagon is dispatching hundreds of Marines to Naval Station Guantanamo Bay for training exercises.",
-      "sources": [
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
         }
       ]
     },

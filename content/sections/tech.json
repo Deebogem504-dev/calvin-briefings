@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: Interesting Engineering reported Dec. 22 that an MIT Lincoln Laboratory diamond quantum sensor doubled magnetic-navigation accuracy in flight tests, and that the lab is working with Army Research Laboratory to tune it for Army use. Tom’s Hardware reported Dec. 27 that Finland and NATO allies monitored a Russian-flagged tanker after a tip about a possible undersea-cable sabotage plan. Weekly cleanup removed Microsoft’s Dec. 18 post-quantum target, the Dec. 15 Commerce quantum rule, and Epirus’s Dec. 15 mobile Leonidas award. The compute subsection is empty. No new Army quantum award dated Dec. 25–28 was opened.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: Tom’s Hardware reported Dec. 28 that the Navy highlighted shipboard 3D printing aboard USS Makin Island, where workshops can make replacement parts in hours. The MIT magnetic-navigation sensor, Phison post-quantum SSD controllers, Vampire K2, Baltic cable monitoring, joint laser, and China orbital-missile items remain. The compute subsection is empty. No new Army quantum award dated Dec. 28–29 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -53,6 +53,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start"
+        }
+      ]
+    },
+    {
+      "id": "navy-3d-print-2026-12-28",
+      "subsection": "autonomy",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Navy highlights shipboard 3D printing that can make parts in hours",
+      "summary": "Tom’s Hardware reported Dec. 28 that a new U.S. Navy report highlights how the workshop aboard USS Makin Island makes vital parts available far more quickly than traditional land-based supply chains. The story said the Navy reported engineering teams can create replacement parts in hours rather than waiting weeks for a supplier order, especially for niche components that are hard to obtain. Tom’s Hardware said Gunnery Sgt. Samuel Mangerini said the workshop has produced electrical components, specialized maintenance tools, fittings, brackets, and aircraft support equipment. The story said the Navy described shipboard printers as extra options for localized maintenance issues, not a replacement for the traditional logistics supply chain.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains"
         }
       ]
     },

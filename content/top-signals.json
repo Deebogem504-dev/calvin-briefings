@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 24–27",
-      "headline": "Trump says he will not sign the chip bill but will let it become law",
-      "item": "chip-export-trump-2026-12-22",
-      "href": "ai.html#policy"
-    },
-    {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 26",
-      "headline": "Air Force tankers land in Florida as Trump weighs Cuba action",
-      "item": "cuba-tankers-2026-12-26",
+      "dateLabel": "Dec 28–29",
+      "headline": "U.S. F-35s strike a Havana weapons site; Trump says the campaign is not finished",
+      "item": "cuba-strike-2026-12-28",
       "href": "dow.html#ops"
-    },
-    {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 28",
-      "headline": "Army ATHENA-R spy plane flies coast to coast across South Korea",
-      "item": "athena-korea-2026-12-28",
-      "href": "army.html#modernization"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 17–26",
-      "headline": "Ivanti commercial ITSM is still suspended after the Dec. 26 update",
-      "item": "ivanti-itsm-2026-12-21",
-      "href": "cyber.html#incidents"
+      "dateLabel": "Dec 28",
+      "headline": "CISA adds exploited SonicWall, Movable Type, and Rocket flaws, due Dec. 31",
+      "item": "kev-sonicwall-mt-rocket-2026-12-28",
+      "href": "cyber.html#kev"
+    },
+    {
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 18–28",
+      "headline": "Army posts the justification for a $396 million Google enterprise cloud increase",
+      "item": "google-cloud-ja-2026-12-28",
+      "href": "army.html#network"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 27",
-      "headline": "Google starts cryptanalysis safeguards on Gemini Carbon and Neon",
-      "item": "gemini-crypto-2026-12-27",
-      "href": "ai.html#google"
+      "dateLabel": "Dec 27–28",
+      "headline": "Anthropic disables a hidden Claude Desktop device-inspection test",
+      "item": "claude-umber-finch-2026-12-28",
+      "href": "ai.html#anthropic"
+    },
+    {
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 28",
+      "headline": "House gavels out in three minutes without taking up the stalled NDAA",
+      "item": "ndaa-house-proforma-2026-12-28",
+      "href": "budget.html#ndaa"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Dec 23–27",
-      "headline": "Army says the county data-center moratorium does not cover Fort McCoy",
-      "item": "mccoy-moratorium-2026-12-27",
-      "href": "datacenter.html#capacity"
+      "dateLabel": "Dec 28",
+      "headline": "Virginia data centers face new Dominion minimum power charges Friday",
+      "item": "virginia-gs5-2026-12-28",
+      "href": "datacenter.html#power"
     }
   ]
 }

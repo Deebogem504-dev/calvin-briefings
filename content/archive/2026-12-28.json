@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-28",
+  "title": "December 28, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "AI",
+      "dateLabel": "Dec 24–27",
+      "headline": "Trump says he will not sign the chip bill but will let it become law",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 26",
+      "headline": "Air Force tankers land in Florida as Trump weighs Cuba action",
+      "sources": [
+        {
+          "name": "Miami Herald",
+          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 28",
+      "headline": "Army ATHENA-R spy plane flies coast to coast across South Korea",
+      "sources": [
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-spy-plane-flies-along-the-north-korean-border/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 17–26",
+      "headline": "Ivanti commercial ITSM is still suspended after the Dec. 26 update",
+      "sources": [
+        {
+          "name": "Ivanti",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 27",
+      "headline": "Google starts cryptanalysis safeguards on Gemini Carbon and Neon",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 23–27",
+      "headline": "Army says the county data-center moratorium does not cover Fort McCoy",
+      "sources": [
+        {
+          "name": "American Buildout",
+          "url": "https://americanbuildout.com/army-plants-its-flag-on-wisconsin-land-says-countys-data-center-moratorium-doesnt-apply/"
+        }
+      ]
+    }
+  ]
+}

@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. Weekly cleanup removed HPE’s Dec. 18 post-quantum post. Red Hat’s Dec. 25 Friday Five, the Dec. 22 OpenShift AI advisory, and the Dec. 21 HARBOR item remain; no new Red Hat Army or Department of War award dated Dec. 25–28 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 25–28. HPE’s newsroom showed no new post after Dec. 18. No newly reported Army or Department of War enterprise software agreement dated Dec. 25–28 was found.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: Red Hat updated its Dec. 28 bulletin on an Important OpenShift Operator Lifecycle Manager privilege-escalation flaw, CVE-2026-133354. The Dec. 21 HARBOR item was dropped to stay within the other-partners subsection count. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 28–29 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 28–29. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 28–29 was found beyond that Google justification.",
   "subsections": [
     {
       "id": "cisco",
@@ -201,16 +201,16 @@
       ]
     },
     {
-      "id": "redhat-harbor-2026-12-21",
+      "id": "redhat-olm-2026-12-28",
       "subsection": "other",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Red Hat joins HARBOR, an ARPA-H medical-imaging platform",
-      "summary": "Red Hat said Dec. 21 that it is participating in HARBOR, a national medical imaging platform led by Boston Children’s Hospital and the University of Utah. Red Hat said the two institutions received a three-year ARPA-H contract of up to $42 million to build the platform. Red Hat said it will contribute OpenShift, Red Hat AI, Red Hat Advanced Developer Suite, and Ansible Automation Platform so researchers can analyze radiology and pathology images across hospitals without moving patient data out of institutional control. Red Hat said HARBOR is recruiting researchers and data providers.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 9–28",
+      "headline": "Red Hat updates an Important OpenShift OLM privilege-escalation bulletin",
+      "summary": "Red Hat’s bulletin RHSB-2026-022, updated Dec. 28, rates CVE-2026-133354 as an Important flaw in OpenShift Operator Lifecycle Manager Classic. Red Hat said a lower-trust tenant with namespace-scoped edit or admin permissions can gain unintended access to operator-managed resources across the cluster, and that depending on the installed operator this access may lead to cluster-administrator privileges or a cluster-wide denial of service. Red Hat said the issue is specific to OLMv0 and does not affect operators installed exclusively through OLMv1. Red Hat said that as of Dec. 25, fixes and mitigation options are available for affected operators it supports, and that a comprehensive OLMv0 fix that disables global role aggregation is planned for early February.",
       "sources": [
         {
           "name": "Red Hat",
-          "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-open-hybrid-cloud-technologies-harbor-accelerate-development-software-medical-device"
+          "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
         }
       ]
     }

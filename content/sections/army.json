@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: Defence Blog reported Dec. 28 that an Army ATHENA-R spy plane flew coast to coast across South Korea, and Dec. 27 that an Army ARTEMIS II jet flew more than 1,000 miles along NATO’s eastern flank. Defence Blog also reported Dec. 26 that M-SHORAD Increment 4 winners would deliver up to four prototypes in six to eight months. The Dec. 23 CX2 award, the Dec. 23 ATEC IT recompete notice, the Dec. 23 data-forum account, and the Dec. 22 JTAARS white-paper call remain. Weekly cleanup removed the Dec. 18 Red Hat virtualization IDIQ and the Dec. 18 Google cloud modification. No Dec. 24–28 war.gov contracts list was posted; the latest list remains Dec. 23. No new NETCOM release dated Dec. 25–28 was opened. No newly reported Army enterprise software license dated Dec. 25–28 was found in Army CIO reporting, ESI, war.gov, Federal News Network, Breaking Defense, DefenseScoop, Nextgov, GovConWire, or vendor newsrooms. No new Red Hat Army award dated Dec. 25–28 was found. The week-ahead subsection is empty.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: SAM.gov posted a Dec. 28 justification for the Army Enterprise Google Cloud Platform ceiling increase, and the Dec. 18 war.gov notice put that order’s cumulative face value at $442.7 million. GovConWire reported Dec. 28 that the Army Geospatial Center issued a draft solicitation for a potential $1.6 billion 3D mapping contract. Breaking Defense published a Dec. 28 Army 2027 preview on leadership, FASCOM, and the XM30 downselect. The Dec. 28 war.gov list included a $39.6 million ACC-APG fabrication IDIQ. The ATHENA-R, ARTEMIS II, M-SHORAD, CX2, ATEC, data-forum, and cyber-strategy items remain. The Dec. 22 JTAARS call and the Dec. 18–22 Alaska Wi-Fi item were dropped to stay within the section count. No new NETCOM release dated Dec. 28–29 was opened. No new Red Hat Army award dated Dec. 28–29 was found. No newly reported Army enterprise software license dated Dec. 28–29 beyond the Google cloud justification was found. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -32,6 +32,20 @@
     }
   ],
   "items": [
+    {
+      "id": "army-2027-preview-2026-12-28",
+      "subsection": "leadership",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Breaking Defense: Army enters 2027 without Senate-confirmed top leaders",
+      "summary": "Breaking Defense reported Dec. 28 that the Army’s top uniformed and civilian leaders departed this year, leaving the service without permanent, Senate-confirmed leaders as 2027 begins. The story said Gen. Christopher LaNeve has been acting chief of staff since Defense Secretary Pete Hegseth fired Gen. Randy George in April, and that LaNeve’s November nomination has stalled in the Senate. Breaking Defense said former Army Secretary Dan Driscoll resigned Aug. 31 and that Adam Telle is serving as acting secretary. The story said Lt. Gen. Mac McCurry will lead both the new Futures and Autonomous Systems Command and the Portfolio Acquisition Executive for Autonomy, and that the Army plans an XM30 downselect by summer 2027.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/"
+        }
+      ]
+    },
     {
       "id": "laneve-pulled-2026-12-17",
       "subsection": "leadership",
@@ -101,16 +115,30 @@
       ]
     },
     {
-      "id": "jtaars-2026-12-22",
-      "subsection": "modernization",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Army asks industry for autonomous runway-independent drones for tactical resupply",
-      "summary": "DefenseScoop reported Dec. 22 that the Army issued a request for white papers for the Joint Tactical Autonomous Aerial Resupply System prototyping project. DefenseScoop said the Army wants mature Group 3 or Group 4 unmanned aircraft with at least 300 pounds of payload, and an objective payload of 800-plus pounds, for tactical cargo resupply and casualty evacuation. The story said the Army wants complete systems that include air vehicles, payloads, control systems, datalinks, mission planners, and training tools, and that it plans to use other transaction agreements and a drone consortium. White papers are due Jan. 18, 2027.",
+      "id": "agc-3d-mapping-2026-12-28",
+      "subsection": "contracts",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Army Geospatial Center issues a draft $1.6 billion 3D mapping solicitation",
+      "summary": "GovConWire reported Dec. 28 that the Army Geospatial Center issued a draft solicitation for a potential 10-year, $1.6 billion indefinite-delivery/indefinite-quantity contract for high-altitude 3D mapping services. GovConWire said the planned Three-Dimensional High Speed-High Altitude Mapping Operations and Technology Integration vehicle would be a single-award task-order contract, and that the center is not yet accepting proposals. The story said questions are due Jan. 22, that the draft lists Sept. 30, 2027, as an estimated award date, and that companies would need Cybersecurity Maturity Model Certification Level 2 self-assessment. GovConWire said the draft calls for one turboprop system each in Australia and South Korea and a jet system at Camp Lemonnier in Djibouti.",
       "sources": [
         {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply/"
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/army-geospatial-center-3d-mapping-idiq-draft-solicitation"
+        }
+      ]
+    },
+    {
+      "id": "apg-fabrication-2026-12-28",
+      "subsection": "contracts",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "ACC-APG awards Science and Technology Corp. a $39.6 million fabrication IDIQ",
+      "summary": "The Department of War said Dec. 28 that Science and Technology Corp. of Hampton, Virginia, was awarded a $39,642,389 time-and-materials, indefinite-delivery/indefinite-quantity contract to provide welding, machining, painting, and fabrication services. The department said bids were solicited via the internet and two were received. Work locations and funding will be determined with each order, with an estimated completion date of Jan. 20, 2032. U.S. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/"
         }
       ]
     },
@@ -147,6 +175,28 @@
       ]
     },
     {
+      "id": "google-cloud-ja-2026-12-28",
+      "subsection": "network",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 18–28",
+      "headline": "Army posts the justification for a $396 million Google enterprise cloud increase",
+      "summary": "SAM.gov posted Dec. 28 a justification for an exception to fair opportunity authorizing a task-order ceiling modification under the Joint Warfighting Cloud Capability contract. The notice says the modification increases the cumulative capacity of the Army Enterprise Google Cloud Platform Services task order W519TC-25-F-A214, with no change to the existing period of performance, and lists the award date as Dec. 18 and modification P00016. The Department of War said Dec. 18 that Google Public Sector LLC of Reston, Virginia, was awarded a $395,930,000 modification to that contract for cloud computing services, bringing the total cumulative face value to $442,702,668. Defence Blog reported Dec. 20 that Army Contracting Command at Rock Island Arsenal placed the award and that the order runs through Dec. 7, 2028.",
+      "sources": [
+        {
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/73383a83b00246e4a4d820af948f8dd0/view"
+        },
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
+        },
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/"
+        }
+      ]
+    },
+    {
       "id": "army-cyber-draft-2026-12-24",
       "subsection": "network",
       "date": "2026-12-24",
@@ -171,24 +221,6 @@
         {
           "name": "Army.mil",
           "url": "https://www.army.mil/article/297649/inaugural_data_forum_drives_interoperable_data_driven_lethal_army"
-        }
-      ]
-    },
-    {
-      "id": "wainwright-wifi-2026-12-18",
-      "subsection": "network",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 18–22",
-      "headline": "Army puts free barracks Wi-Fi live at Fort Wainwright and Fort Greely",
-      "summary": "The Army said Dec. 18 that U.S. Army Garrison Alaska became the first Army installation to provide no-cost Wi-Fi in all permanent party barracks after completing BaseNet at Fort Wainwright. Federal News Network reported Dec. 22 that Garrison Alaska, which includes Fort Wainwright and Fort Greely, activated BaseNet at both installations on Dec. 18, and that eligible Soldiers can set up accounts supporting up to 10 personal devices at speeds of up to one gigabit per second. Federal News Network said the Fort Riley pilot is about 90 percent complete, with remaining barracks expected by January 2027. An Army spokesperson told Federal News Network the service will keep funding Wi-Fi at Fort Wainwright and Fort Riley for now and is looking to the fiscal 2028 program objective memorandum cycle for further expansion.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297605/fort_wainwright_first_in_army_to_provide_no_cost_wifi_in_permanent_party_barracks"
-        },
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/army/2026/12/army-completes-free-wi-fi-rollout-at-two-alaska-installations/"
         }
       ]
     }

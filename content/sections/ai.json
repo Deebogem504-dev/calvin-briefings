@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: Trump said Dec. 27 that he will not sign the Export Controls Modernization Act but will allow it to become law without his signature. Google DeepMind said Dec. 27 that it started rolling out cryptanalysis safeguards on Gemini Carbon and Neon. Tom’s Hardware reported Dec. 27 that Jensen Huang said Nvidia will become a frontier model company and will rent some AI hardware, and Dec. 26 that China standardized rare-earth penalty rules. Anthropic and OpenAI newsrooms showed no new official post dated Dec. 25–28. Weekly cleanup removed items dated before Dec. 21. The Dec. 22 DLA digital-employees item was dropped to stay within the section count. The open and local models and AI in defense subsections are empty.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: Tom’s Hardware reported Dec. 28 that Anthropic disabled a hidden Claude Desktop device-inspection test after spyware accusations, and that Trump said the chip-export bill will become law Jan. 1 without his signature. OpenAI’s GitHub repository merged Dec. 27 manuscripts claiming the Birch and Swinnerton-Dyer formula. Reuters, via Investing.com, reported Dec. 28 that former OpenAI and Anthropic researchers filed sworn declarations in a state lawsuit over safety standards. The Dec. 24 GPU-rent loophole item, the Dec. 24 Nvidia scrap-server item, and the Dec. 26 rare-earth item were dropped to stay within the section count. The open and local models and AI in defense subsections are empty. No new Anthropic or OpenAI newsroom post dated Dec. 28–29 was opened.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,16 +41,16 @@
   ],
   "items": [
     {
-      "id": "opus-sonnet-56-2026-12-21",
+      "id": "claude-umber-finch-2026-12-28",
       "subsection": "anthropic",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with tighter safeguards",
-      "summary": "Anthropic said Dec. 21 that it is launching Claude Opus 5.6 and Claude Sonnet 5.6 for coding, analysis, and design. Anthropic said Opus 5.6 improves on Opus 5.5, including vision and spatial work, and is available at the same price, and that Sonnet 5.6 is the new default model on the Free plan. Anthropic said safeguards on both models cover biology, cybersecurity, a narrow slice of AI research limited to LLM pretraining, and cryptography, and that blocked requests generally redirect to an earlier model. Anthropic said it held back the general release of Opus 5.6 to strengthen those protections, and that it updated Claude’s constitution.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 27–28",
+      "headline": "Anthropic disables a hidden Claude Desktop device-inspection test",
+      "summary": "Tom’s Hardware reported Dec. 28 that Anthropic disabled a previously undisclosed device-inspection tool in Claude Desktop, called Umber Finch, after outcry on social media. The story said an offline Windows test by LiteLoaderCC found the tool ran 153 system queries and generated a 136-field report that could include hardware identifiers, network details, and a tally of keyboard and mouse actions. Tom’s Hardware said Addy Osmani of Anthropic wrote on X that the tool was a test on some Claude Desktop accounts to catch account farms and people who resell access, that it did not read chats, and that the test had been turned off. The story said a Dec. 28 Claude Desktop patch for Windows, macOS, and Linux does not contain Umber Finch, while noting the telemetry components can still be installed on many machines.",
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
         }
       ]
     },
@@ -79,6 +79,24 @@
         {
           "name": "METR",
           "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        }
+      ]
+    },
+    {
+      "id": "openai-bsd-2026-12-27",
+      "subsection": "openai",
+      "date": "2026-12-27",
+      "dateLabel": "Dec 25–27",
+      "headline": "OpenAI publishes manuscripts claiming the Birch and Swinnerton-Dyer formula",
+      "summary": "OpenAI’s math repository merged a Dec. 27 pull request adding eight manuscripts dated Dec. 25 and their Lean formalizations. The pull request said the main theorem establishes the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields, and that at s=1 the order of vanishing of the Hasse–Weil L-function equals the Mordell–Weil rank. The repository README for the elliptic-curve paper said the leading-coefficient formula holds for every elliptic curve over the rationals. The pull request said identifying the cyclotomic length formula with Kato’s original classes uses comparison results outside Lean.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://github.com/openai/math/pull/11"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md"
         }
       ]
     },
@@ -153,26 +171,12 @@
       ]
     },
     {
-      "id": "nvidia-scrap-2026-12-24",
-      "subsection": "nvidia",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Tom’s Hardware: Nvidia servers written off as fire scrap reportedly reached China",
-      "summary": "Tom’s Hardware reported Dec. 24, citing The Information, that smugglers may be declaring Nvidia AI servers broken and shipping them to China as scrap. The story said servers are installed outside China, run for a few months, written off after a claimed disaster, certified as e-waste, stripped of Nvidia logos, and exported. Tom’s Hardware said two smugglers described a plan to move servers from South Korea after they were said to be destroyed in a fire, and that those claims could not be verified. The story said buyers try to conceal working Blackwell B300 servers by listing them as L20D.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
-        }
-      ]
-    },
-    {
       "id": "chip-export-trump-2026-12-22",
       "subsection": "policy",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 24–27",
-      "headline": "Trump says he will not sign the chip export-control bill but will let it become law",
-      "summary": "NBC News reported Dec. 27 that President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 because it is not necessary and does serious damage to the U.S. relationship with China, and that he would allow the legislation to move forward without his signature. NBC said the bill was transmitted to Trump on Dec. 21 after both chambers passed it unanimously, and that it would become law if he neither signed nor vetoed it by Jan. 1. ABC News reported Dec. 27 that the House passed the measure 331-0, and that the bill would bar Commerce from licensing restricted chips such as Nvidia Blackwell to companies in China while allowing covered chips such as the H200 with 15 days’ notice to Congress. Tom’s Hardware reported Dec. 27, citing Axios, that a White House message to Republican lawmakers warned the restrictions could spur a Chinese attack on Taiwan.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 24–28",
+      "headline": "Trump says he will neither sign nor veto the chip bill, which becomes law Jan. 1",
+      "summary": "NBC News reported Dec. 27 that President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 because it is not necessary and does serious damage to the U.S. relationship with China, and that he would allow the legislation to move forward without his signature. Tom’s Hardware reported Dec. 28, citing the Associated Press, that Trump said he would neither sign nor veto the bill and that it will become law on Jan. 1 even without his signature. Tom’s Hardware said the legislation prohibits shipments of covered data-center AI accelerators with a total processing performance score of 21,000 or higher, or memory bandwidth of 6.5 TB/s or higher, to China, which the story said essentially rules out exports of Nvidia’s higher-end Blackwell GPUs. ABC News reported Dec. 27 that the House passed the measure 331-0.",
       "sources": [
         {
           "name": "NBC News",
@@ -184,35 +188,21 @@
         },
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
         }
       ]
     },
     {
-      "id": "rare-earth-miit-2026-12-26",
+      "id": "ai-safety-declarations-2026-12-28",
       "subsection": "policy",
-      "date": "2026-12-26",
-      "dateLabel": "Dec 23–26",
-      "headline": "Tom’s Hardware: China sets nationwide fines for rare-earth quota violations",
-      "summary": "Tom’s Hardware reported Dec. 26 that China’s Ministry of Industry and Information Technology introduced nationwide standards for penalties against companies that violate rare-earth production quotas and supply-chain traceability requirements. The story said the six-page document took effect Dec. 23 and sets quantitative criteria for six categories of violations. Tom’s Hardware said miners that exceed annual quotas by more than 30 percent face fines of eight to 10 times illegal proceeds and must suspend operations. The story said the rules do not add new production or export restrictions, but could make it harder to supply rare earths outside government-controlled channels amid U.S. tightening of chip-tool export controls.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Reuters: former OpenAI and Anthropic researchers detail alleged safety lapses",
+      "summary": "Investing.com published a Dec. 28 Reuters report saying a coalition of state attorneys general publicly filed sworn declarations about safety issues at OpenAI, Anthropic, and Meta. Reuters said the declarations accompanied a December lawsuit by Rhode Island, Kentucky, New Hampshire, and New Mexico seeking an injunction against developing or releasing more advanced models until an independent process establishes their safety. Reuters said one former Anthropic employee’s declaration quoted CEO Dario Amodei describing an internal safety standard as “held together with bobby pins and duct tape,” and that Anthropic declined to comment on that remark. Reuters said OpenAI and Anthropic broadly disputed that they had rushed model releases despite safety concerns or failed to respond to valid internal criticism.",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
-        }
-      ]
-    },
-    {
-      "id": "gpu-rent-loophole-2026-12-24",
-      "subsection": "policy",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Tom’s Hardware: U.S. data centers can still rent AI GPUs to Chinese firms",
-      "summary": "Tom’s Hardware reported Dec. 24 that former White House official Chris McGuire said Commerce rules closed a loophole for Chinese access to AI compute in data centers outside the United States, but did not prohibit providing that access from data centers inside the country. McGuire said data centers in Northern Virginia face no restrictions on providing access to Chinese companies. Tom’s Hardware said McGuire named Microsoft, Amazon, Google, and Oracle as companies that have been providing that computing power. McGuire said that if the loophole is not closed, Northern Virginia is going to become the global hub of Chinese AI computing power.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub"
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903"
         }
       ]
     }

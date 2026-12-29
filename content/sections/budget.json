@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: Alabama Public Radio reported Dec. 26, citing the Associated Press, that House Armed Services Chairman Mike Rogers is pushing Congress to return Monday to reconsider the stalled $1.15 trillion NDAA. The Dec. 23 Federal News Network NDAA reset story, the Dec. 22 contractor warning, and the Dec. 21 Senate adjournment remain. Weekly cleanup removed the Dec. 15 Washington Post story on a Pentagon request for about $50 billion more for AI. The appropriations subsection is empty after that cleanup. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No newly reported Army enterprise agreement dated Dec. 25–28 was found.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: The Center Square reported Dec. 28 that the House convened Monday, recited the Pledge of Allegiance, and adjourned about three minutes later without taking up the NDAA. The Dec. 26 Rogers recall item was dropped after that session. The Dec. 23 Federal News Network NDAA reset story, the Dec. 22 contractor warning, and the Dec. 21 Senate adjournment remain. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. The Dec. 28 Army Google cloud justification is covered on the Army page.",
   "subsections": [
     {
       "id": "approps",
@@ -25,16 +25,16 @@
   ],
   "items": [
     {
-      "id": "ndaa-rogers-2026-12-26",
+      "id": "ndaa-house-proforma-2026-12-28",
       "subsection": "ndaa",
-      "date": "2026-12-26",
-      "dateLabel": "Dec 26",
-      "headline": "Rogers presses Congress to return Monday and reconsider the stalled NDAA",
-      "summary": "Alabama Public Radio reported Dec. 26, citing the Associated Press, that House Armed Services Committee Chairman Mike Rogers of Alabama is pushing for Congress to return to Washington on Monday to reconsider the stalled $1.15 trillion National Defense Authorization Act. The story said the bill failed in the House 205-216 on Dec. 16 and in the Senate 56-42 on Dec. 20, over disagreements on the war with Iran. Alabama Public Radio said Democrats have preferred to tackle the defense bill next year, when they take charge in January. The story said the funding is allocated separately through appropriations, which would be tackled next year.",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "House gavels out in three minutes without taking up the stalled NDAA",
+      "summary": "The Center Square reported Dec. 28 that Congress failed to pass the annual defense bill before the holidays, putting a 65-year streak at risk. The story said House Armed Services Chairman Mike Rogers called on lawmakers to return the Monday after Christmas and pass H.R. 11244, and that the House convened Monday morning, recited the Pledge of Allegiance, and adjourned about three minutes later without taking it up, according to the House clerk’s record. The Center Square said Speaker Mike Johnson had already ruled out a recall on Dec. 21. The story said the House blocked the bill 205-216 on Dec. 16, and that incoming Armed Services Chairman Adam Smith told The Washington Times Democrats would try to do something quickly in January that covers the bare bones.",
       "sources": [
         {
-          "name": "Alabama Public Radio",
-          "url": "https://www.apr.org/news/2026-12-26/alabama-u-s-house-member-tries-to-rally-congress-to-pass-the-pentagon-budget"
+          "name": "The Center Square",
+          "url": "https://www.thecentersquare.com/national/article_78ca27c6-2027-480c-a965-8051f68018eb.html"
         }
       ]
     },

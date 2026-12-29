@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-28",
-  "covers": "Dec 21–28, 2026",
-  "readFirst": "Covers Dec. 21–28. New: American Buildout reported Dec. 27 that the Army told developers Dec. 23 that Monroe County’s data-center moratorium does not apply to the Fort McCoy parcel. The Killeen Daily Herald reported Dec. 27 that the Army’s fourth amendment extended the nine-site power-and-data-center proposal deadline to Feb. 2 and released Fort Hood site-visit answers. Weekly cleanup removed the Dec. 15 Army land-lease extension item, the Dec. 18 Anax pipeline item, and the Dec. 18 Supermicro flash-server item. The Fort McCoy Baldwin request, the Hyperion power-line suit, Amazon’s Beaver Valley study, and the memory-supply story remain. No new Army data-center award dated Dec. 25–28 was opened.",
+  "compiled": "2026-12-29",
+  "covers": "Dec 22–29, 2026",
+  "readFirst": "Covers Dec. 22–29. New: The Center Square reported Dec. 28 that some Virginia data centers and other large Dominion Energy customers face minimum power charges starting Friday. Munters said Dec. 28 that it won about 4.7 billion Swedish kronor in data-center cooling orders from a U.S. colocation customer. The Inner Mongolia grid item was dropped to stay within the power subsection count. The Fort McCoy, Fort Hood, Hyperion, Beaver Valley, memory-supply, and NetApp items remain. No new Army data-center award dated Dec. 28–29 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -89,6 +89,34 @@
       ]
     },
     {
+      "id": "virginia-gs5-2026-12-28",
+      "subsection": "power",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Virginia data centers face new Dominion minimum power charges Friday",
+      "summary": "The Center Square reported Dec. 28 that starting Friday, some Virginia data centers and other large Dominion Energy customers will face minimum charges based on how much power they reserve, even if they use less. The story said that for a data center that reserves 100 megawatts, Dominion would generally calculate transmission and distribution charges based on at least 85 megawatts, and generation charges based on at least 60 megawatts. The Center Square said the Supreme Court of Virginia upheld the billing rules on Wednesday, and that the new GS-5 rate class generally covers businesses with at least 25 megawatts of contracted or measured demand at a single site. The story said qualifying businesses that begin service on or after Friday must commit for 14 years.",
+      "sources": [
+        {
+          "name": "The Center Square",
+          "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html"
+        }
+      ]
+    },
+    {
+      "id": "munters-cooling-2026-12-28",
+      "subsection": "power",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Munters wins about 4.7 billion kronor in U.S. data-center cooling orders",
+      "summary": "Munters said Dec. 28 that its Data Center Technologies business received orders for chilled-water computer-room air handlers, coolant distribution units, and high-efficiency air-cooled chillers with a total value of about 4.7 billion Swedish kronor. Munters said the customer is a colocation data-center company in the United States, with deliveries scheduled to begin in the first quarter of 2028 and continue through the second quarter of 2029. The company said production will take place at its facilities in Texas and Virginia, and that deliveries are expected at multiple data centers across the United States. Munters CEO Stefan Aspman said the orders show the company can supply full chilled-water systems covering both air and liquid cooling.",
+      "sources": [
+        {
+          "name": "Munters",
+          "url": "https://news.cision.com/munters-group-ab/r/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7,c4441356"
+        }
+      ]
+    },
+    {
       "id": "hyperion-powerline-2026-12-24",
       "subsection": "power",
       "date": "2026-12-24",
@@ -99,20 +127,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
-        }
-      ]
-    },
-    {
-      "id": "inner-mongolia-grid-2026-12-23",
-      "subsection": "power",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Tom’s Hardware: Inner Mongolia substations are slowing a 34 GW AI buildout",
-      "summary": "Tom’s Hardware reported Dec. 23, citing SemiAnalysis, that companies have signed agreements to build some 34 gigawatts of data centers in China’s Inner Mongolia. The story said the region has about 300 gigawatts of installed generation capacity and exports 40 percent of the power it produces, but that main substations serving data-center parks in Ulanqab and Horinger are nearly at capacity. Tom’s Hardware said Ulanqab became a net importer of electricity in 2025, and that dedicated power projects would support 7.6 gigawatts of data-center load once complete. The story said about 4 gigawatts has been built and another 4 gigawatts is under construction.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity"
         }
       ]
     },
