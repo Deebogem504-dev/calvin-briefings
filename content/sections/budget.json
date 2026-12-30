@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: The Center Square reported Dec. 28 that the House convened Monday, recited the Pledge of Allegiance, and adjourned about three minutes later without taking up the NDAA. The Dec. 26 Rogers recall item was dropped after that session. The Dec. 23 Federal News Network NDAA reset story, the Dec. 22 contractor warning, and the Dec. 21 Senate adjournment remain. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. The Dec. 28 Army Google cloud justification is covered on the Army page.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: Federal News Network reported Dec. 29 that Professional Services Council President Stephanie Kostro said the unfinished NDAA will freeze new program starts even as existing work continues under the continuing resolution through March 19. Federal News Network also reported Dec. 29 that lawmakers return Jan. 3 with both the defense appropriations bill and the NDAA unfinished, and that troops face a default 3.6 percent raise on Jan. 1 without the policy bill. The Dec. 21 Senate adjournment item was dropped to stay within the NDAA subsection count. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ndaa-psc-2027-2026-12-29",
+      "subsection": "ndaa",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "PSC’s Kostro says an unfinished NDAA freezes new starts while existing work continues",
+      "summary": "Federal News Network reported Dec. 29 that Professional Services Council President Stephanie Kostro said this is the first time the NDAA has not been signed and delivered to the president after more than six decades of passage. Kostro said existing work will not stop because the NDAA is an authorization, not an appropriation, but that there will be a freeze on starting new programs. She said stalled conference agreements include multiyear procurements and establishment of an autonomous drone command. Federal News Network reported the same day that lawmakers return Jan. 3 with the fiscal 2027 appropriations bill due by March 19 and the defense policy bill still unfinished, and that failing to enact the planned raise by Jan. 1 leaves a legally required 3.6 percent increase.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/federal-contractors-head-into-2027-with-a-series-of-changes-and-a-new-congress/"
+        },
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/whats-ahead-for-the-pentagons-workforce-in-2027/"
+        }
+      ]
+    },
     {
       "id": "ndaa-house-proforma-2026-12-28",
       "subsection": "ndaa",
@@ -63,20 +81,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/contracting/2026/12/contractors-are-heading-into-the-new-year-with-a-delayed-defense-bill-and-another-funding-deadline/"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-adjourn-2026-12-21",
-      "subsection": "ndaa",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Senate adjourns without the defense policy bill, ending a 65-year streak",
-      "summary": "Stars and Stripes reported Dec. 21 that the Senate adjourned for the year without adopting the fiscal 2027 National Defense Authorization Act, after a 56-42 procedural vote Sunday morning that fell short of 60. The story said the House had also failed to advance the $1.15 trillion bill and was expected to adjourn until the new Congress is sworn in Jan. 3. Stars and Stripes said the failure leaves the Pentagon without some bonus and special-pay authorities, and that troops would receive a default 3.6 percent raise on Jan. 1 rather than the higher raises in the bill. The story said Sen. Roger Wicker warned a new bill could take months, and that incoming House Armed Services Chairman Adam Smith has floated a skinny authorization in January.",
-      "sources": [
-        {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
         }
       ]
     }

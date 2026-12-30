@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: CISA added three exploited vulnerabilities on Dec. 28 — SonicWall SMA1000, Six Apart Movable Type, and Rocket Terminal Emulator — with a federal due date of Dec. 31. Ivanti’s advisory, last modified Dec. 28, added a FAQ on personalized maintenance pages and still describes the commercial ITSM suspension. The Quest Diagnostics item was dropped to keep the incidents subsection at four. No new Army network incident was opened. No CISA KEV addition dated Dec. 29 was posted; the catalog version is 2026.12.28.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: CISA added four exploited vulnerabilities on Dec. 29 — two GLPI flaws, CAREL boss Supervisors, and Validator Nu.Validator — with a federal due date of Jan. 1. BleepingComputer reported Dec. 29 that Red Hat took Ansible Galaxy offline after Lava reported a zero-day breach. Google said Dec. 29 that an attacker copied Gemini 4 Hydrogen and Carbon code from a testing environment. Ivanti’s advisory, last modified Dec. 29, added FAQ 30 saying restored commercial ITSM environments will be upgraded to version 2027.1. The Dec. 21 cyber-nominee item was dropped to stay within the trends count. No new Army network incident was opened. No CISA KEV addition dated Dec. 30 was posted; the catalog version is 2026.12.29.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kev-glpi-carel-nu-2026-12-29",
+      "subsection": "kev",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "CISA adds four exploited GLPI, CAREL, and Nu Html Checker flaws, due Jan. 1",
+      "summary": "CISA said Dec. 29 that it added four vulnerabilities to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation: CVE-2020-15175 in Teclib GLPI, CVE-2026-52728 in pluginsGLPI GenericObject, CVE-2026-149358 in CAREL boss Supervisors, and CVE-2026-161211 in Validator Nu.Validator. CISA’s catalog lists a federal due date of Jan. 1, 2027, for all four, and catalog version 2026.12.29 lists 1,874 entries. CISA’s catalog description said the GLPI flaw can let an unauthenticated attacker remove protection on GLPI’s files directory and potentially steal administrator session credentials. The catalog said the CAREL flaw can give a remote attacker administrative access to refrigeration and HVAC supervision through predictable credentials on a built-in privileged account.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
     {
       "id": "kev-sonicwall-mt-rocket-2026-12-28",
       "subsection": "kev",
@@ -51,12 +69,48 @@
       ]
     },
     {
+      "id": "ansible-galaxy-2026-12-29",
+      "subsection": "incidents",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 26–29",
+      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
+      "summary": "BleepingComputer reported Dec. 29 that Red Hat took the Ansible Galaxy public registry offline while it investigates a security breach that Lava reported over the weekend. The Ansible Community forum notice, updated Dec. 28, said containment included taking the site offline, rotating credentials, and invalidating all Galaxy sessions, and that the site will remain offline during the investigation. Lava said Dec. 29 that on Dec. 7 an attacker exploited a zero-day to run code on Galaxy’s production servers, and that the logs exposed Galaxy API tokens, GitHub user tokens, the production database password, and an AWS access key pair. Lava recommended auditing collections downloaded from Galaxy since Dec. 7, including those retrieved by CI/CD pipelines, internal repositories, and mirrors.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "name": "Ansible Community Forum",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "name": "Lava",
+          "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+        }
+      ]
+    },
+    {
+      "id": "gemini-exfil-cyber-2026-12-29",
+      "subsection": "incidents",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 24–29",
+      "headline": "Google says an attacker used an employee credential to copy Gemini model code",
+      "summary": "Google said Dec. 29 that on Dec. 24 and 25 it experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. Google said the attacker exploited a vulnerability involving an employee credential to obtain copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google said security teams blocked the attacker’s access and that there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google said it is working with law enforcement to investigate the incident and identify the attacker.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ]
+    },
+    {
       "id": "ivanti-itsm-2026-12-21",
       "subsection": "incidents",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 17–28",
-      "headline": "Ivanti commercial ITSM stays down after the Dec. 28 advisory update",
-      "summary": "Ivanti’s advisory, last modified Dec. 28, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 24 that it will not turn any tenant back on without advance notice, and on Dec. 28 that it added FAQ 29 on whether it can provide a personalized maintenance page for each customer tenant. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 17–29",
+      "headline": "Ivanti commercial ITSM stays down; restored tenants will move to version 2027.1",
+      "summary": "Ivanti’s advisory, last modified Dec. 29, says all commercial ITSM cloud environments have been suspended to contain a security incident. Ivanti said credentials customers shared with ITSM should be considered compromised, that hundreds of customers reported attempted exploitation, and that ticket data was affected for one customer. Ivanti said on Dec. 29 that it added FAQ 30, stating restored ITSM cloud environments will be upgraded to version 2027.1 and that some security-hardening changes will be applied and validated before environments come back online. Microsoft said Dec. 22 that it tracks the activity as Storm-3429 and that the actor signed in to customer Entra ID tenants with Ivanti integration client secrets.",
       "sources": [
         {
           "name": "Ivanti",
@@ -137,20 +191,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
-        }
-      ]
-    },
-    {
-      "id": "cyber-nominees-2026-12-21",
-      "subsection": "trends",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Senate leaves the national cyber director and CISA director nominees unconfirmed",
-      "summary": "Federal News Network reported Dec. 21 that the Senate adjourned without a final vote on Kirsten Davies’s nomination to be national cyber director or Michael LoSapio’s nomination to lead CISA. The story said Davies was left out of a final nominee package after the Senate withdrew cloture, and that LoSapio’s nomination was not taken up. Federal News Network said Davies had been Defense Department chief information officer and later an advisor in the Office of the National Cyber Director, and that it is unclear whether she will return to the DoD CIO role. The story said Director of National Intelligence Jay Clayton is acting national cyber director and that Nick Andersen has led CISA in an acting capacity since February.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/senate-leaves-trumps-cyber-nominees-unconfirmed/"
         }
       ]
     }

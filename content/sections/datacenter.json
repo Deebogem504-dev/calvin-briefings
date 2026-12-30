@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: The Center Square reported Dec. 28 that some Virginia data centers and other large Dominion Energy customers face minimum power charges starting Friday. Munters said Dec. 28 that it won about 4.7 billion Swedish kronor in data-center cooling orders from a U.S. colocation customer. The Inner Mongolia grid item was dropped to stay within the power subsection count. The Fort McCoy, Fort Hood, Hyperion, Beaver Valley, memory-supply, and NetApp items remain. No new Army data-center award dated Dec. 28–29 was opened.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: New Jersey’s Board of Public Utilities said Dec. 29 that PJM’s latest capacity auction fell 16,313 megawatts short of its reliability target, with data-center demand a primary driver. The IEEE Communications Society blog reported Dec. 29 that 800G and 1.6T optical transceiver spot prices rose amid 3nm and 5nm DSP shortages. Tom’s Hardware reported Dec. 29 that Anthropic, OpenAI, Meta, Google, Microsoft, and Amazon are hiring high-paid data-center community managers amid local opposition. The Dec. 22 Amazon SMR item and the Dec. 21 Baldwin Fort McCoy item were dropped to stay within the subsection counts. The Fort McCoy moratorium, Fort Hood, Virginia GS-5, Munters, Hyperion, memory-supply, and NetApp items remain. No new Army data-center award dated Dec. 29–30 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "id": "optics-dsp-2026-12-29",
+      "subsection": "networking",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "IEEE ComSoc: 800G and 1.6T optical transceiver spot prices rise on DSP shortages",
+      "summary": "The IEEE Communications Society Technology Blog reported Dec. 29 that optical transceiver manufacturers are raising spot prices by 10 percent on 800G modules and 25 to 30 percent on 1.6T modules. The post said the increases are driven by an acute shortage of 3nm and 5nm PAM4 digital signal processors, compounded by tight supplies of 200G-per-lane indium phosphide lasers, with module lead times stretching beyond 40 weeks. The blog cited TrendForce estimates that Marvell and Broadcom control virtually the entire high-speed optical DSP market. The post said a fully retimed 1.6T OSFP transceiver built with a 3nm DSP consumes roughly 20 to 23 watts.",
+      "sources": [
+        {
+          "name": "IEEE Communications Society",
+          "url": "https://techblog.comsoc.org/2026/12/29/800g-1-6t-optical-transceiver-price-hikes-driven-by-3nm-5nm-dsp-shortages/"
+        }
+      ]
+    },
+    {
       "id": "aws-efav5-2026-12-21",
       "subsection": "networking",
       "date": "2026-12-21",
@@ -39,6 +53,20 @@
         {
           "name": "AWS",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        }
+      ]
+    },
+    {
+      "id": "dc-community-managers-2026-12-29",
+      "subsection": "capacity",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Tom’s Hardware: AI firms offer up to $295,000 for data-center community managers",
+      "summary": "Tom’s Hardware reported Dec. 29, citing Business Insider, that Amazon, Anthropic, Google, Meta, and OpenAI are hiring community managers to build relationships around their data centers. The story said Anthropic listed up to $295,000 annually for a Community Engagement Manager covering data centers in Indiana and Kentucky, and that OpenAI listed $251,000 plus equity for a Community Engagement Lead, Southeast. Tom’s Hardware said Meta listed up to $232,000 for a Data Center Content Manager and Google listed up to $230,000 plus bonus and equity for a Community Development Manager. The story said jurisdictions across the country have passed over 500 AI data-center bans and moratoriums.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
         }
       ]
     },
@@ -71,20 +99,20 @@
       ]
     },
     {
-      "id": "mccoy-dc-2026-12-21",
-      "subsection": "capacity",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 21–22",
-      "headline": "Baldwin asks the Army to halt data-center plans at Fort McCoy",
-      "summary": "Sen. Tammy Baldwin said Dec. 21 that she asked Acting Army Secretary Adam Telle to halt plans for a data center at Fort McCoy in Monroe County, Wisconsin. Baldwin said the Army issued a Nov. 19 request for proposals to lease land at nine installations, including Fort McCoy, without consulting Wisconsin officials. Wisconsin Public Radio reported Dec. 22 that an Army spokesperson said the service will respond directly to members of Congress and is still in the early stages. WPR said Baldwin asked for answers by Jan. 11, 2027, and that Monroe County said its July data-center moratorium does not apply to federal land.",
+      "id": "pjm-shortfall-2026-12-29",
+      "subsection": "power",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 22–29",
+      "headline": "PJM capacity auction falls 16,313 MW short as data-center demand rises",
+      "summary": "PJM said Dec. 22 that its 2029/2030 Base Residual Auction secured 131,466 megawatts of unforced capacity and fell 16,313 megawatts short of its reliability requirement, more than double the shortfall in each of the past two auctions. PJM CEO David Mills said new demand for electricity for data centers and electrification is happening twice as fast as the infrastructure can be built to serve it. New Jersey’s Board of Public Utilities said Dec. 29 that the auction price reached the federally approved collar of $337.83 per megawatt-day, that the regional cost is $16.2 billion, and that the reserve margin fell from 14.7 percent to 8 percent against a 20.4 percent target. PJM said it expects to meet demand under normal conditions in the 2029/2030 delivery year, while warning that the shortage raises reliability risk unless supply and demand change.",
       "sources": [
         {
-          "name": "Sen. Tammy Baldwin",
-          "url": "https://www.baldwin.senate.gov/news/press-releases/news-baldwin-demands-army-halt-plans-for-data-center-at-fort-mccoy"
+          "name": "PJM Interconnection",
+          "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
         },
         {
-          "name": "Wisconsin Public Radio",
-          "url": "https://www.wpr.org/news/baldwin-army-brakes-proposed-data-center-fort-mccoy"
+          "name": "New Jersey Board of Public Utilities",
+          "url": "https://nj.gov/bpu/newsroom/2026/approved/20261229.html"
         }
       ]
     },
@@ -127,24 +155,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
-        }
-      ]
-    },
-    {
-      "id": "amazon-smr-2026-12-22",
-      "subsection": "power",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 21–22",
-      "headline": "Amazon backs a 12-reactor SMR feasibility study at Beaver Valley",
-      "summary": "Tom’s Hardware reported Dec. 22, citing an X-energy press release, that X-energy signed a third agreement with Amazon to jointly develop 12 Xe-100 small modular reactors at Vistra’s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. Tom’s Hardware said each Xe-100 could output as much as 80 megawatts, for up to 960 megawatts of potential capacity beside the site’s existing 1,872-megawatt reactors. The story said the deal focuses on feasibility and permitting so Amazon and Vistra can make a final investment decision before construction. Tom’s Hardware said Amazon also signed a 20-year agreement to purchase power from the existing reactors.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
-        },
-        {
-          "name": "X-energy",
-          "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
         }
       ]
     },

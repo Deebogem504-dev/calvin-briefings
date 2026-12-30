@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "title": "December 29, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 28–29",
+      "headline": "U.S. F-35s strike a Havana weapons site; Trump says the campaign is not finished",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
+        },
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/defense/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/417999/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 28",
+      "headline": "CISA adds exploited SonicWall, Movable Type, and Rocket flaws, due Dec. 31",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "SonicWall",
+          "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+        },
+        {
+          "name": "Six Apart",
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 18–28",
+      "headline": "Army posts the justification for a $396 million Google enterprise cloud increase",
+      "sources": [
+        {
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/73383a83b00246e4a4d820af948f8dd0/view"
+        },
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
+        },
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 27–28",
+      "headline": "Anthropic disables a hidden Claude Desktop device-inspection test",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 28",
+      "headline": "House gavels out in three minutes without taking up the stalled NDAA",
+      "sources": [
+        {
+          "name": "The Center Square",
+          "url": "https://www.thecentersquare.com/national/article_78ca27c6-2027-480c-a965-8051f68018eb.html"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 28",
+      "headline": "Virginia data centers face new Dominion minimum power charges Friday",
+      "sources": [
+        {
+          "name": "The Center Square",
+          "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html"
+        }
+      ]
+    }
+  ]
+}

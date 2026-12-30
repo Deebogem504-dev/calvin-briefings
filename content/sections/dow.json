@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: Breaking Defense and DefenseScoop reported Dec. 28 that four F-35As struck a weapons facility at the port of Havana, and NBC News reported Dec. 29 that Trump said the attack was not the end of the campaign. The Dec. 28 war.gov list included a shared $1.42 billion RETS engineering IDIQ. Tom’s Hardware reported Dec. 28 that the Defense Department removed CXMT from its list of Chinese military companies. The earlier Cuba tanker and Trump-timeline items were dropped after the strike. The Dec. 22 Space Force data-fabric item and the Dec. 24 profit-policy item were dropped to stay within the subsection count. No new Golden Dome award dated Dec. 28–29 was opened. No newly reported Department of War enterprise software agreement dated Dec. 28–29 was found.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: AFP reported Dec. 30 that Trump said Rubio held extremely good talks with Cuban officials after the Havana strike, and Politico reported Dec. 29 that House Democrats are targeting a Jan. 5 Cuba war-powers vote. The Office of Strategic Capital said Dec. 29 that it signed a $250 million conditional loan commitment with Forge Nano. Federal News Network reported Dec. 29 on unfinished defense funding, pay, and workforce plans heading into 2027. The Dec. 23 Fort Bliss item and the Dec. 23 Autowarcom item were dropped to stay within the subsection counts. No new Golden Dome award dated Dec. 29–30 was opened. No newly reported Department of War enterprise software agreement dated Dec. 29–30 was found. War.gov listed no Dec. 30 releases or contracts as of this morning.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "pentagon-workforce-2027-2026-12-29",
+      "subsection": "secwar",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Federal News Network: Pentagon enters 2027 with pay, funding, and workforce unsettled",
+      "summary": "Federal News Network reported Dec. 29 that lawmakers will return Jan. 3 with the fiscal 2027 appropriations bill, due by March 19, and the annual defense policy bill still unfinished. The story said both House and Senate NDAA drafts would approve basic pay increases of up to 5 percent for midlevel and senior officers and 6 percent for other service members, and that failing to enact that raise by Jan. 1 leaves a legally required 3.6 percent increase. Federal News Network said the current stopgap holds the military to last year’s funding level and bars starting new acquisition programs. The story said Hegseth has directed the armed forces to cut 20 percent of general officer billets by Friday, and that many planned troop and civilian additions would join cyber operations and autonomy.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/whats-ahead-for-the-pentagons-workforce-in-2027/"
+        }
+      ]
+    },
     {
       "id": "cyber-strategy-2026-12-24",
       "subsection": "secwar",
@@ -65,30 +79,16 @@
       ]
     },
     {
-      "id": "hegseth-bliss-2026-12-23",
-      "subsection": "secwar",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Hegseth tells Fort Bliss troops the department is hunting designated smuggling groups",
-      "summary": "Newsweek reported Dec. 23 that Defense Secretary Pete Hegseth visited Fort Bliss, Texas, to serve Christmas meals to soldiers and personnel assigned to Joint Task Force Southern Border. Newsweek said Hegseth told the troops that networks used against al-Qaeda and ISIS are now being used against designated terrorist organizations in the hemisphere, and that he advised people not to get in a drug boat in the Caribbean or the Eastern Pacific. Army Brig. Gen. Brandon C. Anderson, commanding general of Joint Task Force Southern Border, said the visit reflected the homeland-defense mission. Newsweek said SOUTHCOM reported another Caribbean strike that day that killed two people.",
-      "sources": [
-        {
-          "name": "Newsweek",
-          "url": "https://www.newsweek.com/pete-hegseth-leads-troops-in-prayer-vows-to-hunt-down-and-kill-smugglers-12864412"
-        }
-      ]
-    },
-    {
-      "id": "ai-orals-2026-12-25",
+      "id": "forge-nano-osc-2026-12-29",
       "subsection": "acquisition",
-      "date": "2026-12-25",
-      "dateLabel": "Dec 25",
-      "headline": "Agencies turn to oral presentations as contractors use AI to write proposals",
-      "summary": "Federal News Network reported Dec. 25 that as government contractors increasingly use artificial intelligence to write proposal responses, industry experts say the government is turning to oral presentations to evaluate contractors. Professional Services Council volunteer Andrea McCarthy said orals force companies to show the program manager and technical lead who would be billable on the contract. Federal News Network said PSC volunteers found agencies tend to use AI in market research rather than proposal evaluations, and that there are no specific federal acquisition rules governing how agencies can use AI in procurement. The story said industry calls for such rules followed a lawsuit alleging that the Army misused AI in bid evaluation.",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Office of Strategic Capital signs a $250 million conditional loan with Forge Nano",
+      "summary": "The Department of War said Dec. 29 that its Office of Strategic Capital announced a $250 million conditional loan commitment with Forge Nano Holdings to fund expansion of a lithium-ion battery cell manufacturing facility in Morrisville, North Carolina. The department said the proposed loan, combined with private capital, would establish over 3 gigawatt-hours of annual domestic battery cell production capacity. The department said Forge Nano cells are used in tactical communications, unmanned aerial vehicles, aerospace platforms, and autonomous defense systems, as well as data centers and other commercial markets. The department said the commitment still requires financial, legal, technical, due diligence, and other steps before financial close.",
       "sources": [
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations/"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/"
         }
       ]
     },
@@ -125,16 +125,16 @@
       ]
     },
     {
-      "id": "autowarcom-2026-12-23",
+      "id": "ai-orals-2026-12-25",
       "subsection": "acquisition",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Officials say Autowarcom standup hinges on linking theater needs to service budgets",
-      "summary": "DefenseScoop reported Dec. 23 that senior military officials said standing up Autonomous Warfare Command over the next 10 months will depend on resolving disconnects between joint-force theater requirements and service-level budget and buying processes. DefenseScoop said Project Agincourt is building the pathway to create and operationalize the four-star command by October 2027. SOUTHCOM commander Gen. Frank Donovan said joint-force requirements in theater were not connecting with the acquisition process and the budget. Army Brig. Gen. Matt Ross, who commands Joint Interagency Task Force 401, called the counter-drone feedback loop a messy problem and said industry partnerships are needed for a common platform that can be tailored to different uses.",
+      "date": "2026-12-25",
+      "dateLabel": "Dec 25",
+      "headline": "Agencies turn to oral presentations as contractors use AI to write proposals",
+      "summary": "Federal News Network reported Dec. 25 that as government contractors increasingly use artificial intelligence to write proposal responses, industry experts say the government is turning to oral presentations to evaluate contractors. Professional Services Council volunteer Andrea McCarthy said orals force companies to show the program manager and technical lead who would be billable on the contract. Federal News Network said PSC volunteers found agencies tend to use AI in market research rather than proposal evaluations, and that there are no specific federal acquisition rules governing how agencies can use AI in procurement. The story said industry calls for such rules followed a lawsuit alleging that the Army misused AI in bid evaluation.",
       "sources": [
         {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/"
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations/"
         }
       ]
     },
@@ -155,26 +155,26 @@
     {
       "id": "cuba-strike-2026-12-28",
       "subsection": "ops",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 28–29",
-      "headline": "U.S. F-35s strike a Havana weapons site; Trump says the campaign is not finished",
-      "summary": "Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on a weapons facility at the port of Havana that the Pentagon described as part of Cuba’s unmanned weapons program. DefenseScoop said Gen. Dan Caine told reporters the SOUTHCOM-led strike hit at 1:57 a.m. Eastern, that Trump ordered the operation at 1:25 a.m., and that Cuban President Miguel Díaz-Canel said one person was injured. Nextgov/FCW reported Dec. 28 that Director of National Intelligence Jay Clayton said spy agencies had flagged overseas purchases tied to Cuba’s drone program, while Trump said the United States had no intelligence of an imminent Cuban attack. NBC News reported Dec. 29 that Trump said “phase 1 is not the end” and that he still may “go all the way,” and that Cuba severed diplomatic ties with the United States.",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 28–30",
+      "headline": "Trump cites Cuba talks as House Democrats target a Jan. 5 war-powers vote",
+      "summary": "Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on a weapons facility at the port of Havana that the Pentagon described as part of Cuba’s unmanned weapons program. AFP reported Dec. 30 that Trump said Secretary of State Marco Rubio had held “extremely good talks” with unnamed figures in Havana and had been speaking to them daily, and that the FAA reopened most airspace over Cuba, including Havana, to American airlines. Politico reported Dec. 29 that Rep. Gregory Meeks said the House is targeting a Jan. 5 vote on a Cuba war powers resolution that would be a joint resolution with the Senate. AFP said Cuban officials reported one person injured, and that UN Secretary-General Antonio Guterres urged all concerned to step back from further military action.",
       "sources": [
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
         },
         {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+        },
+        {
           "name": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
-        },
-        {
-          "name": "Nextgov/FCW",
-          "url": "https://www.nextgov.com/defense/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/417999/"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
         }
       ]
     },

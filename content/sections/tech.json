@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: Tom’s Hardware reported Dec. 28 that the Navy highlighted shipboard 3D printing aboard USS Makin Island, where workshops can make replacement parts in hours. The MIT magnetic-navigation sensor, Phison post-quantum SSD controllers, Vampire K2, Baltic cable monitoring, joint laser, and China orbital-missile items remain. The compute subsection is empty. No new Army quantum award dated Dec. 28–29 was opened.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: Defense One reported Dec. 30 that the White House released a National Security Space Strategy calling for an AI-backed domain-awareness network from very low Earth orbit to cislunar space, with agencies given 90 days to produce implementation plans. The MIT magnetic-navigation sensor, Phison post-quantum SSD controllers, Navy 3D printing, Vampire K2, Baltic cable monitoring, joint laser, and China orbital-missile items remain. The compute subsection is empty. No new Army quantum award dated Dec. 29–30 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -81,6 +81,24 @@
         {
           "name": "Janes",
           "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/krateosky-details-us-variant-of-skyfall-vampire"
+        }
+      ]
+    },
+    {
+      "id": "space-strategy-2026-12-29",
+      "subsection": "space",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 29–30",
+      "headline": "White House space strategy tasks the Pentagon with an AI-backed domain-awareness network",
+      "summary": "Defense One reported Dec. 30 that the White House released a National Security Space Strategy calling for an aggressive U.S. stake in space, including the moon and beyond. Defense One said the White House is giving relevant agencies 90 days to produce a plan to assure access to space, build domain awareness, and strengthen the space industry. The story said the strategy tasks the Defense Department with creating a global, autonomous, and AI-backed domain awareness network capable of tracking threats from very low Earth orbit to cislunar space, including any potential or actual placement of nuclear weapons in space. Defense One said the strategy did not mention Golden Dome by name, but called for defenses against missiles and space-based weapons, and that Congress’s failure to pass the NDAA leaves funding for those projects in limbo.",
+      "sources": [
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/"
+        },
+        {
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/National-Space-Security-Strategy-2026.pdf"
         }
       ]
     },

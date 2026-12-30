@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: SAM.gov posted a Dec. 28 justification for the Army Enterprise Google Cloud Platform ceiling increase, and the Dec. 18 war.gov notice put that order’s cumulative face value at $442.7 million. GovConWire reported Dec. 28 that the Army Geospatial Center issued a draft solicitation for a potential $1.6 billion 3D mapping contract. Breaking Defense published a Dec. 28 Army 2027 preview on leadership, FASCOM, and the XM30 downselect. The Dec. 28 war.gov list included a $39.6 million ACC-APG fabrication IDIQ. The ATHENA-R, ARTEMIS II, M-SHORAD, CX2, ATEC, data-forum, and cyber-strategy items remain. The Dec. 22 JTAARS call and the Dec. 18–22 Alaska Wi-Fi item were dropped to stay within the section count. No new NETCOM release dated Dec. 28–29 was opened. No new Red Hat Army award dated Dec. 28–29 was found. No newly reported Army enterprise software license dated Dec. 28–29 beyond the Google cloud justification was found. The week-ahead subsection is empty.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: Breaking Defense reported Dec. 29 that the Army plans to scale Next Generation Command and Control to I Corps in 2027. The Army said Dec. 29 that it accepted the first General Dynamics Land Systems M1E3 Abrams prototype. Stars and Stripes reported Dec. 29 that a Hohenfels assessment warned restructured brigades risk entering battle blind and fragile. Korea JoongAng Daily reported Dec. 30 that Army Stryker brigades have fallen from nine to six. The Dec. 29 war.gov list included a $69.8 million Lockheed Martin Apache sensor modification. DefenseScoop reported Dec. 29 on the M-SHORAD Increment 4 solicitation. The Dec. 17–21 LaNeve item, the Dec. 27 ARTEMIS II flight, the Dec. 23 ATEC recompete, the Dec. 23 data-forum item, and the Dec. 24 Army cyber-strategy item were dropped to stay within the section count. No new NETCOM release dated Dec. 29–30 was opened. No new Red Hat Army award dated Dec. 29–30 was found. No newly reported Army enterprise software license dated Dec. 29–30 was found. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -33,6 +33,20 @@
   ],
   "items": [
     {
+      "id": "brigade-blind-2026-12-29",
+      "subsection": "leadership",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Army assessment warns restructured brigades risk entering battle blind and fragile",
+      "summary": "Stars and Stripes reported Dec. 29 that a December Army assessment found the elimination of brigade-level intelligence support elements has left combat brigades increasingly dependent on higher headquarters. Col. Christopher Kirkpatrick, former commander of the Joint Multinational Readiness Center’s operations group, wrote that without “intelligence ready to eat” from higher headquarters, brigade combat teams risk entering battle “blind and fragile.” The findings draw on two years of war games at Hohenfels, Germany, and are detailed in a 12-page report approved by Brig. Gen. Terry Tillis, commander of 7th Army Training Command. The report said the Army’s opposing force at Hohenfels has fielded more than 400 drones and 51 electronic warfare systems, and that drone activity during training rotations has surpassed 1,000 sorties.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-29/army-brigade-transformation-report-23893205.html"
+        }
+      ]
+    },
+    {
       "id": "army-2027-preview-2026-12-28",
       "subsection": "leadership",
       "date": "2026-12-28",
@@ -47,20 +61,56 @@
       ]
     },
     {
-      "id": "laneve-pulled-2026-12-17",
-      "subsection": "leadership",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 17–21",
-      "headline": "Senate confirms other defense nominees and leaves LaNeve’s Army chief bid out",
-      "summary": "Breaking Defense reported Dec. 21 that the Senate approved a package of Pentagon nominations Sunday on a 50-47 vote, including Lt. Gen. David Miller for U.S. Space Command, Adm. John Skillman as vice chief of naval operations, and Daniel Zimmerman as the first assistant secretary of defense for international armaments cooperation. Breaking Defense said three defense nominations were omitted: Gen. Christopher LaNeve for Army chief of staff, Lt. Gen. Patrick Frank for U.S. Northern Command, and acting Navy Secretary Hung Cao. Federal News Network reported Dec. 17, citing the Associated Press, that LaNeve’s nomination had been pulled from a Senate Armed Services Committee list and that the nominations were unlikely to pass before Republicans cede Senate control. Breaking Defense said it is unclear whether any of the three will get another chance under the incoming Congress.",
+      "id": "m1e3-prototype-2026-12-29",
+      "subsection": "modernization",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Army accepts the first General Dynamics M1E3 Abrams prototype",
+      "summary": "The Army said Dec. 29 that it accepted the first General Dynamics Land Systems-delivered M1E3 Abrams prototype, delivered roughly one year ahead of the full prototype vehicles. Brig. Gen. Troy Denomy, Portfolio Acquisition Executive Maneuver Ground, said accepting the prototype early allows the Army to test and integrate critical technologies in real time ahead of formal testing in 2027. The Army said the M1E3 is built to adapt to drones and long-range precision weapons, and that the program separates an enduring base vehicle from plug-and-play modular mission capabilities. The War Zone reported Dec. 29 that the turret design has changed from the first early prototype, and that formal testing is planned to begin in early 2027 with initial evaluations focused on vehicle mobility.",
       "sources": [
         {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
+          "name": "Army.mil",
+          "url": "https://www.army.mil/article/297676/u_s_army_accepts_first_gdls_delivered_abrams_m1e3_prototype"
         },
         {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/"
+          "name": "The War Zone",
+          "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army"
+        }
+      ]
+    },
+    {
+      "id": "stryker-korea-2026-12-30",
+      "subsection": "modernization",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 28–30",
+      "headline": "Army Stryker brigades fall from nine to six as the Korea unit heads for tanks",
+      "summary": "Korea JoongAng Daily reported Dec. 30 that the Congressional Research Service said Monday the Army now has six Stryker brigades, all in the active-duty force, down from nine in a Dec. 4, 2025, report. The story said the 3rd Cavalry Regiment, organized as a Stryker brigade, began its current Korea rotation on Oct. 16 and is set to convert to an armored brigade combat team in fiscal 2028. JoongAng Daily said the Army’s fiscal 2027 budget request cited that conversion in asking for more money to maintain and repair the 87 M1A2 Abrams tanks the regiment will receive. The story said the Army’s fiscal 2027 budget request still assumes Stryker brigades will keep rotating through Korea every nine months.",
+      "sources": [
+        {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/us-stryker-brigades-drop-to-six-as-unit-in-korea-heads-for-tank-conversion/13047122"
+        }
+      ]
+    },
+    {
+      "id": "mshorad-inc4-2026-12-23",
+      "subsection": "modernization",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 23–29",
+      "headline": "Army seeks a lighter M-SHORAD Increment 4 system for light brigades",
+      "summary": "Army Contracting Command at Redstone Arsenal posted a Dec. 23 call for solutions, MOSAIC-26-06, for Maneuver-Short Range Air Defense Increment 4. The notice says light maneuver forces lack a dedicated mobile air-defense capability against unmanned aircraft Groups 1–3 and low-flying rotary- and fixed-wing aircraft, especially during joint forcible entry. DefenseScoop reported Dec. 29 that the Army wants a platform-agnostic, pallet-based system that can ride Infantry Squad Vehicles or Robotic Combat Vehicles, that solution briefs are due Feb. 5, and that the Army plans to use other transaction authority to award one or more prototype projects. DefenseScoop said the desired system should be compatible with IBCS-M and that the Army is seeking data rights and a right to repair to limit vendor lock.",
+      "sources": [
+        {
+          "name": "GovTribe",
+          "url": "https://govtribe.com/file/government-file/mosaic2606-m-shorad-inc-4-cfs-final-dot-pdf"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/"
+        },
+        {
+          "name": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/"
         }
       ]
     },
@@ -79,38 +129,16 @@
       ]
     },
     {
-      "id": "artemis-nato-2026-12-27",
-      "subsection": "modernization",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 27",
-      "headline": "Army ARTEMIS II jet flies more than 1,000 miles along NATO’s eastern flank",
-      "summary": "Defence Blog reported Dec. 27 that a U.S. Army ARTEMIS II intelligence jet flew from Romania’s Black Sea coast to the edge of Russia’s Kaliningrad exclave on Sunday, tracing NATO’s eastern border for more than 1,600 kilometers, according to flight-tracking data. The story said the aircraft, registered N159L and flying as BRIO66, crossed Romania, Hungary, Slovakia, Poland, and Lithuania before flying out over the Baltic Sea near Klaipėda. Defence Blog said ARTEMIS II is a Bombardier Challenger 650 packed with sensors that pick up radar and radio signals, and that Leidos owns and flies the plane on behalf of the Army. The story said the same aircraft made a similar trip from Romania to Kaliningrad on Wednesday, and that Leidos holds a contract worth up to $127 million to keep the jet working over Europe through the summer of 2027.",
+      "id": "apache-mtd-2026-12-29",
+      "subsection": "contracts",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Army adds $69.8 million to Lockheed Martin Apache sensor logistics support",
+      "summary": "The Department of War said Dec. 29 that Lockheed Martin Corp. of Orlando, Florida, was awarded a $69,782,533 modification to contract W58RGZ-26-C-0006 for performance-based logistics support for the AH-64 Apache Modernized Target Acquisition Designation Sight/Pilot Night Vision Sensor. The department said the modification brings the total cumulative face value of the contract to $384,818,759. Work will be performed in Orlando, Florida, with an estimated completion date of Dec. 29, 2027. Fiscal 2027 Army working capital funds in the amount of $69,782,533 were obligated at award, and Army Contracting Command, Redstone Arsenal, Alabama, is the contracting activity.",
       "sources": [
         {
-          "name": "Defence Blog",
-          "url": "https://defence-blog.com/u-s-spy-jet-flies-1000-miles-along-natos-eastern-flank/"
-        }
-      ]
-    },
-    {
-      "id": "mshorad-inc4-2026-12-23",
-      "subsection": "modernization",
-      "date": "2026-12-26",
-      "dateLabel": "Dec 23–26",
-      "headline": "Army seeks a lighter M-SHORAD Increment 4 system for light brigades",
-      "summary": "Army Contracting Command at Redstone Arsenal posted a Dec. 23 call for solutions, MOSAIC-26-06, for Maneuver-Short Range Air Defense Increment 4. The notice says light maneuver forces lack a dedicated mobile air-defense capability against unmanned aircraft Groups 1–3 and low-flying rotary- and fixed-wing aircraft, especially during joint forcible entry. The Army wants a C-130-transportable, air-droppable, sling-loadable system that can ride Infantry Squad Vehicles or Robotic Combat Vehicles, and solution briefs are due Feb. 5, 2027. Defence Blog reported Dec. 26 that companies selected would build up to four fully functioning prototype platforms within six to eight months of an award, and that the first judging criterion is ownership of technical data that minimizes vendor lock.",
-      "sources": [
-        {
-          "name": "GovTribe",
-          "url": "https://govtribe.com/file/government-file/mosaic2606-m-shorad-inc-4-cfs-final-dot-pdf"
-        },
-        {
-          "name": "Defence Blog",
-          "url": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/"
-        },
-        {
-          "name": "Interesting Engineering",
-          "url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/"
         }
       ]
     },
@@ -143,24 +171,6 @@
       ]
     },
     {
-      "id": "atec-itss-2026-12-23",
-      "subsection": "contracts",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "ATEC and ACC-APG plan an IT support recompete, with industry day at Aberdeen",
-      "summary": "Army Contracting Command–Aberdeen Proving Ground posted a Dec. 23 special notice that Army Test and Evaluation Command and ACC-APG plan to recompete Information Technology Support Services. The notice says the Army currently intends to compete the requirement on the Marketplace for the Acquisition of Professional Services, and that the vehicle and timeline remain contingent on MAPS becoming operational. A tentative industry day is set for Feb. 4, 2027, in person at Aberdeen Proving Ground with a Microsoft Teams option, at the unclassified level. The notice requests no capability statements or quotes, lists a response date of Jan. 15, 2027, and estimates solicitation release in spring to summer 2027 and start of performance on Jan. 1, 2028.",
-      "sources": [
-        {
-          "name": "GovTribe",
-          "url": "https://govtribe.com/opportunity/federal-contract-opportunity/itss-recompete-special-notice-tentative-industry-day-announcement-itssrecompetenoticedec2026"
-        },
-        {
-          "name": "GovTribe",
-          "url": "https://govtribe.com/file/government-file/itssrecompetenoticedec2026-itss-recompete-special-notice-23-december-2026-dot-pdf"
-        }
-      ]
-    },
-    {
       "id": "cx2-cuas-2026-12-23",
       "subsection": "contracts",
       "date": "2026-12-23",
@@ -171,6 +181,20 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ngc2-2027-2026-12-29",
+      "subsection": "network",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Army plans to scale Next Generation Command and Control to I Corps in 2027",
+      "summary": "Breaking Defense reported Dec. 29 that 2027 is meant to be the year Next Generation Command and Control grows to the corps level, after 2026 experiments. The story said the Army and its industry partners have begun converging the architectures from the 4th Infantry Division and 25th Infantry Division prototypes to develop a singular data stream for I Corps, the Pacific-focused corps headquartered at Joint Base Lewis-McChord. Breaking Defense said C2 Now is an effort to divest legacy hardware and bring units up to a modern baseline with software and commercial hardware, including the data layer. The story said the Army awarded Lockheed Martin an Other Transaction Authority agreement worth up to $90 million late in 2026 to serve as deployment manager for scaling the NGC2 full stack to additional formations.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/"
         }
       ]
     },
@@ -193,34 +217,6 @@
         {
           "name": "Defence Blog",
           "url": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/"
-        }
-      ]
-    },
-    {
-      "id": "army-cyber-draft-2026-12-24",
-      "subsection": "network",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Army cyber strategy is still in draft pending the department strategy",
-      "summary": "Breaking Defense reported Dec. 24 that, with the department cyber strategy now published, the services could be expected to release their own strategies. Brig. Gen. Christine Rummel, director of strategic operations in the Army G-3/5/7, said at a conference in August that the Army strategy exists but is still in draft while the service waits for the Department of War cyber strategy so the two can nest. Breaking Defense said the department document is the first Pentagon cyber strategy since 2023.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/"
-        }
-      ]
-    },
-    {
-      "id": "data-forum-2026-12-23",
-      "subsection": "network",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "G-6 Rey says the Army is moving from network-centric to data-centric defense",
-      "summary": "The Army said Dec. 23 that Lt. Gen. Jeth Rey, deputy chief of staff G-6, told the inaugural AFCEA Annual Data Forum that the Army is moving from a network-centric to a data-centric force. The Army said Rey reordered “shoot, move, and communicate” so that communicating and sensing come first, and that zero trust, attribute-based access control, and identity management are meant to protect data even if networks are compromised. The Army said Next Generation Command and Control is on a 30-month sprint to consolidate legacy systems into a unified, sensor-integrated hybrid cloud. Rey said frontier models keep him up at night because they can repeat tasks to find vulnerabilities on Army networks and potentially expose data.",
-      "sources": [
-        {
-          "name": "Army.mil",
-          "url": "https://www.army.mil/article/297649/inaugural_data_forum_drives_interoperable_data_driven_lethal_army"
         }
       ]
     }

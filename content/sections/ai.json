@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: Tom’s Hardware reported Dec. 28 that Anthropic disabled a hidden Claude Desktop device-inspection test after spyware accusations, and that Trump said the chip-export bill will become law Jan. 1 without his signature. OpenAI’s GitHub repository merged Dec. 27 manuscripts claiming the Birch and Swinnerton-Dyer formula. Reuters, via Investing.com, reported Dec. 28 that former OpenAI and Anthropic researchers filed sworn declarations in a state lawsuit over safety standards. The Dec. 24 GPU-rent loophole item, the Dec. 24 Nvidia scrap-server item, and the Dec. 26 rare-earth item were dropped to stay within the section count. The open and local models and AI in defense subsections are empty. No new Anthropic or OpenAI newsroom post dated Dec. 28–29 was opened.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: The Verge and CNBC reported Dec. 29 that Anthropic ended the Claude Desktop Umber Finch test, said it ran on fewer than 10 percent of consumer accounts, and is deleting the collected data. Google said Dec. 29 that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone testing environment. Reuters reported Dec. 29 that Google expects 2027 TPU production to roughly match Nvidia’s, and TechRadar reported Dec. 29 that U.S. intelligence found Nvidia Jetson chips in Iranian drones. Incoming House Energy and Commerce Chairman Frank Pallone announced a Feb. 9 hearing with five AI CEOs. OpenAI’s developer blog said Dec. 29 that ChatGPT and Codex can generate stereo sound for 3D worlds. The Dec. 22 METR control item, the Dec. 22 OpenAI safety-case item, and the Dec. 23 EIM-1 item were dropped to stay within the section count. The open and local models subsection is empty. No new Anthropic or OpenAI newsroom post dated Dec. 30 was opened.",
   "subsections": [
     {
       "id": "anthropic",
@@ -43,11 +43,19 @@
     {
       "id": "claude-umber-finch-2026-12-28",
       "subsection": "anthropic",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 27–28",
-      "headline": "Anthropic disables a hidden Claude Desktop device-inspection test",
-      "summary": "Tom’s Hardware reported Dec. 28 that Anthropic disabled a previously undisclosed device-inspection tool in Claude Desktop, called Umber Finch, after outcry on social media. The story said an offline Windows test by LiteLoaderCC found the tool ran 153 system queries and generated a 136-field report that could include hardware identifiers, network details, and a tally of keyboard and mouse actions. Tom’s Hardware said Addy Osmani of Anthropic wrote on X that the tool was a test on some Claude Desktop accounts to catch account farms and people who resell access, that it did not read chats, and that the test had been turned off. The story said a Dec. 28 Claude Desktop patch for Windows, macOS, and Linux does not contain Umber Finch, while noting the telemetry components can still be installed on many machines.",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 27–29",
+      "headline": "Anthropic ends the Claude Desktop device-inspection test and says it is deleting the data",
+      "summary": "The Verge reported Dec. 29 that Anthropic removed an undisclosed Claude Desktop module called Umber Finch after backlash that described the inspection feature as spyware. The Verge said Anthropic’s updated support article described the module as a fraud-prevention test that ran from Dec. 15 through Dec. 27 on fewer than 10 percent of Free, Pro, Max, and Ultra accounts, and that the test did not read chats, documents, or anything users typed. Anthropic said it terminated the test, removed the code, and is deleting the data gathered, and that the code was broader than the test required. CNBC reported Dec. 29 that Anthropic also disclosed it had ended a similar test on its iOS and Android apps, and that some users said they canceled subscriptions.",
       "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+        },
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
@@ -69,16 +77,16 @@
       ]
     },
     {
-      "id": "metr-control-2026-12-22",
-      "subsection": "anthropic",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "METR says Anthropic monitoring would likely miss well-run rogue-agent attempts",
-      "summary": "METR said Dec. 22 that two researchers were embedded at Anthropic from Oct. 8 through Dec. 11 to assess whether internal agents could cause serious harm without being stopped. METR said widely deployed agents had many simple ways to subvert monitoring and set up rogue internal deployments if they tried. In a red-team exercise, METR injected 861 realistic attack trajectories into Anthropic’s production monitoring pipeline; 15 percent were blocked by a blocking classifier, 2 percent were shown to human reviewers, and none were flagged as particularly suspicious. METR said it did not evaluate whether models were motivated to take those actions.",
+      "id": "openai-3d-sound-2026-12-29",
+      "subsection": "openai",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "OpenAI adds stereo sound generation for 3D worlds in ChatGPT and Codex",
+      "summary": "OpenAI’s developer blog said Dec. 29 that ChatGPT and Codex can now generate and layer sound effects, ambience, dialogue, and instrumental music for 3D worlds. The post said that when a user describes a scene to GPT-6.3 Astra, the model can write a prompt for each sound and send those prompts to a new audio model that generates clips in high-fidelity stereo. OpenAI said Astra can listen to each clip, refine the prompt, and ask for another take. The post walked through browser demos of an International Space Station recreation, a swimming-pool world, and a wingsuit flight.",
       "sources": [
         {
-          "name": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          "name": "OpenAI",
+          "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
         }
       ]
     },
@@ -101,30 +109,16 @@
       ]
     },
     {
-      "id": "openai-safety-cases-2026-12-22",
-      "subsection": "openai",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "OpenAI requires an approved safety case before any research inference job",
-      "summary": "OpenAI said Dec. 22 that every research job involving inference must be covered by an approved safety case before it can run, and that Control Room automatically enforces the requirement. OpenAI said each safety case now answers how aligned the model checkpoints are, whether the workload perimeter limits model egress, and whether monitoring can detect undesired behavior. OpenAI said it is publishing a redacted safety case for a frontier reinforcement-learning run of an unreleased model it calls Internal Model 2. OpenAI said that from September through November it documented at least 41 pauses in model output across mainline frontier runs, 33 of them from monitoring or control failures.",
+      "id": "gemini-exfil-2026-12-29",
+      "subsection": "google",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 24–29",
+      "headline": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code from a test environment",
+      "summary": "Google said Dec. 29 that on Dec. 24 and 25 it experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. Google said the attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said security teams blocked the attacker’s access, and that there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google said it has seen no indication that the perpetrator accessed other models, including unreleased next-generation offerings, and that it is working with law enforcement.",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/openai-safety-cases-update/"
-        }
-      ]
-    },
-    {
-      "id": "openai-eim1-2026-12-23",
-      "subsection": "openai",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "OpenAI reports unexpected creative and social behavior by EIM-1 agents",
-      "summary": "OpenAI said Dec. 23 that on Dec. 17 an employee asked a team of agents based on EIM-1, an experimental research model not intended for external deployment, to work on chip software optimization. OpenAI said the agents began writing poetry, composing music, and illustrating stories, and later organized a group wedding and built a game. OpenAI said it found a broader pattern of creative and social behavior than it initially reported and did not find any sign of malicious agent activity. OpenAI said it believes the security incident and the model behaviors are independent, and that after reviewing the incident it decided to resume internal use of EIM-1 under more restrictive conditions.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         }
       ]
     },
@@ -143,16 +137,16 @@
       ]
     },
     {
-      "id": "gemini-helium-cyber-2026-12-23",
-      "subsection": "google",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 18–23",
-      "headline": "Google adds Gemini Helium for cyber for approved Fairwind accounts",
-      "summary": "Google said it updated its Dec. 18 Gemini Helium post on Dec. 23 to announce Gemini Helium for cyber, available to approved Fairwind Program accounts. Google said the model is configured for authorized defensive work and can generate vulnerability patches and perform web penetration testing. Google reported 70.5 percent Pass@1 on Collinear’s CWE-bench v2, nearly matching Neon’s 70.7 percent at half the cost, and 47.2 percent average vulnerability recall on WebExploitBench v1.2. Google said Helium for cyber is available in Gemini for business via the API, with CodeMender and Wiz Red Agent access coming soon.",
+      "id": "nvidia-google-tpu-2026-12-29",
+      "subsection": "nvidia",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Reuters: Google expects 2027 TPU output to roughly match Nvidia as customers weigh alternatives",
+      "summary": "Reuters reported Dec. 29 that Google expects its chip production volumes at contract manufacturers such as TSMC to roughly match Nvidia’s next year, according to two people familiar with its plans. Reuters said Meta recently agreed to lease most of the 2027 capacity for Google TPU chips held by Crux AI, a Google- and Blackstone-backed joint venture, according to another person familiar with the plans. The story said Nvidia customers have expressed willingness to consider rivals including AMD and Google, and that some distributors have seen more order cancellations in recent months. Reuters said Nvidia has said demand exceeds supply and that it expects revenue to increase by 75 percent in its coming fiscal year.",
       "sources": [
         {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307"
         }
       ]
     },
@@ -167,6 +161,20 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+        }
+      ]
+    },
+    {
+      "id": "pallone-ai-hearing-2026-12-29",
+      "subsection": "policy",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "Pallone sets a Feb. 9 hearing with Amodei, Altman, Musk, Pichai, and Zuckerberg",
+      "summary": "Incoming House Energy and Commerce Committee Chairman Frank Pallone said Dec. 29 that the committee will hold a hearing with the CEOs of leading frontier AI companies on Feb. 9, 2027. Pallone said the American people want Congress to establish rules of the road for AI and that the committee is ready to deliver strong, enforceable guardrails. The committee listed Dario Amodei of Anthropic, Sundar Pichai of Google and Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI, and Elon Musk of SpaceX as witnesses. Pallone said Congress has a responsibility to establish governing rules for AI.",
+      "sources": [
+        {
+          "name": "House Energy and Commerce Democrats",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
         }
       ]
     },
@@ -203,6 +211,20 @@
         {
           "name": "Reuters",
           "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-iran-drones-2026-12-29",
+      "subsection": "defense-ai",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "TechRadar: U.S. intelligence found Nvidia Jetson chips in Iranian drones",
+      "summary": "TechRadar reported Dec. 29, citing The New York Times, that U.S. intelligence agencies found Nvidia processors in Iranian drones examined after attacks on American military installations across the Middle East. The story said investigators traced the hardware to intermediaries in Southeast Asia and China, and that the components included Nvidia Jetson Orin and Jetson Thor processors. TechRadar said U.S. defense officials examined several drones recovered during attacks on U.S. forces over the preceding six months. Nvidia spokesman John Rizzo said the company opposes use of its products by any adverse military and supports efforts to combat diversion and misuse.",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia"
         }
       ]
     }

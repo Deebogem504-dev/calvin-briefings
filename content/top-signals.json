@@ -1,51 +1,51 @@
 {
   "signals": [
     {
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 29",
+      "headline": "Army plans to scale Next Generation Command and Control to I Corps in 2027",
+      "item": "ngc2-2027-2026-12-29",
+      "href": "army.html#network"
+    },
+    {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 28–29",
-      "headline": "U.S. F-35s strike a Havana weapons site; Trump says the campaign is not finished",
+      "dateLabel": "Dec 29–30",
+      "headline": "Trump cites Cuba talks as House Democrats target a Jan. 5 war-powers vote",
       "item": "cuba-strike-2026-12-28",
       "href": "dow.html#ops"
     },
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 28",
-      "headline": "CISA adds exploited SonicWall, Movable Type, and Rocket flaws, due Dec. 31",
-      "item": "kev-sonicwall-mt-rocket-2026-12-28",
+      "dateLabel": "Dec 29",
+      "headline": "CISA adds four exploited GLPI, CAREL, and Nu Html Checker flaws, due Jan. 1",
+      "item": "kev-glpi-carel-nu-2026-12-29",
       "href": "cyber.html#kev"
     },
     {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 18–28",
-      "headline": "Army posts the justification for a $396 million Google enterprise cloud increase",
-      "item": "google-cloud-ja-2026-12-28",
-      "href": "army.html#network"
+      "section": "partners",
+      "label": "PARTNERS",
+      "dateLabel": "Dec 26–29",
+      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
+      "item": "redhat-ansible-galaxy-2026-12-29",
+      "href": "partners.html#other"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 27–28",
-      "headline": "Anthropic disables a hidden Claude Desktop device-inspection test",
-      "item": "claude-umber-finch-2026-12-28",
-      "href": "ai.html#anthropic"
-    },
-    {
-      "section": "budget",
-      "label": "BUDGET",
-      "dateLabel": "Dec 28",
-      "headline": "House gavels out in three minutes without taking up the stalled NDAA",
-      "item": "ndaa-house-proforma-2026-12-28",
-      "href": "budget.html#ndaa"
+      "dateLabel": "Dec 29",
+      "headline": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code from a test environment",
+      "item": "gemini-exfil-2026-12-29",
+      "href": "ai.html#google"
     },
     {
       "section": "datacenter",
       "label": "DC/NET",
-      "dateLabel": "Dec 28",
-      "headline": "Virginia data centers face new Dominion minimum power charges Friday",
-      "item": "virginia-gs5-2026-12-28",
+      "dateLabel": "Dec 22–29",
+      "headline": "PJM capacity auction falls 16,313 MW short as data-center demand rises",
+      "item": "pjm-shortfall-2026-12-29",
       "href": "datacenter.html#power"
     }
   ]

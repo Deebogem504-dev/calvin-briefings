@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-29",
-  "covers": "Dec 22–29, 2026",
-  "readFirst": "Covers Dec. 22–29. New: Red Hat updated its Dec. 28 bulletin on an Important OpenShift Operator Lifecycle Manager privilege-escalation flaw, CVE-2026-133354. The Dec. 21 HARBOR item was dropped to stay within the other-partners subsection count. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 28–29 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 28–29. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 28–29 was found beyond that Google justification.",
+  "compiled": "2026-12-30",
+  "covers": "Dec 22–30, 2026",
+  "readFirst": "Covers Dec. 22–30. New: BleepingComputer reported Dec. 29 that Red Hat took Ansible Galaxy offline after a registry breach. The Register reported Dec. 29 that HPE CEO Antonio Neri said there is no AI demand bubble but questioned whether capital to keep building infrastructure is limitless. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 29–30 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 29–30 that could be opened at the original publisher. The Dec. 21 NetApp EF80L partner item and the Dec. 21 AWS EFAv5 partner item were dropped to stay within the section count. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 29–30 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -85,6 +85,20 @@
       ]
     },
     {
+      "id": "hpe-neri-ai-2026-12-29",
+      "subsection": "hpe",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29",
+      "headline": "HPE CEO Neri says AI demand is not a bubble, but capital may not be limitless",
+      "summary": "The Register reported Dec. 29 that HPE CEO Antonio Neri told the publication, “On the demand side, no bubble,” and asked whether there is an infinite amount of capital. Neri said he believes the industry has not reached the peak and predicted strong demand through 2030. The Register said HPE reported revenue of $46.7 billion for the year ended Oct. 31, 2026, up 36 percent year on year, with Cloud and AI revenue up 29 percent to $34.3 billion and networking revenue up 74 percent to $11.3 billion. Neri said financing is an area of concern for the AI industry, citing high U.S. interest rates and inflation that is not yet contained.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+        }
+      ]
+    },
+    {
       "id": "hpe-vme-2026-12-24",
       "subsection": "hpe",
       "date": "2026-12-24",
@@ -95,20 +109,6 @@
         {
           "name": "The Register",
           "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345"
-        }
-      ]
-    },
-    {
-      "id": "netapp-ef80l-partner-2026-12-21",
-      "subsection": "netapp",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "StorageReview: NetApp ships EF80L with Lustre on the controllers",
-      "summary": "StorageReview reported Dec. 21 that NetApp added the EF80L, a 2U all-flash array that runs Lustre on its storage controllers. StorageReview said each system has 24 NVMe bays and eight 200Gb client ports, and that Fibre Channel, NVMe over Fibre Channel, and iSCSI are not supported. StorageReview said the EF80L requires SANtricity OS 12.15 and is sold for new deployments only. StorageReview said NetApp describes the system as storage for AI and HPC workloads and has not published benchmark results.",
-      "sources": [
-        {
-          "name": "StorageReview",
-          "url": "https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15"
         }
       ]
     },
@@ -141,20 +141,6 @@
       ]
     },
     {
-      "id": "aws-efav5-partner-2026-12-21",
-      "subsection": "aws",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "AWS says EFAv5 is available on Vera Rubin, Trainium, and Graviton instances",
-      "summary": "AWS said Dec. 21 that EFAv5 is available on EC2 P7n UltraServers accelerated by NVIDIA Vera Rubin NVL72, and on Trn3SR, Trn4, and C9gn instances. AWS said the adapter provides up to a 10x message-rate improvement, a 4x throughput improvement, and lower latency compared with EFAv4. AWS said EFA traffic stays inside a customer’s VPC and that Nitro has encrypted every EFA packet in transit since the first generation. AWS said any EFA generation can communicate with any other generation.",
-      "sources": [
-        {
-          "name": "AWS",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
-        }
-      ]
-    },
-    {
       "id": "pan-vmware-xsiam-2026-12-21",
       "subsection": "quiet",
       "date": "2026-12-21",
@@ -165,6 +151,28 @@
         {
           "name": "Palo Alto Networks",
           "url": "https://www.paloaltonetworks.com/blog/security-operations/new-in-cortex-xsiam-virtualization-analytics-for-vmware/"
+        }
+      ]
+    },
+    {
+      "id": "redhat-ansible-galaxy-2026-12-29",
+      "subsection": "other",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 26–29",
+      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
+      "summary": "BleepingComputer reported Dec. 29 that Red Hat took its Ansible Galaxy public registry offline while it investigates a security breach that Lava reported over the weekend. The Ansible Community forum notice, updated Dec. 28, said containment included taking the site offline, rotating credentials, and invalidating all Galaxy sessions. Lava said Dec. 29 that on Dec. 7 an attacker exploited a zero-day in Galaxy’s import worker to run code on production servers, and that the same importer ships in Red Hat Private Automation Hub and Galaxy NG. Lava said organizations that downloaded collections from Galaxy since Dec. 7 should verify their integrity, including collections pulled by automated pipelines and mirrors.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "name": "Ansible Community Forum",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "name": "Lava",
+          "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
         }
       ]
     },
