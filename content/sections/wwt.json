@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT ↔ U.S. Army Signal Mapping",
   "description": "World Wide Technology public content and Army business, set next to U.S. Army leadership priorities.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. No new WWT blog post dated Dec. 29–30 was found; the WWT homepage returned an empty automated fetch, and search results still listed the Dec. 22 Horizon3 NodeZero announcement and a Dec. 20 NSPM-19 blog as recent WWT items. The NodeZero item remains. The leadership, conference, and signal-mapping subsections are empty. The section is short of its usual minimum.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. No new WWT blog post dated Dec. 30–31 was found; the WWT news page returned a 404 on automated fetch, and search results still listed the Dec. 22 Horizon3 NodeZero announcement as a recent WWT item. The NodeZero item remains. The leadership, conference, and signal-mapping subsections are empty. The section is short of its usual minimum.",
   "subsections": [
     {
       "id": "content",

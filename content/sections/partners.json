@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: BleepingComputer reported Dec. 29 that Red Hat took Ansible Galaxy offline after a registry breach. The Register reported Dec. 29 that HPE CEO Antonio Neri said there is no AI demand bubble but questioned whether capital to keep building infrastructure is limitless. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 29–30 was found. Dell, NetApp, Google Cloud, F5, Intel, and VMware had no new qualifying announcement dated Dec. 29–30 that could be opened at the original publisher. The Dec. 21 NetApp EF80L partner item and the Dec. 21 AWS EFAv5 partner item were dropped to stay within the section count. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 29–30 was found.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: the Ansible Community forum, updated Dec. 30, said Galaxy resumed with downloads enabled and uploads still blocked after the registry breach. SecurityWeek reported Dec. 31 that CISA added an exploited VMware vCenter command-injection flaw, due Jan. 2. Microsoft published Dec. 30 guidance on hunting Storm-3429 and patching a Node.js JSON flaw. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 30–31 was found. Dell, NetApp, Google Cloud, F5, and Intel had no new qualifying announcement dated Dec. 30–31 that could be opened at the original publisher. The Dec. 21 VMware XSIAM item was replaced by the vCenter KEV. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 30–31 was found.",
   "subsections": [
     {
       "id": "cisco",
@@ -113,6 +113,20 @@
       ]
     },
     {
+      "id": "microsoft-aof-2026-12-30",
+      "subsection": "microsoft",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Microsoft tells customers how to hunt Storm-3429 and patch a Node.js flaw",
+      "summary": "Microsoft said Dec. 30 that since Dec. 18 its Defender Experts have investigated a campaign in which Storm-3429 signed in to Microsoft Entra ID tenants as Ivanti ITSM integrations, using credentials stored in Ivanti ITSM. Microsoft said Ivanti confirmed that a database holding those credentials was accessed, and that the actor mapped users and applications through Microsoft Graph and in some tenants searched mailboxes and added credentials to other applications. Microsoft said that as of Dec. 30 it had not observed exploitation of Node.js CVE-2026-143945, and that customers who installed Node.js 26.15.0 still need to upgrade to 26.15.1 or later. Microsoft said rotating only the original Ivanti secret may leave added credentials in place.",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+        }
+      ]
+    },
+    {
       "id": "microsoft-storm-2026-12-22",
       "subsection": "microsoft",
       "date": "2026-12-22",
@@ -141,34 +155,38 @@
       ]
     },
     {
-      "id": "pan-vmware-xsiam-2026-12-21",
+      "id": "vmware-vcenter-kev-2026-12-30",
       "subsection": "quiet",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "Palo Alto Networks adds VMware ESXi and vCenter detections in Cortex XSIAM",
-      "summary": "Palo Alto Networks said Dec. 21 that Virtualization Analytics in Cortex XSIAM detects ransomware activity, malicious commands, and other threats targeting VMware ESXi and vCenter. The company said the feature collects telemetry through native vCenter and ESXi APIs and syslog, without an on-host agent on the hypervisor. Palo Alto Networks said ransomware groups have built ESXi encryptors and that a compromised host or vCenter server can expose an entire virtual estate. The company said Unit 42 incident findings shaped the detection logic. F5 and Intel had no new qualifying item this edition.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 30–31",
+      "headline": "CISA flags an exploited VMware vCenter command-injection flaw, due Jan. 2",
+      "summary": "SecurityWeek reported Dec. 31 that CISA added CVE-2026-149566, a high-severity authenticated command-injection flaw in VMware vCenter’s sendmail workflow, to the Known Exploited Vulnerabilities catalog on Dec. 30. SecurityWeek said successful exploitation requires network access and administrative privileges, and that CISA set a federal due date of Jan. 2, 2027, with forensic triage required. The story said Broadcom disclosed the bug on Dec. 17 and patched it in vCenter 9.1.2.0100, 9.0.2.0400, and 8.0 U3n, with no workarounds. F5 and Intel had no new qualifying item this edition.",
       "sources": [
         {
-          "name": "Palo Alto Networks",
-          "url": "https://www.paloaltonetworks.com/blog/security-operations/new-in-cortex-xsiam-virtualization-analytics-for-vmware/"
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        },
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
     {
       "id": "redhat-ansible-galaxy-2026-12-29",
       "subsection": "other",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 26–29",
-      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
-      "summary": "BleepingComputer reported Dec. 29 that Red Hat took its Ansible Galaxy public registry offline while it investigates a security breach that Lava reported over the weekend. The Ansible Community forum notice, updated Dec. 28, said containment included taking the site offline, rotating credentials, and invalidating all Galaxy sessions. Lava said Dec. 29 that on Dec. 7 an attacker exploited a zero-day in Galaxy’s import worker to run code on production servers, and that the same importer ships in Red Hat Private Automation Hub and Galaxy NG. Lava said organizations that downloaded collections from Galaxy since Dec. 7 should verify their integrity, including collections pulled by automated pipelines and mirrors.",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 26–30",
+      "headline": "Red Hat’s Ansible Galaxy resumes downloads; uploads stay blocked",
+      "summary": "The Ansible Community forum post, updated Dec. 30, said galaxy.ansible.com is in limited functionality mode after an inspection of collections and roles found no evidence of data corruption or tampering. The post said downloads are enabled, uploads are disabled, and all Galaxy tokens and sessions were invalidated. SecurityWeek reported, with an update dated Dec. 31, that Red Hat told the publication the production database artifacts had been inspected with no evidence of tampering. Lava said Dec. 29 that Private Automation Hub and Galaxy NG rely on the same import component used in the Dec. 7 Galaxy attack.",
       "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
-        },
         {
           "name": "Ansible Community Forum",
           "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
         },
         {
           "name": "Lava",

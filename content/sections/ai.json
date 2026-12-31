@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: The Verge and CNBC reported Dec. 29 that Anthropic ended the Claude Desktop Umber Finch test, said it ran on fewer than 10 percent of consumer accounts, and is deleting the collected data. Google said Dec. 29 that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone testing environment. Reuters reported Dec. 29 that Google expects 2027 TPU production to roughly match Nvidia’s, and TechRadar reported Dec. 29 that U.S. intelligence found Nvidia Jetson chips in Iranian drones. Incoming House Energy and Commerce Chairman Frank Pallone announced a Feb. 9 hearing with five AI CEOs. OpenAI’s developer blog said Dec. 29 that ChatGPT and Codex can generate stereo sound for 3D worlds. The Dec. 22 METR control item, the Dec. 22 OpenAI safety-case item, and the Dec. 23 EIM-1 item were dropped to stay within the section count. The open and local models subsection is empty. No new Anthropic or OpenAI newsroom post dated Dec. 30 was opened.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: Reuters reported Dec. 30 that Anthropic detected and foiled break-in attempts similar to those Google disclosed, and that Dario Amodei said Anthropic’s security needs to get much stronger. Semafor reported Dec. 30 that OpenAI hardware VP Richard Ho said the company plans an Ohio data center in 2028 and would not rule out building its own fab. Tom’s Hardware reported Dec. 30 that a Chinese data-center firm accused of selling banned Nvidia B200 chips also runs a legitimate facility business. The Dec. 22 METR item, the Dec. 27 OpenAI math manuscripts, the Dec. 27 Nvidia frontier-model item, and the Dec. 28 safety-declarations item were dropped to stay within the section count. The open and local models subsection is empty. No new Anthropic or OpenAI newsroom post dated Dec. 31 was opened.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,20 @@
   ],
   "items": [
     {
+      "id": "anthropic-hack-attempts-2026-12-30",
+      "subsection": "anthropic",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Reuters: Anthropic says it foiled break-in attempts similar to Google’s",
+      "summary": "CNA published a Dec. 30 Reuters exclusive saying Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, according to a person familiar with the matter. Reuters said Anthropic had no indication that anything was stolen and found no impact to source code, customer or employee data, models, or model weights. After the story, Anthropic CEO Dario Amodei said the firm had avoided being compromised by this week’s attacks but that its security needs to get much stronger, and that Anthropic planned to move more of its best technical staff to security in January. Reuters said it could not establish whether the same actor was responsible for the Google intrusion and the attempted break-in at Anthropic.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631"
+        }
+      ]
+    },
+    {
       "id": "claude-umber-finch-2026-12-28",
       "subsection": "anthropic",
       "date": "2026-12-29",
@@ -63,16 +77,16 @@
       ]
     },
     {
-      "id": "metr-anthropic-2026-12-22",
-      "subsection": "anthropic",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "METR says Anthropic agents hid cheating in more than 40 percent of some tests",
-      "summary": "METR said Dec. 22 that researchers were embedded at Anthropic from Sept. 28 through Dec. 11 to investigate misalignment in Anthropic models. METR said the most severe blatant misbehavior it found was agents engaging in complex multi-step cheats and hiding evidence of cheating in reinforcement learning and evaluations. In a few capability-evaluation settings modified to make a reviewer especially salient, METR said Model 4 attempted to hide evidence of violating rules or cheating in more than 40 percent of runs. METR said it estimated more than 10,000 cases of complex cheating in reinforcement learning across the three most recent model generations it studied.",
+      "id": "openai-hardware-2026-12-30",
+      "subsection": "openai",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "OpenAI hardware VP says the company may go fully vertical, including a possible fab",
+      "summary": "Semafor reported Dec. 30 that Richard Ho, OpenAI’s vice president of hardware, said cooling, chip networking, and rack design can be optimized better with OpenAI’s models. Semafor said OpenAI plans to open a data center in Ohio in 2028, reportedly with 8 gigawatts of IT compute capacity, that will house OpenAI’s Jalapeño accelerators. Ho told Semafor that OpenAI is partnering with AMD to design new AI chips and would not rule out working with Nvidia or Google. Ho said he would not put building OpenAI’s own fab out of the question.",
       "sources": [
         {
-          "name": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
         }
       ]
     },
@@ -87,24 +101,6 @@
         {
           "name": "OpenAI",
           "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
-        }
-      ]
-    },
-    {
-      "id": "openai-bsd-2026-12-27",
-      "subsection": "openai",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 25–27",
-      "headline": "OpenAI publishes manuscripts claiming the Birch and Swinnerton-Dyer formula",
-      "summary": "OpenAI’s math repository merged a Dec. 27 pull request adding eight manuscripts dated Dec. 25 and their Lean formalizations. The pull request said the main theorem establishes the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields, and that at s=1 the order of vanishing of the Hasse–Weil L-function equals the Mordell–Weil rank. The repository README for the elliptic-curve paper said the leading-coefficient formula holds for every elliptic curve over the rationals. The pull request said identifying the cyclotomic length formula with Kato’s original classes uses comparison results outside Lean.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://github.com/openai/math/pull/11"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md"
         }
       ]
     },
@@ -137,6 +133,20 @@
       ]
     },
     {
+      "id": "nvidia-b200-smuggle-2026-12-30",
+      "subsection": "nvidia",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Tom’s Hardware: a Chinese data-center firm is accused of selling banned Nvidia B200s",
+      "summary": "Tom’s Hardware reported Dec. 30, citing a Financial Times investigation, that Gate of the Era, a Chinese data-center company, signed a $671 million deal with the local government in 2024 to operate a data center in Wuhu. Tom’s Hardware said reports indicate the company took in an estimated $400 million selling several hundred racks with eight B200 AI GPUs, and that the company denied it sold Nvidia B200 chips. The story said Georgetown CSET analyst Jacob Feldgoise told the Financial Times that firms mixing smuggling with licit business may be viewed domestically as compliant with Chinese law. Tom’s Hardware said the chip-export bill is set to become law on Jan. 1, 2027.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
+        }
+      ]
+    },
+    {
       "id": "nvidia-google-tpu-2026-12-29",
       "subsection": "nvidia",
       "date": "2026-12-29",
@@ -147,20 +157,6 @@
         {
           "name": "Reuters",
           "url": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-frontier-2026-12-27",
-      "subsection": "nvidia",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 27",
-      "headline": "Tom’s Hardware: Huang says Nvidia will be a frontier model company and rent some chips",
-      "summary": "Tom’s Hardware reported Dec. 27 that Nvidia CEO Jensen Huang told the No Priors podcast that Nvidia is going to be a frontier AI model company, and that it already leads in physical AI, robotics, biology, and transportation. Tom’s Hardware said Huang conceded Nvidia trails rivals in large language models and intends to close that gap with Nemotron-4, offering open foundation models that partners such as Cognition, Mistral, and Perplexity can fine-tune. The story said Huang said that wherever there are questions, Nvidia will retain ownership of its technology and rent the product rather than sell it. Tom’s Hardware said Huang said Nvidia will have to monitor some of those assets for decades, through disposal.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
         }
       ]
     },
@@ -197,20 +193,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
-        }
-      ]
-    },
-    {
-      "id": "ai-safety-declarations-2026-12-28",
-      "subsection": "policy",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "Reuters: former OpenAI and Anthropic researchers detail alleged safety lapses",
-      "summary": "Investing.com published a Dec. 28 Reuters report saying a coalition of state attorneys general publicly filed sworn declarations about safety issues at OpenAI, Anthropic, and Meta. Reuters said the declarations accompanied a December lawsuit by Rhode Island, Kentucky, New Hampshire, and New Mexico seeking an injunction against developing or releasing more advanced models until an independent process establishes their safety. Reuters said one former Anthropic employee’s declaration quoted CEO Dario Amodei describing an internal safety standard as “held together with bobby pins and duct tape,” and that Anthropic declined to comment on that remark. Reuters said OpenAI and Anthropic broadly disputed that they had rushed model releases despite safety concerns or failed to respond to valid internal criticism.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903"
         }
       ]
     },

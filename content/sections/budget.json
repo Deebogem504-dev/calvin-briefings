@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: Federal News Network reported Dec. 29 that Professional Services Council President Stephanie Kostro said the unfinished NDAA will freeze new program starts even as existing work continues under the continuing resolution through March 19. Federal News Network also reported Dec. 29 that lawmakers return Jan. 3 with both the defense appropriations bill and the NDAA unfinished, and that troops face a default 3.6 percent raise on Jan. 1 without the policy bill. The Dec. 21 Senate adjournment item was dropped to stay within the NDAA subsection count. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: Military Times reported Dec. 28 that the government’s authority to provide more than 30 types of military special and incentive pay is set to end Dec. 31 because Congress adjourned without passing the fiscal 2027 NDAA. The Dec. 22 PSC contractor item was dropped to stay within the NDAA subsection count. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No new NDAA vote dated Dec. 30–31 was opened.",
   "subsections": [
     {
       "id": "approps",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "special-pay-lapse-2026-12-28",
+      "subsection": "ndaa",
+      "date": "2026-12-28",
+      "dateLabel": "Dec 28",
+      "headline": "Military Times: more than 30 special pays are set to lapse Dec. 31 without the NDAA",
+      "summary": "Military Times reported Dec. 28 that the government’s authority to disperse more than 30 types of military special pay is set to end in the New Year because the 119th Congress adjourned without passing the fiscal 2027 NDAA. The story said the Pentagon requested $6.35 billion for military special and incentive pay in fiscal 2027, including $1.68 billion for the Army. Military Times said payments facing a Dec. 31 deadline include submarine duty pay, aviation incentive pay, hostile fire pay, imminent danger pay, and other hazardous-duty pays, according to DFAS. The story said the Pentagon had not specified which payments would be suspended or how many troops could be affected.",
+      "sources": [
+        {
+          "name": "Military Times",
+          "url": "https://www.militarytimes.com/pay-benefits/2026/12/28/troops-set-to-lose-military-special-pay-this-week/"
+        }
+      ]
+    },
     {
       "id": "ndaa-psc-2027-2026-12-29",
       "subsection": "ndaa",
@@ -67,20 +81,6 @@
         {
           "name": "Federal News Network",
           "url": "https://federalnewsnetwork.com/congress/2026/12/an-unfinished-ndaa-faces-a-political-reset-in-2027/"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-contractors-2026-12-22",
-      "subsection": "ndaa",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "PSC’s Carroll says a lapsed NDAA hits new contracts more than existing ones",
-      "summary": "Federal News Network reported Dec. 22 that Professional Services Council CEO Jim Carroll said the current NDAA will expire Jan. 3 and that he does not expect Congress to pass it in the next ten days. Carroll said existing contracts face little immediate impact because the NDAA is an authorization, not an appropriation, and that the higher risk is to pending new contract opportunities and acquisition reforms. Federal News Network said the government is funded through March. Carroll said contractors cannot count on reimbursement in a shutdown the way federal employees can.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/contracting/2026/12/contractors-are-heading-into-the-new-year-with-a-delayed-defense-bill-and-another-funding-deadline/"
         }
       ]
     }

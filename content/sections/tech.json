@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: Defense One reported Dec. 30 that the White House released a National Security Space Strategy calling for an AI-backed domain-awareness network from very low Earth orbit to cislunar space, with agencies given 90 days to produce implementation plans. The MIT magnetic-navigation sensor, Phison post-quantum SSD controllers, Navy 3D printing, Vampire K2, Baltic cable monitoring, joint laser, and China orbital-missile items remain. The compute subsection is empty. No new Army quantum award dated Dec. 29–30 was opened.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: NSA, CISA, NIST, ODNI, and ONCD issued a Dec. 30 follow-up naming the cryptographic algorithms that should move to post-quantum standards first. Nextgov reported Dec. 30 that the White House space strategy asserts a right to respond to attacks on U.S. space systems with armed force. DefenseScoop reported Dec. 30 that the China Military Power Report detailed PLA sixth-generation fighter, drone, and low-Earth-orbit satellite advances. Quantum Computing Report reported Dec. 30 that the Air Force 448th Supply Chain Management Wing is using a gate-based quantum application for inventory decisions. The Dec. 27 undersea-cable item and the Dec. 22 China orbital-missile item were dropped to stay within the space count. The MIT magnetic-navigation sensor and Phison post-quantum SSD items remain. The compute subsection is empty. No new Army quantum award dated Dec. 30–31 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,34 @@
     }
   ],
   "items": [
+    {
+      "id": "pqc-joint-2026-12-30",
+      "subsection": "quantum",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "U.S. agencies name the cryptography to migrate first after AI-lab discoveries",
+      "summary": "NSA, CISA, NIST, ODNI, and ONCD said Dec. 30 that mathematical discoveries by U.S. frontier SI labs pose a risk to some traditional public-key cryptography. The joint statement advised migrating DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 or P-521 to NIST post-quantum standards on an accelerated timeline. The agencies said DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately. The statement said national security systems owners should migrate to CNSA 2.0, or CNSA 1.0 until 2.0 implementations are possible.",
+      "sources": [
+        {
+          "name": "NSA",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "af-qaim-2026-12-30",
+      "subsection": "quantum",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Air Force supply wing uses a gate-based quantum app for inventory decisions",
+      "summary": "Quantum Computing Report reported Dec. 30 that the Air Force 448th Supply Chain Management Wing at Tinker Air Force Base is using a quantum computing solution called Q-AIM to improve inventory part allocations and guide buy-or-repair decisions. The story said Q-AIM takes inputs such as lead time and repair turnaround and recommends how many parts are needed, whether they should be sourced new or repaired, when they are needed, and where they should be stocked. Quantum Computing Report said that to its knowledge this is the first production quantum application running on a gate-based machine. The story said the application currently runs on IBM Heron or Nighthawk processors and that the Air Force began using Q-AIM in 2025.",
+      "sources": [
+        {
+          "name": "Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production/"
+        }
+      ]
+    },
     {
       "id": "magnav-army-2026-12-22",
       "subsection": "quantum",
@@ -90,11 +118,15 @@
       "date": "2026-12-30",
       "dateLabel": "Dec 29–30",
       "headline": "White House space strategy tasks the Pentagon with an AI-backed domain-awareness network",
-      "summary": "Defense One reported Dec. 30 that the White House released a National Security Space Strategy calling for an aggressive U.S. stake in space, including the moon and beyond. Defense One said the White House is giving relevant agencies 90 days to produce a plan to assure access to space, build domain awareness, and strengthen the space industry. The story said the strategy tasks the Defense Department with creating a global, autonomous, and AI-backed domain awareness network capable of tracking threats from very low Earth orbit to cislunar space, including any potential or actual placement of nuclear weapons in space. Defense One said the strategy did not mention Golden Dome by name, but called for defenses against missiles and space-based weapons, and that Congress’s failure to pass the NDAA leaves funding for those projects in limbo.",
+      "summary": "Defense One reported Dec. 30 that the White House released a National Security Space Strategy calling for an aggressive U.S. stake in space, including the moon and beyond. Defense One said the White House is giving relevant agencies 90 days to produce a plan to assure access to space, build domain awareness, and strengthen the space industry. Nextgov reported Dec. 30 that the strategy says the United States reserves the right to respond to purposeful interference with or attack on U.S. space systems, including with the use of armed force. Nextgov said the strategy calls for the Pentagon to establish an automated, super intelligence-enabled global C5ISRT network.",
       "sources": [
         {
           "name": "Defense One",
           "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/"
+        },
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/defense/2026/12/white-house-releases-aggressive-space-strategy-focused-protecting-us-interests/418026/"
         },
         {
           "name": "The White House",
@@ -103,16 +135,16 @@
       ]
     },
     {
-      "id": "undersea-cable-2026-12-27",
+      "id": "china-space-cmpr-2026-12-30",
       "subsection": "space",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 27",
-      "headline": "Tom’s Hardware: NATO allies monitored a tanker after a Baltic cable-sabotage tip",
-      "summary": "Tom’s Hardware reported Dec. 27 that a seafarer tipped off Finnish authorities that the crew of a Russian shadow vessel was planning to drag the ship’s anchor across undersea cables in the Gulf of Finland. The story said Finland and several NATO allies monitored the ship from the Gulf of Finland to the Atlantic Ocean without incident, citing Foreign Policy. Tom’s Hardware said it remains unclear whether the seafarer was a whistleblower or a provocateur testing Baltic reactions. The story said suspected sabotage of undersea cables has increased, and that European navies have started boarding ships suspected of sabotage.",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Pentagon China report details PLA fighter, drone, and satellite advances",
+      "summary": "DefenseScoop reported Dec. 30 that the Pentagon’s latest China Military Power Report said the PLA crossed milestones in next-generation aircraft, drones, and low-Earth-orbit constellations in 2025. DefenseScoop said the report described flight tests of multiple sixth-generation fighter prototypes, including at least one with three engines, and the first flight of China’s CH-7 stealth UAV. The story said China launched 93 space vehicles in 2025, a 37 percent increase, and that the Jilin-1 imaging constellation reached 140 vehicles by October 2025. DefenseScoop said the PLA also advanced kinetic and non-kinetic counterspace weapons, including directed energy and anti-satellite weapons.",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident"
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/"
         }
       ]
     },
@@ -127,20 +159,6 @@
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/news/582132/pentagon-taps-warfare-centers-directed-energy-team-lead-logistics-engineering-joint-laser-weapon-system"
-        }
-      ]
-    },
-    {
-      "id": "china-orbital-tech-2026-12-22",
-      "subsection": "space",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Reuters: China’s Shiyan-33 fired a missile from orbit in October",
-      "summary": "Defense News published a Dec. 22 Reuters analysis saying a secretive Chinese satellite, Shiyan-33, fired a missile from orbit in October. Reuters said the missile burned up in Earth’s atmosphere without striking any of the test missiles launched from the ground. The Pentagon told Reuters that in late October China tested a space-based missile defense system by launching a missile from an orbital platform. Reuters said China has not acknowledged the test.",
-      "sources": [
-        {
-          "name": "Defense News",
-          "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/"
         }
       ]
     }

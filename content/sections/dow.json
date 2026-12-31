@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: AFP reported Dec. 30 that Trump said Rubio held extremely good talks with Cuban officials after the Havana strike, and Politico reported Dec. 29 that House Democrats are targeting a Jan. 5 Cuba war-powers vote. The Office of Strategic Capital said Dec. 29 that it signed a $250 million conditional loan commitment with Forge Nano. Federal News Network reported Dec. 29 on unfinished defense funding, pay, and workforce plans heading into 2027. The Dec. 23 Fort Bliss item and the Dec. 23 Autowarcom item were dropped to stay within the subsection counts. No new Golden Dome award dated Dec. 29–30 was opened. No newly reported Department of War enterprise software agreement dated Dec. 29–30 was found. War.gov listed no Dec. 30 releases or contracts as of this morning.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: NBC News reported Dec. 30 that Trump formally notified Congress of the Cuba strikes, and that the Pentagon directed the military to refine contingency plans if Cuba retaliates. Axios reported Dec. 30 that Trump met his national security team at Mar-a-Lago to weigh fresh Iran strikes. DefenseScoop and CNBC reported Dec. 30–31 on the 2026 China Military Power Report. The Dec. 30 contracts list included a $548.5 million Raytheon award for 12 Next Generation Jammer Mid-Band Extended shipsets. Federal News Network reported Dec. 30 that the new myPay app has mixed reviews. The Dec. 22 Reed hearing item, the Dec. 25 AI-orals item, the Dec. 27 RAND Iran study, and the Dec. 24 deportation-flights item were dropped to stay within the subsection counts. No new Golden Dome award dated Dec. 30–31 was opened. No newly reported Department of War enterprise software agreement dated Dec. 30–31 was found. War.gov listed no Dec. 31 contracts as of this morning; contracts publish at 5 p.m. Eastern.",
   "subsections": [
     {
       "id": "secwar",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "mypay-app-2026-12-30",
+      "subsection": "secwar",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Federal News Network: Pentagon’s new myPay app draws mixed reviews",
+      "summary": "Federal News Network reported Dec. 30 that the Defense Department’s new myPay mobile app has earned mixed reviews in its first two weeks. The story said the free app averaged 2.8 of five stars across 205 Apple App Store ratings and three of five stars across 73 Google Play ratings as of Wednesday afternoon. Federal News Network said DFAS partnered with the Office of Personnel Management to design the app in-house, and that the initial release lets users view, share, download, or print pay stubs and tax statements. The story said users complained about delayed one-time codes, blank login screens, and having to download a PDF to see a full leave and earnings statement.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagons-new-mypay-app-gets-mixed-reviews/"
+        }
+      ]
+    },
     {
       "id": "pentagon-workforce-2027-2026-12-29",
       "subsection": "secwar",
@@ -65,16 +79,16 @@
       ]
     },
     {
-      "id": "reed-hegseth-2026-12-22",
-      "subsection": "secwar",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Incoming SASC chair Reed wants Hegseth to testify on the Iran war in January",
-      "summary": "Politico reported Dec. 22 that incoming Senate Armed Services Chair Jack Reed is demanding Defense Secretary Pete Hegseth testify on the Iran war in January. Reed said Congress has not held a single public hearing on the war’s rationale, costs, conduct, or end state after 10 months. Politico said Hegseth will open the public sessions, and that Pentagon policy chief Elbridge Colby and CENTCOM commander Adm. Brad Cooper will appear later in the month. Politico said the committee also plans a January hearing on Pentagon business practices with Undersecretary Stephen Feinberg, Office of Strategic Capital Director David Lorch, and Economic Defense Unit Director George Kollitides.",
+      "id": "growler-jammer-2026-12-30",
+      "subsection": "acquisition",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Navy awards Raytheon $548.5 million for 12 Growler jammer shipsets",
+      "summary": "The Department of War said Dec. 30 that Raytheon Co. of El Segundo, California, was awarded a $548,484,719 firm-fixed-price, incentive contract for manufacture, integration, testing, and delivery of 12 Next Generation Jammer Mid-Band Extended shipsets under full-rate production Lot Six. The department said 10 shipsets are for the Navy and two are for the Royal Australian Air Force. The department said the equipment is intended to augment the legacy AN/ALQ-99 Tactical Jamming System and improve the EA-18G Growler’s airborne electronic attack capability. Work is expected to be completed in July 2031, and Naval Air Systems Command, Patuxent River, Maryland, is the contracting activity.",
       "sources": [
         {
-          "name": "Politico",
-          "url": "https://www.politico.com/live-updates/2026/12/22/congress/sasc-oversight-hegseth-senate-hearing-01223913"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
         }
       ]
     },
@@ -125,20 +139,6 @@
       ]
     },
     {
-      "id": "ai-orals-2026-12-25",
-      "subsection": "acquisition",
-      "date": "2026-12-25",
-      "dateLabel": "Dec 25",
-      "headline": "Agencies turn to oral presentations as contractors use AI to write proposals",
-      "summary": "Federal News Network reported Dec. 25 that as government contractors increasingly use artificial intelligence to write proposal responses, industry experts say the government is turning to oral presentations to evaluate contractors. Professional Services Council volunteer Andrea McCarthy said orals force companies to show the program manager and technical lead who would be billable on the contract. Federal News Network said PSC volunteers found agencies tend to use AI in market research rather than proposal evaluations, and that there are no specific federal acquisition rules governing how agencies can use AI in procurement. The story said industry calls for such rules followed a lawsuit alleging that the Army misused AI in bid evaluation.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations/"
-        }
-      ]
-    },
-    {
       "id": "china-orbital-2026-12-22",
       "subsection": "goldendome",
       "date": "2026-12-22",
@@ -157,16 +157,16 @@
       "subsection": "ops",
       "date": "2026-12-30",
       "dateLabel": "Dec 28–30",
-      "headline": "Trump cites Cuba talks as House Democrats target a Jan. 5 war-powers vote",
-      "summary": "Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on a weapons facility at the port of Havana that the Pentagon described as part of Cuba’s unmanned weapons program. AFP reported Dec. 30 that Trump said Secretary of State Marco Rubio had held “extremely good talks” with unnamed figures in Havana and had been speaking to them daily, and that the FAA reopened most airspace over Cuba, including Havana, to American airlines. Politico reported Dec. 29 that Rep. Gregory Meeks said the House is targeting a Jan. 5 vote on a Cuba war powers resolution that would be a joint resolution with the Senate. AFP said Cuban officials reported one person injured, and that UN Secretary-General Antonio Guterres urged all concerned to step back from further military action.",
+      "headline": "Trump notifies Congress of the Cuba strikes as the Pentagon orders contingency plans",
+      "summary": "NBC News reported Dec. 30 that President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification dated Tuesday. NBC said the letter confirmed that no U.S. ground forces participated in the Monday strikes, that the La Habana Naval Shipyard was targeted because of threats from Cuba’s unmanned weapons systems, and that U.S. troops remain postured to defend Naval Station Guantanamo Bay and the U.S. Embassy. A U.S. official told NBC that the Defense Department directed the military to refine short-term contingency plans if Cuba retaliates against Guantanamo Bay or U.S. assets and long-term plans for a regime collapse. Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on the Havana facility.",
       "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+        },
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
-        },
-        {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes"
         },
         {
           "name": "Politico",
@@ -179,30 +179,38 @@
       ]
     },
     {
-      "id": "iran-rand-2026-12-27",
+      "id": "iran-meeting-2026-12-30",
       "subsection": "ops",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 27",
-      "headline": "The Hill: secret Air Force study says the Iran war exposed gaps against China",
-      "summary": "The Hill reported Dec. 27 that a secret Air Force study found the Iran war exposed American military vulnerabilities against China, citing a New York Times report released Sunday. The Hill said the Times reported that the study, created by RAND Corporation analysts, found faults in planning, targeting, and communications at the beginning of the war, and that commanders misjudged the number of munitions needed. The Hill said the study found the first weeks of bombing caused an apparent offensive weapons deficit that would take an estimated five to 10 years to resupply to the amount needed for a war against China. Pentagon chief spokesperson Sean Parnell told The Hill that U.S. forces in the Middle East have achieved historic success in fulfilling the president’s military objectives.",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Trump meets his national security team to weigh fresh strikes on Iran",
+      "summary": "Axios reported Dec. 30 that President Trump met with his national security team Wednesday evening to discuss his next move in Iran, citing two U.S. officials. Axios said Vice President JD Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Treasury Secretary Scott Bessent, Joint Chiefs Chairman Gen. Dan Caine, and CIA Director John Ratcliffe attended the meeting at Mar-a-Lago. A U.S. official told Axios that Trump is weighing whether to launch new strikes to try to get the Iranians back to the negotiating table and has not made a decision yet. Axios said the officials also discussed the naval blockade, the Strait of Hormuz, and escalating Iranian attacks on tankers.",
       "sources": [
         {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
         }
       ]
     },
     {
-      "id": "deportation-flights-2026-12-24",
+      "id": "china-cmpr-2026-12-30",
       "subsection": "ops",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Pentagon agrees to aircraft and Guard support for deportation flights",
-      "summary": "Stars and Stripes reported Dec. 24 that the Defense Department agreed to provide military aircraft and National Guard troops in support of the administration’s deportation campaign, citing documents obtained by the Associated Press. The story said the Pentagon will authorize nine flights a week, that the department would incur the costs of up to six domestic flights a week, and that DHS would reimburse international flights. Stars and Stripes said Military Times reported the department approved 800 flight hours for 2027. The story said that in September the Pentagon approved up to 5,000 National Guard troops for administrative support at ICE facilities.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 29–31",
+      "headline": "Pentagon China report says Beijing rehearsed keeping U.S. forces out of a Taiwan fight",
+      "summary": "CNBC reported Dec. 31 that the 2026 China Military Power Report says China’s military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan. CNBC said the report, which primarily covers 2025, states that by the PLA’s centenary in August 2027 Beijing aims to be able to win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost. DefenseScoop reported Dec. 30 that the study said China launched 93 space vehicles in 2025, a 37 percent increase, and that China spent between $324 billion and $402 billion on defense in 2025. Breaking Defense reported Dec. 30 that the report said China probably will overtake Russia in arms-export share.",
       "sources": [
         {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/us/2026-12-24/pentagon-military-aircraft-deportation-flights-23854013.html"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/"
         }
       ]
     }

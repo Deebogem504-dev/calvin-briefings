@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: Breaking Defense reported Dec. 29 that the Army plans to scale Next Generation Command and Control to I Corps in 2027. The Army said Dec. 29 that it accepted the first General Dynamics Land Systems M1E3 Abrams prototype. Stars and Stripes reported Dec. 29 that a Hohenfels assessment warned restructured brigades risk entering battle blind and fragile. Korea JoongAng Daily reported Dec. 30 that Army Stryker brigades have fallen from nine to six. The Dec. 29 war.gov list included a $69.8 million Lockheed Martin Apache sensor modification. DefenseScoop reported Dec. 29 on the M-SHORAD Increment 4 solicitation. The Dec. 17–21 LaNeve item, the Dec. 27 ARTEMIS II flight, the Dec. 23 ATEC recompete, the Dec. 23 data-forum item, and the Dec. 24 Army cyber-strategy item were dropped to stay within the section count. No new NETCOM release dated Dec. 29–30 was opened. No new Red Hat Army award dated Dec. 29–30 was found. No newly reported Army enterprise software license dated Dec. 29–30 was found. The week-ahead subsection is empty.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: Stars and Stripes reported Dec. 31 on Kinetic Reach, a live-demo exercise in Germany that put commercial drones, autonomous vehicles, and power systems in junior soldiers’ hands. The Department of War listed a $150 million BAE Systems IDIQ for Radford Army Ammunition Plant on the Dec. 30 contracts page. Alaska’s News Source reported Dec. 30 that Fort Wainwright became the first Army installation with free Wi-Fi in all permanent-party barracks. The Dec. 28 ATHENA-R flight, the Dec. 28 Army Geospatial Center mapping draft, and the Dec. 23 CX2 counter-drone award were dropped to stay within the section count. No new NETCOM release dated Dec. 30–31 was opened. No new Red Hat Army award dated Dec. 30–31 was found. No newly reported Army enterprise software license dated Dec. 30–31 was found. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -61,16 +61,34 @@
       ]
     },
     {
+      "id": "kinetic-reach-2026-12-31",
+      "subsection": "modernization",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Army uses Kinetic Reach to speed commercial tech into soldiers’ hands",
+      "summary": "Stars and Stripes reported Dec. 31 that junior soldiers from the 21st Theater Sustainment Command tested commercial drones, an autonomous vehicle, and remote supply delivery during the Kinetic Reach live-demonstration exercise at Baumholder, Germany. The story said the 21st TSC hosted the exercise with the Global Tactical Edge Acquisition Directorate, which strives to put combat-ready tech into soldiers’ hands within 180 days of identifying a need. Stars and Stripes said Kinetic Reach focused on alternative-energy power, keeping uncrewed systems operating, and autonomously recovering disabled vehicles, and that the competition drew 86 submissions. The story said five vendors received $150,000 apiece for further soldier testing.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-31/army-kinetic-reach-faster-tech-acquistion-23777275.html"
+        }
+      ]
+    },
+    {
       "id": "m1e3-prototype-2026-12-29",
       "subsection": "modernization",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 29",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 29–30",
       "headline": "Army accepts the first General Dynamics M1E3 Abrams prototype",
-      "summary": "The Army said Dec. 29 that it accepted the first General Dynamics Land Systems-delivered M1E3 Abrams prototype, delivered roughly one year ahead of the full prototype vehicles. Brig. Gen. Troy Denomy, Portfolio Acquisition Executive Maneuver Ground, said accepting the prototype early allows the Army to test and integrate critical technologies in real time ahead of formal testing in 2027. The Army said the M1E3 is built to adapt to drones and long-range precision weapons, and that the program separates an enduring base vehicle from plug-and-play modular mission capabilities. The War Zone reported Dec. 29 that the turret design has changed from the first early prototype, and that formal testing is planned to begin in early 2027 with initial evaluations focused on vehicle mobility.",
+      "summary": "The Army said Dec. 29 that it accepted the first General Dynamics Land Systems-delivered M1E3 Abrams prototype, delivered roughly one year ahead of the full prototype vehicles. Brig. Gen. Troy Denomy, Portfolio Acquisition Executive Maneuver Ground, said accepting the prototype early allows the Army to test and integrate critical technologies in real time ahead of formal testing in 2027. Stars and Stripes reported Dec. 30 that the service wants to reduce the Abrams from nearly 74 tons to 60 tons, replace its gas turbine with a hybrid diesel-electric powertrain, and cut the crew from four soldiers to three. The War Zone reported Dec. 29 that the turret design has changed from the first early prototype, and that formal testing is planned to begin in early 2027.",
       "sources": [
         {
           "name": "Army.mil",
           "url": "https://www.army.mil/article/297676/u_s_army_accepts_first_gdls_delivered_abrams_m1e3_prototype"
+        },
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-30/new-abrams-tank-prototype-23902658.html"
         },
         {
           "name": "The War Zone",
@@ -115,16 +133,16 @@
       ]
     },
     {
-      "id": "athena-korea-2026-12-28",
-      "subsection": "modernization",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "Army ATHENA-R spy plane flies coast to coast across South Korea",
-      "summary": "Defence Blog reported Dec. 28 that a U.S. Army ATHENA-R spy plane, registered N291SR, flew across South Korea from one coast to the other on Monday, following a route south of the border with North Korea, according to flight-tracking data. The story said the aircraft headed northeast to the eastern coast, turned over the sea, crossed again near Seoul, and that the two turning points were roughly 480 kilometers apart. Defence Blog said ATHENA-R is a Bombardier Global 6500 modified by L3Harris to collect radar and communications intelligence, and that the jets are owned by contractors and fly missions for the Army. The story said N291SR arrived at Camp Humphreys in February 2025 for an operational assessment, and that a second ATHENA-R later joined it in South Korea.",
+      "id": "radford-bae-2026-12-30",
+      "subsection": "contracts",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 22–30",
+      "headline": "Army awards BAE Systems a $150 million Radford ammunition-plant IDIQ",
+      "summary": "The Department of War said Dec. 30 that BAE Systems Ordnance Systems Inc. of Radford, Virginia, was awarded a $150,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for services and modernization projects to support the operations and maintenance of the Radford Army Ammunition Plant. The department said one bid was solicited with one received, and that the award was made Dec. 22. Work locations and funding will be determined with each order, with an estimated completion date of Dec. 31, 2027. Army Contracting Command, Rock Island, Illinois, is the contracting activity.",
       "sources": [
         {
-          "name": "Defence Blog",
-          "url": "https://defence-blog.com/u-s-spy-plane-flies-along-the-north-korean-border/"
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
         }
       ]
     },
@@ -143,20 +161,6 @@
       ]
     },
     {
-      "id": "agc-3d-mapping-2026-12-28",
-      "subsection": "contracts",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "Army Geospatial Center issues a draft $1.6 billion 3D mapping solicitation",
-      "summary": "GovConWire reported Dec. 28 that the Army Geospatial Center issued a draft solicitation for a potential 10-year, $1.6 billion indefinite-delivery/indefinite-quantity contract for high-altitude 3D mapping services. GovConWire said the planned Three-Dimensional High Speed-High Altitude Mapping Operations and Technology Integration vehicle would be a single-award task-order contract, and that the center is not yet accepting proposals. The story said questions are due Jan. 22, that the draft lists Sept. 30, 2027, as an estimated award date, and that companies would need Cybersecurity Maturity Model Certification Level 2 self-assessment. GovConWire said the draft calls for one turboprop system each in Australia and South Korea and a jet system at Camp Lemonnier in Djibouti.",
-      "sources": [
-        {
-          "name": "GovConWire",
-          "url": "https://www.govconwire.com/articles/army-geospatial-center-3d-mapping-idiq-draft-solicitation"
-        }
-      ]
-    },
-    {
       "id": "apg-fabrication-2026-12-28",
       "subsection": "contracts",
       "date": "2026-12-28",
@@ -171,16 +175,16 @@
       ]
     },
     {
-      "id": "cx2-cuas-2026-12-23",
-      "subsection": "contracts",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Army awards CX2 a $100 million IDIQ for commercial counter-drone systems",
-      "summary": "The Department of War said Dec. 23 that CX2 Inc. of El Segundo, California, was awarded a $100,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract to procure commercial counter unmanned aircraft systems and counter small-unmanned aircraft systems capabilities. The department said bids were solicited via the internet and 76 were received. Work locations and funding will be determined with each order, with an estimated completion date of Dec. 22, 2029. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity.",
+      "id": "wainwright-wifi-2026-12-30",
+      "subsection": "network",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 18–30",
+      "headline": "Fort Wainwright becomes the first Army post with free Wi-Fi in all permanent barracks",
+      "summary": "Alaska’s News Source reported Dec. 30 that soldiers in permanent-party barracks at Fort Wainwright now have free Wi-Fi where they live, which the Army said is a first for one of its installations. The story said U.S. Army Garrison Alaska completed installation of BaseNet, a fully managed wireless internet service, on Dec. 18, and that Col. John W. Campbell said 32 permanent-party barracks are fully capable with Wi-Fi. The story said each eligible soldier gets an individual account for up to 10 personal devices. Alaska’s News Source said the University of Alaska Fairbanks managed deployment through an Intergovernmental Support Agreement and contracted Boldyn Networks to install and maintain the service.",
       "sources": [
         {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+          "name": "Alaska's News Source",
+          "url": "https://www.alaskasnewssource.com/2026/12/31/fort-wainwright-soldiers-get-free-wi-fi-barracks/"
         }
       ]
     },

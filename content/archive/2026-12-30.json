@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "title": "December 30, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 29",
+      "headline": "Army plans to scale Next Generation Command and Control to I Corps in 2027",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 29–30",
+      "headline": "Trump cites Cuba talks as House Democrats target a Jan. 5 war-powers vote",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        },
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
+        }
+      ]
+    },
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 29",
+      "headline": "CISA adds four exploited GLPI, CAREL, and Nu Html Checker flaws, due Jan. 1",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "label": "PARTNERS",
+      "dateLabel": "Dec 26–29",
+      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "name": "Ansible Community Forum",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "name": "Lava",
+          "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 29",
+      "headline": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code from a test environment",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 22–29",
+      "headline": "PJM capacity auction falls 16,313 MW short as data-center demand rises",
+      "sources": [
+        {
+          "name": "PJM Interconnection",
+          "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
+        },
+        {
+          "name": "New Jersey Board of Public Utilities",
+          "url": "https://nj.gov/bpu/newsroom/2026/approved/20261229.html"
+        }
+      ]
+    }
+  ]
+}

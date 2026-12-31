@@ -1,52 +1,52 @@
 {
   "signals": [
     {
-      "section": "army",
-      "label": "ARMY",
-      "dateLabel": "Dec 29",
-      "headline": "Army plans to scale Next Generation Command and Control to I Corps in 2027",
-      "item": "ngc2-2027-2026-12-29",
-      "href": "army.html#network"
+      "section": "cyber",
+      "label": "CYBER",
+      "dateLabel": "Dec 30",
+      "headline": "CISA adds eight exploited Trellix, PaperCut, and VMware vCenter flaws",
+      "item": "kev-trellix-papercut-vcenter-2026-12-30",
+      "href": "cyber.html#kev"
     },
     {
       "section": "dow",
       "label": "DOW",
-      "dateLabel": "Dec 29–30",
-      "headline": "Trump cites Cuba talks as House Democrats target a Jan. 5 war-powers vote",
+      "dateLabel": "Dec 28–30",
+      "headline": "Trump notifies Congress of the Cuba strikes as the Pentagon orders contingency plans",
       "item": "cuba-strike-2026-12-28",
       "href": "dow.html#ops"
     },
     {
-      "section": "cyber",
-      "label": "CYBER",
-      "dateLabel": "Dec 29",
-      "headline": "CISA adds four exploited GLPI, CAREL, and Nu Html Checker flaws, due Jan. 1",
-      "item": "kev-glpi-carel-nu-2026-12-29",
-      "href": "cyber.html#kev"
-    },
-    {
-      "section": "partners",
-      "label": "PARTNERS",
-      "dateLabel": "Dec 26–29",
-      "headline": "Red Hat takes Ansible Galaxy offline after a registry breach",
-      "item": "redhat-ansible-galaxy-2026-12-29",
-      "href": "partners.html#other"
+      "section": "datacenter",
+      "label": "DC/NET",
+      "dateLabel": "Dec 30",
+      "headline": "Army aims to break ground on its first base data center in 2027",
+      "item": "army-dc-groundbreak-2026-12-30",
+      "href": "datacenter.html#capacity"
     },
     {
       "section": "ai",
       "label": "AI",
-      "dateLabel": "Dec 29",
-      "headline": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code from a test environment",
-      "item": "gemini-exfil-2026-12-29",
-      "href": "ai.html#google"
+      "dateLabel": "Dec 30",
+      "headline": "Reuters: Anthropic says it foiled break-in attempts similar to Google’s",
+      "item": "anthropic-hack-attempts-2026-12-30",
+      "href": "ai.html#anthropic"
     },
     {
-      "section": "datacenter",
-      "label": "DC/NET",
-      "dateLabel": "Dec 22–29",
-      "headline": "PJM capacity auction falls 16,313 MW short as data-center demand rises",
-      "item": "pjm-shortfall-2026-12-29",
-      "href": "datacenter.html#power"
+      "section": "army",
+      "label": "ARMY",
+      "dateLabel": "Dec 31",
+      "headline": "Army uses Kinetic Reach to speed commercial tech into soldiers’ hands",
+      "item": "kinetic-reach-2026-12-31",
+      "href": "army.html#modernization"
+    },
+    {
+      "section": "budget",
+      "label": "BUDGET",
+      "dateLabel": "Dec 28",
+      "headline": "More than 30 military special pays are set to lapse Dec. 31 without the NDAA",
+      "item": "special-pay-lapse-2026-12-28",
+      "href": "budget.html#ndaa"
     }
   ]
 }

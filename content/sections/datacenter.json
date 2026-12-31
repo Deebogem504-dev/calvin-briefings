@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-30",
-  "covers": "Dec 22–30, 2026",
-  "readFirst": "Covers Dec. 22–30. New: New Jersey’s Board of Public Utilities said Dec. 29 that PJM’s latest capacity auction fell 16,313 megawatts short of its reliability target, with data-center demand a primary driver. The IEEE Communications Society blog reported Dec. 29 that 800G and 1.6T optical transceiver spot prices rose amid 3nm and 5nm DSP shortages. Tom’s Hardware reported Dec. 29 that Anthropic, OpenAI, Meta, Google, Microsoft, and Amazon are hiring high-paid data-center community managers amid local opposition. The Dec. 22 Amazon SMR item and the Dec. 21 Baldwin Fort McCoy item were dropped to stay within the subsection counts. The Fort McCoy moratorium, Fort Hood, Virginia GS-5, Munters, Hyperion, memory-supply, and NetApp items remain. No new Army data-center award dated Dec. 29–30 was opened.",
+  "compiled": "2026-12-31",
+  "covers": "Dec 22–31, 2026",
+  "readFirst": "Covers Dec. 22–31. New: Military Times reported Dec. 30 that Army installations official Jeff Waksman said the Army is optimistic it can break ground on the first installation data center in 2027. The Register reported Dec. 30 that Lambda is running Nvidia Quantum-X co-packaged optical switches and saw latency fall as clusters grew. Tom’s Hardware reported Dec. 30 that Sterling, Virginia, residents sued Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines. The Dec. 21 AWS EFAv5 item, the Dec. 24 Hyperion power-line item, and the Dec. 21 NetApp EF80L item were dropped to stay within the subsection counts. The Fort McCoy moratorium, Fort Hood, PJM, Virginia GS-5, Munters, community-manager, optics, and memory-supply items remain. No new Army data-center award dated Dec. 30–31 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "id": "lambda-cpo-2026-12-30",
+      "subsection": "networking",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Lambda says Nvidia co-packaged optical switches cut power, complexity, and latency",
+      "summary": "The Register reported Dec. 30 that Lambda began fielding Nvidia Quantum-X co-packaged optical switches in its datacenters earlier this year. Lambda product engineering head Dave Ward told The Register that dropping pluggables simplified deployment and that early testing showed a 3.8 percent latency reduction at small scale, growing to 10.1 percent with larger clusters. The Register said Nvidia claims CPO is up to 3.5 times more power efficient than a similarly specced pluggable switch, and that a single 800 Gbps pluggable can consume as much as 30 watts. Ward said Lambda can run CPO and non-CPO switches in parallel with the same metrics and tooling.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"
+        }
+      ]
+    },
+    {
       "id": "optics-dsp-2026-12-29",
       "subsection": "networking",
       "date": "2026-12-29",
@@ -43,16 +57,16 @@
       ]
     },
     {
-      "id": "aws-efav5-2026-12-21",
-      "subsection": "networking",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "AWS details EFAv5, with 1.6 Tbps of scale-out bandwidth per GPU",
-      "summary": "AWS said Dec. 21 that EFAv5, the fifth generation of its Elastic Fabric Adapter, is available on EC2 P7n UltraServers with NVIDIA Vera Rubin NVL72, and on Trn3SR, Trn4, and C9gn instances. AWS said EFAv5 provides up to a 10x message-rate improvement and a 4x throughput improvement compared with EFAv4. AWS said the Vera Rubin card uses two systems-on-chip and delivers 1.6 Tbps of EFA bandwidth per GPU and 115.2 Tbps per P7n UltraServer. AWS said native EFA support is available in vLLM, SGLang, and TensorRT-LLM.",
+      "id": "army-dc-groundbreak-2026-12-30",
+      "subsection": "capacity",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Army aims to break ground on its first base data center in 2027",
+      "summary": "Military Times reported Dec. 30 that Jeff Waksman, principal deputy assistant secretary of the Army for Installations, Energy, and Environment, said the Army is optimistic it can do some sort of groundbreaking on the first installation data center in 2027. Military Times said the Army in November offered nine bases for long-term Enhanced Use Lease arrangements for data-center and power-generation projects, and that the proposal deadline was extended to Feb. 2. The story listed Fort Bragg, Blue Grass Army Depot, Pine Bluff Arsenal, Fort Rucker, Fort Hood, Fort McCoy, Sierra Army Depot, Tooele Army Depot, and Joint Base Lewis-McChord. Waksman said the Army cannot use military construction alone to meet its growing compute demand and that private developers on Army land could deliver data centers at no cost to the Army.",
       "sources": [
         {
-          "name": "AWS",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+          "name": "Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/"
         }
       ]
     },
@@ -95,6 +109,20 @@
         {
           "name": "Killeen Daily Herald",
           "url": "https://kdhnews.com/business/army-advances-potential-power-plant-data-center-development-on-203-acres-at-fort-hood/article_fa9ae0e2-ab7b-40d7-bd86-d384ba8d48c8.html"
+        }
+      ]
+    },
+    {
+      "id": "vantage-rico-2026-12-30",
+      "subsection": "power",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Sterling residents sue Vantage over noisy data-center gas turbines",
+      "summary": "Tom’s Hardware reported Dec. 30 that a 59-page complaint filed in a Virginia federal court alleges Vantage’s VA2 data-center campus in Sterling, Loudoun County, has generated so much noise that some residents block windows with mattresses or install Plexiglass. The story said plaintiffs claim Vantage told the county the site would run on grid power while later applying to the Virginia Department of Environmental Quality for eight gas-powered turbines and more than 40 diesel generators. Tom’s Hardware said the complaint invokes the federal RICO statute over an alleged pattern of deception in the permit process. A Vantage spokesperson told WUSA9 that the company complies with applicable regulations and will decommission the onsite power plant when technically feasible.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception"
         }
       ]
     },
@@ -145,20 +173,6 @@
       ]
     },
     {
-      "id": "hyperion-powerline-2026-12-24",
-      "subsection": "power",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Entergy sues 14 landowners to force a power line for Meta’s Hyperion campus",
-      "summary": "Tom’s Hardware reported Dec. 24 that Entergy sued 14 landowners in Lincoln Parish, Louisiana, to force construction of a high-voltage transmission line. The story said Entergy first offered Randy and Becky Hoot less than $2,000 for a line across their farmland, then sued them and 13 other landowners after they refused. Tom’s Hardware said the area is about 50 miles west of Meta’s $50 billion Hyperion data center, citing the AP, and that Entergy argued the line is essential for the campus and would also benefit all Louisiana customers. Landowners argued that a 2006 state constitutional amendment says economic development and incidental public benefit do not meet the public-purpose test.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
-        }
-      ]
-    },
-    {
       "id": "memory-lta-2026-12-24",
       "subsection": "storage",
       "date": "2026-12-24",
@@ -169,20 +183,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
-        }
-      ]
-    },
-    {
-      "id": "netapp-ef80l-2026-12-21",
-      "subsection": "storage",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21",
-      "headline": "StorageReview: NetApp’s EF80L runs Lustre on the array controllers",
-      "summary": "StorageReview reported Dec. 21 that NetApp added the EF80L, a 2U all-flash array that runs the Lustre parallel file system on its storage controllers. StorageReview said management, metadata, and object services that normally need separate servers run inside the two controllers, with 24 NVMe bays and eight 200Gb client ports. StorageReview said the system requires SANtricity OS 12.15 and is sold for new deployments only. StorageReview said NetApp introduced the system through the software release and product documentation, without a launch announcement, and has not published benchmark results.",
-      "sources": [
-        {
-          "name": "StorageReview",
-          "url": "https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15"
         }
       ]
     }
