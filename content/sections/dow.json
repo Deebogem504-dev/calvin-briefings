@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Department of War Daily Briefing",
   "description": "Secretary-level initiatives, acquisition, Golden Dome, operations and policy across the Department of War.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: NBC News reported Dec. 30 that Trump formally notified Congress of the Cuba strikes, and that the Pentagon directed the military to refine contingency plans if Cuba retaliates. Axios reported Dec. 30 that Trump met his national security team at Mar-a-Lago to weigh fresh Iran strikes. DefenseScoop and CNBC reported Dec. 30–31 on the 2026 China Military Power Report. The Dec. 30 contracts list included a $548.5 million Raytheon award for 12 Next Generation Jammer Mid-Band Extended shipsets. Federal News Network reported Dec. 30 that the new myPay app has mixed reviews. The Dec. 22 Reed hearing item, the Dec. 25 AI-orals item, the Dec. 27 RAND Iran study, and the Dec. 24 deportation-flights item were dropped to stay within the subsection counts. No new Golden Dome award dated Dec. 30–31 was opened. No newly reported Department of War enterprise software agreement dated Dec. 30–31 was found. War.gov listed no Dec. 31 contracts as of this morning; contracts publish at 5 p.m. Eastern.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: The Hill reported Dec. 31 that the Pentagon directed SOUTHCOM to refine short-term contingency plans if Cuba retaliates against Guantanamo Bay. CENTCOM said Dec. 31 that it seized nearly $475 million in Iranian-linked digital currency in 2026. Federal News Network reported Dec. 31 that acquisition workforce shortages are hindering the FAR overhaul. The Dec. 31 contracts list included an $18.1 million L3Harris modification for commercial space internet experimentation and an $88.4 million SAIC Air Force plans-and-policy award; it listed no Army award. Breaking Defense reported Dec. 31 that Senate appropriators cut the Space Force fiscal 2027 baseline request from $59.1 billion to $54.8 billion. The Dec. 22 Golden Dome item, the Dec. 24 cyber-strategy item, and the Dec. 30 myPay item were dropped to stay within the subsection counts. No new Golden Dome award dated Dec. 31–Jan. 1 was opened. No newly reported Department of War enterprise software agreement dated Dec. 31–Jan. 1 was found. War.gov listed no Jan. 1 contracts as of this morning; contracts publish at 5 p.m. Eastern.",
   "subsections": [
     {
       "id": "secwar",
@@ -29,16 +29,58 @@
   ],
   "items": [
     {
-      "id": "mypay-app-2026-12-30",
+      "id": "acq-workforce-2026-12-31",
       "subsection": "secwar",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 30",
-      "headline": "Federal News Network: Pentagon’s new myPay app draws mixed reviews",
-      "summary": "Federal News Network reported Dec. 30 that the Defense Department’s new myPay mobile app has earned mixed reviews in its first two weeks. The story said the free app averaged 2.8 of five stars across 205 Apple App Store ratings and three of five stars across 73 Google Play ratings as of Wednesday afternoon. Federal News Network said DFAS partnered with the Office of Personnel Management to design the app in-house, and that the initial release lets users view, share, download, or print pay stubs and tax statements. The story said users complained about delayed one-time codes, blank login screens, and having to download a PDF to see a full leave and earnings statement.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Federal News Network: acquisition staff shortages hinder the FAR overhaul",
+      "summary": "Federal News Network reported Dec. 31 that the Trump administration’s push to modernize federal acquisition is colliding with severe personnel shortages. The story said the Professional Services Council’s latest federal market forecast found workforce strain is the foundational driver of what is happening in acquisition offices. Mark Youman, a volunteer for the forecast, said contracting officers’ capacity has declined by as much as 30 percent or more in some agencies. Federal News Network said the Revolutionary FAR Overhaul is moving through formal rulemaking while agencies already adopt some changes through class deviations.",
       "sources": [
         {
           "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagons-new-mypay-app-gets-mixed-reviews/"
+          "url": "https://federalnewsnetwork.com/workforce/2026/12/workforce-shortages-hinder-trump-administration-acquisition-reform-efforts/"
+        }
+      ]
+    },
+    {
+      "id": "l3harris-space-internet-2026-12-31",
+      "subsection": "acquisition",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Air Force adds $18.1 million to L3Harris commercial space-internet experimentation",
+      "summary": "The Department of War said Dec. 31 that L3 Technologies Inc. Communication Systems-West, a subsidiary of L3Harris Technologies Inc., of Salt Lake City, Utah, was awarded an $18,093,410 modification to contract FA8650-23-C-9311 for the Defense Experimentation Using Commercial Space Internet program. The department said the modification brings the total cumulative face value of the contract to $231,137,145 from $213,043,735. Work will be performed in Salt Lake City, with an expected completion date of Feb. 29, 2028. The Air Force Research Laboratory at Wright-Patterson Air Force Base, Ohio, is the contracting activity. The same contracts page listed no Army award.",
+      "sources": [
+        {
+          "name": "Department of War",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/"
+        }
+      ]
+    },
+    {
+      "id": "space-force-budget-2026-12-31",
+      "subsection": "goldendome",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Breaking Defense: Space Force faces budget cuts and Golden Dome oversight in 2027",
+      "summary": "Breaking Defense reported Dec. 31 that the Senate Appropriations Committee’s fiscal 2027 appropriations bill cut the Space Force’s baseline request of $59.1 billion to $54.8 billion, while the House counterpart approved $55 billion. The story said it increasingly looks unlikely that the service will receive much, if any, of its $12 billion request in reconciliation funds. Breaking Defense said Democratic lawmakers have decried a lack of transparency on Space Force spending, especially for Golden Dome projects, and that there is widespread skepticism about the secretive space-based interceptor effort. The story said a Chinese space-based interceptor test in October may complicate efforts to rein in the program.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/"
+        }
+      ]
+    },
+    {
+      "id": "centcom-crypto-2026-12-31",
+      "subsection": "ops",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "CENTCOM says it seized nearly $475 million in Iranian cryptocurrency in 2026",
+      "summary": "U.S. Central Command said Dec. 31 that in 2026 it coordinated with interagency and commercial partners to seize nearly $475 million in digital currency assets linked to Iran. CENTCOM said it previously announced freezing $350 million in Iranian cryptocurrency in October, and that partner coordination in support of Operation Economic Outcast and Task Force Iron Gate led to an additional seizure of $125 million over the last two months. Adm. Brad Cooper said the frozen assets were connected to the Central Bank of Iran. CENTCOM said the money is being distributed to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families.",
+      "sources": [
+        {
+          "name": "U.S. Central Command",
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/centcom-interagency-partners-seize-475-million-in-iranian-cryptocurrency-for-te/"
         }
       ]
     },
@@ -57,28 +99,6 @@
       ]
     },
     {
-      "id": "cyber-strategy-2026-12-24",
-      "subsection": "secwar",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 24–28",
-      "headline": "War Department releases a 2026 Cyber Strategy built around outcomes and industry",
-      "summary": "The War Department said Dec. 24 that it released its 2026 Cyber Strategy. Assistant Secretary of War for Cyber Policy Katherine Sutton said cyber will be used as a strategic instrument of national power, and that success will be measured by outcomes for the joint force rather than the number of operations. DefenseScoop said the unclassified summary calls for automating defenses, hunting at machine speed, and a Cyber Effects as a Service model in which industry delivers mission-ready outcomes under department direction. Claims Journal published a Dec. 28 Bloomberg account saying the strategy calls for joint and real-time information sharing, threat hunting, active defense, and adversary disruption with private industry, and that Defense Secretary Pete Hegseth wrote that the department will no longer remain in a defensive crouch in cyberspace.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/"
-        },
-        {
-          "name": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
-        },
-        {
-          "name": "Claims Journal",
-          "url": "https://www.claimsjournal.com/news/national/2026/12/28/342009.htm"
-        }
-      ]
-    },
-    {
       "id": "growler-jammer-2026-12-30",
       "subsection": "acquisition",
       "date": "2026-12-30",
@@ -89,20 +109,6 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
-        }
-      ]
-    },
-    {
-      "id": "forge-nano-osc-2026-12-29",
-      "subsection": "acquisition",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 29",
-      "headline": "Office of Strategic Capital signs a $250 million conditional loan with Forge Nano",
-      "summary": "The Department of War said Dec. 29 that its Office of Strategic Capital announced a $250 million conditional loan commitment with Forge Nano Holdings to fund expansion of a lithium-ion battery cell manufacturing facility in Morrisville, North Carolina. The department said the proposed loan, combined with private capital, would establish over 3 gigawatt-hours of annual domestic battery cell production capacity. The department said Forge Nano cells are used in tactical communications, unmanned aerial vehicles, aerospace platforms, and autonomous defense systems, as well as data centers and other commercial markets. The department said the commitment still requires financial, legal, technical, due diligence, and other steps before financial close.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/"
         }
       ]
     },
@@ -139,27 +145,17 @@
       ]
     },
     {
-      "id": "china-orbital-2026-12-22",
-      "subsection": "goldendome",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Reuters: China fired a missile from orbit; Golden Dome still faces funding risk",
-      "summary": "Defense News published a Dec. 22 Reuters analysis saying a Chinese Shiyan-33 satellite fired a missile from orbit in October, and that the missile burned up without striking ground-launched test missiles. The Pentagon told Reuters that in late October China tested a space-based missile defense system by launching a missile from an orbital platform, and that the United States is racing to conduct a similar test next year. True Anomaly CEO Even Rogers called the test a Sputnik moment and said his company has a Pentagon contract to develop space-based interceptors for Golden Dome. Reuters said Democrats set to take over Congress in 2027 have not committed to backing Golden Dome, and that U.S. military officials have said the program could fall apart without funding.",
-      "sources": [
-        {
-          "name": "Defense News",
-          "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/"
-        }
-      ]
-    },
-    {
       "id": "cuba-strike-2026-12-28",
       "subsection": "ops",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 28–30",
-      "headline": "Trump notifies Congress of the Cuba strikes as the Pentagon orders contingency plans",
-      "summary": "NBC News reported Dec. 30 that President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification dated Tuesday. NBC said the letter confirmed that no U.S. ground forces participated in the Monday strikes, that the La Habana Naval Shipyard was targeted because of threats from Cuba’s unmanned weapons systems, and that U.S. troops remain postured to defend Naval Station Guantanamo Bay and the U.S. Embassy. A U.S. official told NBC that the Defense Department directed the military to refine short-term contingency plans if Cuba retaliates against Guantanamo Bay or U.S. assets and long-term plans for a regime collapse. Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on the Havana facility.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 28–31",
+      "headline": "Pentagon directs SOUTHCOM to refine plans if Cuba retaliates",
+      "summary": "The Hill reported Dec. 31 that the Pentagon directed U.S. Southern Command to refine short-term contingency plans if Cuba retaliates against Guantanamo Bay or U.S. assets in the region, citing a source familiar with the matter. The Hill said the order followed the Monday U.S. attack on a Cuban naval shipyard carried out by four F-35 fighters. NBC News reported Dec. 30 that President Trump formally notified Congress of the strikes and that a U.S. official said the Defense Department also directed long-term contingency plans for a collapse of the Cuban regime. Breaking Defense reported Dec. 28 that four F-35A fighters dropped small-diameter bombs on the Havana facility.",
       "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/"
+        },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
@@ -167,10 +163,6 @@
         {
           "name": "Breaking Defense",
           "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
-        },
-        {
-          "name": "Politico",
-          "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
         },
         {
           "name": "DefenseScoop",

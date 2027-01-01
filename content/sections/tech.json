@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Emerging Technology Weekly Briefing",
   "description": "Quantum and post-quantum cryptography, robotics and autonomy, advanced compute, and space-enabled tech.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: NSA, CISA, NIST, ODNI, and ONCD issued a Dec. 30 follow-up naming the cryptographic algorithms that should move to post-quantum standards first. Nextgov reported Dec. 30 that the White House space strategy asserts a right to respond to attacks on U.S. space systems with armed force. DefenseScoop reported Dec. 30 that the China Military Power Report detailed PLA sixth-generation fighter, drone, and low-Earth-orbit satellite advances. Quantum Computing Report reported Dec. 30 that the Air Force 448th Supply Chain Management Wing is using a gate-based quantum application for inventory decisions. The Dec. 27 undersea-cable item and the Dec. 22 China orbital-missile item were dropped to stay within the space count. The MIT magnetic-navigation sensor and Phison post-quantum SSD items remain. The compute subsection is empty. No new Army quantum award dated Dec. 30–31 was opened.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: Breaking Defense reported Dec. 31 that the Space Force faces budget cuts, Golden Dome oversight, and a Chinese space-based interceptor test heading into 2027. The Dec. 23 Vampire K2 item was dropped to stay within the autonomy count. The post-quantum, Air Force quantum inventory, MIT magnetic-navigation, Phison SSD, Navy 3D-printing, White House space strategy, and China space items remain. The compute subsection is empty. No new Army quantum award dated Dec. 31–Jan. 1 was opened.",
   "subsections": [
     {
       "id": "quantum",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "id": "space-force-2027-2026-12-31",
+      "subsection": "space",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Breaking Defense: Space Force faces tighter budgets and a Chinese interceptor test",
+      "summary": "Breaking Defense reported Dec. 31 that the Senate Appropriations Committee cut the Space Force fiscal 2027 baseline request from $59.1 billion to $54.8 billion, while the House approved $55 billion. The story said Democratic lawmakers have sought more transparency on Golden Dome spending and that there is widespread skepticism about the space-based interceptor effort. Breaking Defense said China has for the first time tested what U.S. officials believe is an orbital counterspace weapon, launching an interceptor from a satellite in low Earth orbit. The story said Western intelligence agencies are convinced Moscow is working on a nuclear weapon in space that could wipe out most satellites in low Earth orbit.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/"
+        }
+      ]
+    },
     {
       "id": "pqc-joint-2026-12-30",
       "subsection": "quantum",
@@ -95,20 +109,6 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains"
-        }
-      ]
-    },
-    {
-      "id": "vampire-k2-tech-2026-12-23",
-      "subsection": "autonomy",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 22–23",
-      "headline": "Janes: Vampire K2 is a sub-55-pound quadcopter for the Drone Dominance buy",
-      "summary": "Janes reported Dec. 23 that KrateoSky is partnering with SkyFall to produce the Vampire unmanned aircraft for the Defense Department Drone Dominance program. KrateoSky’s LisaMarie Cheney told Janes the company will deliver the first 180 systems in March 2027 and complete a 360-system order in April. Cheney said the Vampire K2 is a quadcopter weighing less than 55 pounds, because a hexacopter is hard for a soldier to carry. She said the U.S. design replaced cameras, motors, gimbals, and batteries with non-Chinese parts.",
-      "sources": [
-        {
-          "name": "Janes",
-          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/krateosky-details-us-variant-of-skyfall-vampire"
         }
       ]
     },

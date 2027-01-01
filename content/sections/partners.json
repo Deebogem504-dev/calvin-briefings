@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "WWT Partners Weekly Briefing",
   "description": "Cisco, Dell, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud and VMware.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: the Ansible Community forum, updated Dec. 30, said Galaxy resumed with downloads enabled and uploads still blocked after the registry breach. SecurityWeek reported Dec. 31 that CISA added an exploited VMware vCenter command-injection flaw, due Jan. 2. Microsoft published Dec. 30 guidance on hunting Storm-3429 and patching a Node.js JSON flaw. Red Hat’s blog showed no new post after the Dec. 25 Friday Five. No new Red Hat Army or Department of War award dated Dec. 30–31 was found. Dell, NetApp, Google Cloud, F5, and Intel had no new qualifying announcement dated Dec. 30–31 that could be opened at the original publisher. The Dec. 21 VMware XSIAM item was replaced by the vCenter KEV. The Army Google enterprise cloud ceiling increase is covered on the Army page. No newly reported Army or Department of War enterprise software agreement dated Dec. 30–31 was found.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: Red Hat published Dec. 31 CVE-2026-146619, an Important Ansible Automation Hub flaw, and said documentation and lint processing must both be disabled. Microsoft said Dec. 31 that Windows Server 2028 is in public preview, with Server Core shipping a hardened configuration and NVMe over Fabrics support. The Dec. 22 Cisco post-quantum item, the Dec. 23 Cisco Quarry item, the Dec. 22 Microsoft Storm-3429 item, and the Dec. 25 Red Hat Friday Five were dropped to stay within the section count. Dell, HPE, NetApp, NVIDIA, AWS, Google Cloud, F5, and Intel had no new qualifying announcement dated Dec. 31–Jan. 1 that could be opened at the original publisher. No new Red Hat Army or Department of War award dated Dec. 31–Jan. 1 was found. No newly reported Army or Department of War enterprise software agreement dated Dec. 31–Jan. 1 was found. The Army Google enterprise cloud ceiling increase remains on the Army page.",
   "subsections": [
     {
       "id": "cisco",
@@ -57,30 +57,16 @@
   ],
   "items": [
     {
-      "id": "cisco-pqc-2026-12-22",
-      "subsection": "cisco",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Cisco lays out a 2027 post-quantum roadmap for Secure Access",
-      "summary": "Cisco said Dec. 22 that Secure Access already shows TLS version, key-exchange group, and certificate signature algorithm for top destinations, and marks key exchange as safe or vulnerable for harvest-now-decrypt-later based on ML-KEM support. Cisco said a planned January 2027 update would negotiate hybrid ML-KEM when both the application and destination support it, and would prefer hybrid ML-KEM on the egress leg even if the client still uses classical key exchange. Cisco said April targets include post-quantum protection for Zero Trust Access tunnels and IPsec tunnels, plus a built-in PQC readiness report. Cisco said December 2027 targets include verifying ML-DSA signatures on server certificates, and that the dates may change.",
+      "id": "microsoft-server-2028-2026-12-31",
+      "subsection": "microsoft",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Microsoft says Windows Server 2028 is in preview, with hardened Server Core defaults",
+      "summary": "Microsoft said Dec. 31 that Windows Server 2028 is the next release of Windows Server and is already available in public preview. Microsoft said Server Core ships with a hardened configuration across seven layers, including network exposure, identity and authentication, cryptography, and platform and code integrity. The post said administrators can join Windows Server 2028 to Microsoft Entra ID from Settings, and that NVMe over Fabrics can reach remote NVMe storage over Ethernet or RDMA. Microsoft said preview software is not supported in production.",
       "sources": [
         {
-          "name": "Cisco",
-          "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
-        }
-      ]
-    },
-    {
-      "id": "cisco-quarry-2026-12-23",
-      "subsection": "cisco",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Cisco expands Project Quarry to detect memory poisoning in AI agents",
-      "summary": "Cisco said Dec. 23 that Project Quarry, its open-source detection language for AI agents, can now use declared inputs to connect an agent’s reading of outside content to a later memory write. Cisco said an injected instruction written to memory can shape later sessions, other users of the same agent, and tool calls after the original document is gone. The post said a scanner that inspects only the conversation can miss a memory write that happens through a store or script. Cisco walked through a LangChain support-agent example in which a poisoned ticket write to a refund account is refused when the guard is enabled.",
-      "sources": [
-        {
-          "name": "Cisco",
-          "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents"
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/windows-server-2028-is-here-in-preview-and-2027-is-going-to-be-big/4587119"
         }
       ]
     },
@@ -127,20 +113,6 @@
       ]
     },
     {
-      "id": "microsoft-storm-2026-12-22",
-      "subsection": "microsoft",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22",
-      "headline": "Microsoft says Storm-3429 used stolen Ivanti secrets to enter customer tenants",
-      "summary": "Microsoft said Dec. 22 that since Dec. 18 its Defender Experts investigated a campaign targeting Ivanti service principals and application integrations in Microsoft Entra ID tenants. Microsoft said Ivanti confirmed that a database storing credentials customers shared with Ivanti ITSM was accessed, and that Microsoft tracks the actor as Storm-3429 and assesses that it used an agentic offensive framework. Microsoft said the actor signed in with client secrets, mapped users and applications through Microsoft Graph, searched mailboxes, and in some tenants added secrets and certificates to other applications. Microsoft said the affected applications are registered in customer tenants and cannot be disabled or rotated by Ivanti.",
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
-        }
-      ]
-    },
-    {
       "id": "pan-terra-2026-12-23",
       "subsection": "paloalto",
       "date": "2026-12-23",
@@ -175,36 +147,18 @@
     {
       "id": "redhat-ansible-galaxy-2026-12-29",
       "subsection": "other",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 26–30",
-      "headline": "Red Hat’s Ansible Galaxy resumes downloads; uploads stay blocked",
-      "summary": "The Ansible Community forum post, updated Dec. 30, said galaxy.ansible.com is in limited functionality mode after an inspection of collections and roles found no evidence of data corruption or tampering. The post said downloads are enabled, uploads are disabled, and all Galaxy tokens and sessions were invalidated. SecurityWeek reported, with an update dated Dec. 31, that Red Hat told the publication the production database artifacts had been inspected with no evidence of tampering. Lava said Dec. 29 that Private Automation Hub and Galaxy NG rely on the same import component used in the Dec. 7 Galaxy attack.",
-      "sources": [
-        {
-          "name": "Ansible Community Forum",
-          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
-        },
-        {
-          "name": "Lava",
-          "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
-        }
-      ]
-    },
-    {
-      "id": "redhat-friday-five-2026-12-25",
-      "subsection": "other",
-      "date": "2026-12-25",
-      "dateLabel": "Dec 25",
-      "headline": "Red Hat’s Friday Five highlights Lightwell fixes and open-model work",
-      "summary": "Red Hat published a Dec. 25 Friday Five noting that CEO Matt Hicks told CNBC that Lightwell, a joint Red Hat and IBM initiative, uses AI to address open-source vulnerabilities and has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. The roundup said Red Hat and IBM reported that Lightwell identified and remediated more than 1,000 previously unknown Java vulnerabilities. It also pointed to Red Hat commentary on open models versus open-source software, and to collaboration with NVIDIA and others in the asago community on turning AI policies into threat scenarios, tests, and controls.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 26–31",
+      "headline": "Red Hat rates an Ansible Automation Hub import flaw Important, CVSS 8.8",
+      "summary": "Red Hat said CVE-2026-146619 is an Important flaw in Ansible Automation Platform’s Automation Hub that can let a low-privileged authenticated user execute arbitrary code on the Hub import worker when a collection is imported. Red Hat scored the flaw 8.8 and said it cannot be triggered by an unauthenticated user. Red Hat said initial updates disable documentation and lint processing by default, and that the galaxy-importer and Automation Hub components remain affected pending a later code-level update. The Ansible Community forum post, updated Dec. 30, said Galaxy downloads are enabled and uploads remain disabled.",
       "sources": [
         {
           "name": "Red Hat",
-          "url": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat"
+          "url": "https://access.redhat.com/security/cve/cve-2026-146619"
+        },
+        {
+          "name": "Ansible Community Forum",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
         }
       ]
     },

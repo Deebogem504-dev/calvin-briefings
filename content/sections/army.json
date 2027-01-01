@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Army Weekly Briefing",
   "description": "Army leadership, force design, modernization, contracts and the signal and network enterprise.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: Stars and Stripes reported Dec. 31 on Kinetic Reach, a live-demo exercise in Germany that put commercial drones, autonomous vehicles, and power systems in junior soldiers’ hands. The Department of War listed a $150 million BAE Systems IDIQ for Radford Army Ammunition Plant on the Dec. 30 contracts page. Alaska’s News Source reported Dec. 30 that Fort Wainwright became the first Army installation with free Wi-Fi in all permanent-party barracks. The Dec. 28 ATHENA-R flight, the Dec. 28 Army Geospatial Center mapping draft, and the Dec. 23 CX2 counter-drone award were dropped to stay within the section count. No new NETCOM release dated Dec. 30–31 was opened. No new Red Hat Army award dated Dec. 30–31 was found. No newly reported Army enterprise software license dated Dec. 30–31 was found. The week-ahead subsection is empty.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: DefenseScoop reported Dec. 31 that the Army is planning a single-award task-order contract worth up to $1.6 billion for 3D high-speed and high-altitude mapping for the Army Geospatial Center. Stars and Stripes reported Dec. 31 that President Trump signed the ROTOR Act after the 2025 Potomac midair collision involving an Army Black Hawk. Military.com reported Dec. 31 that the 2027 basic-pay raise takes effect Jan. 1 without official pay tables. The Dec. 28 leadership preview, the Dec. 28 APG fabrication award, and the Dec. 30 Stryker-brigade item were dropped to stay within the section count. No new NETCOM release dated Dec. 31–Jan. 1 was opened. No new Red Hat Army award dated Dec. 31–Jan. 1 was found. No newly reported Army enterprise software license dated Dec. 31–Jan. 1 was found. War.gov’s Dec. 31 contracts list had no Army award. The week-ahead subsection is empty.",
   "subsections": [
     {
       "id": "leadership",
@@ -33,6 +33,52 @@
   ],
   "items": [
     {
+      "id": "rotor-act-2026-12-31",
+      "subsection": "leadership",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Trump signs the ROTOR Act after the 2025 Potomac crash with an Army Black Hawk",
+      "summary": "Stars and Stripes reported Dec. 31 that President Donald Trump signed aviation safety legislation stemming from the Jan. 29, 2025, midair collision over the Potomac River, according to the White House. The story said an American Airlines jet collided with a UH-60 Black Hawk assigned to Bravo Company of the 12th Aviation Battalion at Davison Army Airfield, killing 67 people. Stars and Stripes said the Rotorcraft Operations Transparency and Oversight Reform Act will require civilian and military aircraft flying in crowded airport airspace to carry systems that help pilots locate nearby aircraft, with an exception for military aircraft on certain sensitive missions. The story said the law requires operators of larger aircraft to equip fleets with integrated ADS-B In by the end of 2031.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-31/trump-signs-aviation-bill-potomac-crash-23912753.html"
+        }
+      ]
+    },
+    {
+      "id": "pay-raise-2026-12-31",
+      "subsection": "leadership",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "2027 military pay raise takes effect without official pay tables",
+      "summary": "Military.com reported Dec. 31 that the basic pay raise for U.S. troops takes effect Friday, but the government had not yet published the official 2027 rates. The story said President Trump’s plan would raise basic pay by 7 percent, 6 percent, or 5 percent depending on pay grade, while federal law provides a default 3.6 percent raise. Military.com said it had found no publicly released executive order establishing the 2027 pay rates or official 2027 basic pay tables. The story said Basic Allowance for Housing rates will rise by an average of 2.3 percent on Jan. 1, and that enlisted Basic Allowance for Subsistence rises to $486.80.",
+      "sources": [
+        {
+          "name": "Military.com",
+          "url": "https://www.military.com/military-pay-raise-for-2027-set-to-take-effect-but-troops-still-dont-know-how-much"
+        }
+      ]
+    },
+    {
+      "id": "mapping-3d-2026-12-31",
+      "subsection": "contracts",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 28–31",
+      "headline": "Army plans a contract worth up to $1.6 billion for 3D mapping",
+      "summary": "DefenseScoop reported Dec. 31 that the Army is planning a single-award task-order contract worth up to $1.6 billion for operations and technology integration services supporting a 3D high-speed and high-altitude mapping program. The story said the envisioned IDIQ would have a five-year base ordering period and five one-year options, and would support the Army Geospatial Center under the Army Corps of Engineers. DefenseScoop said envisioned work includes operating manned and unmanned aircraft, integrating sensors, automated data processing, and scalable storage and dissemination, including AI-enabled data pathways. GovConWire reported Dec. 28 that the Army Geospatial Center posted a draft solicitation, that questions are due Jan. 22, and that the draft lists Sept. 30, 2027, as an estimated award date for proposal purposes.",
+      "sources": [
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/31/army-3d-mapping-operations-task-order-contract/"
+        },
+        {
+          "name": "GovConWire",
+          "url": "https://www.govconwire.com/articles/army-geospatial-center-3d-mapping-idiq-draft-solicitation"
+        }
+      ]
+    },
+    {
       "id": "brigade-blind-2026-12-29",
       "subsection": "leadership",
       "date": "2026-12-29",
@@ -43,20 +89,6 @@
         {
           "name": "Stars and Stripes",
           "url": "https://www.stripes.com/branches/army/2026-12-29/army-brigade-transformation-report-23893205.html"
-        }
-      ]
-    },
-    {
-      "id": "army-2027-preview-2026-12-28",
-      "subsection": "leadership",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "Breaking Defense: Army enters 2027 without Senate-confirmed top leaders",
-      "summary": "Breaking Defense reported Dec. 28 that the Army’s top uniformed and civilian leaders departed this year, leaving the service without permanent, Senate-confirmed leaders as 2027 begins. The story said Gen. Christopher LaNeve has been acting chief of staff since Defense Secretary Pete Hegseth fired Gen. Randy George in April, and that LaNeve’s November nomination has stalled in the Senate. Breaking Defense said former Army Secretary Dan Driscoll resigned Aug. 31 and that Adam Telle is serving as acting secretary. The story said Lt. Gen. Mac McCurry will lead both the new Futures and Autonomous Systems Command and the Portfolio Acquisition Executive for Autonomy, and that the Army plans an XM30 downselect by summer 2027.",
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/"
         }
       ]
     },
@@ -93,20 +125,6 @@
         {
           "name": "The War Zone",
           "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army"
-        }
-      ]
-    },
-    {
-      "id": "stryker-korea-2026-12-30",
-      "subsection": "modernization",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 28–30",
-      "headline": "Army Stryker brigades fall from nine to six as the Korea unit heads for tanks",
-      "summary": "Korea JoongAng Daily reported Dec. 30 that the Congressional Research Service said Monday the Army now has six Stryker brigades, all in the active-duty force, down from nine in a Dec. 4, 2025, report. The story said the 3rd Cavalry Regiment, organized as a Stryker brigade, began its current Korea rotation on Oct. 16 and is set to convert to an armored brigade combat team in fiscal 2028. JoongAng Daily said the Army’s fiscal 2027 budget request cited that conversion in asking for more money to maintain and repair the 87 M1A2 Abrams tanks the regiment will receive. The story said the Army’s fiscal 2027 budget request still assumes Stryker brigades will keep rotating through Korea every nine months.",
-      "sources": [
-        {
-          "name": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/korea/us-stryker-brigades-drop-to-six-as-unit-in-korea-heads-for-tank-conversion/13047122"
         }
       ]
     },
@@ -157,20 +175,6 @@
         {
           "name": "Department of War",
           "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/"
-        }
-      ]
-    },
-    {
-      "id": "apg-fabrication-2026-12-28",
-      "subsection": "contracts",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "ACC-APG awards Science and Technology Corp. a $39.6 million fabrication IDIQ",
-      "summary": "The Department of War said Dec. 28 that Science and Technology Corp. of Hampton, Virginia, was awarded a $39,642,389 time-and-materials, indefinite-delivery/indefinite-quantity contract to provide welding, machining, painting, and fabrication services. The department said bids were solicited via the internet and two were received. Work locations and funding will be determined with each order, with an estimated completion date of Jan. 20, 2032. U.S. Army Contracting Command, Aberdeen Proving Ground, Maryland, is the contracting activity.",
-      "sources": [
-        {
-          "name": "Department of War",
-          "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/"
         }
       ]
     },

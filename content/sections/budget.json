@@ -6,9 +6,9 @@
   "cadence": "Weekly · Mondays",
   "title": "Federal Budget & NDAA Weekly Tracker",
   "description": "Fiscal 2027 appropriations, the continuing resolution, NDAA status, reconciliation funds and Golden Dome money.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: Military Times reported Dec. 28 that the government’s authority to provide more than 30 types of military special and incentive pay is set to end Dec. 31 because Congress adjourned without passing the fiscal 2027 NDAA. The Dec. 22 PSC contractor item was dropped to stay within the NDAA subsection count. The appropriations subsection is empty. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened. No new NDAA vote dated Dec. 30–31 was opened.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: Military.com reported Dec. 31 that the 2027 basic-pay raise takes effect Jan. 1 without official pay tables. MyBaseGuide reported Dec. 31 that authority for more than 30 special and incentive pays would expire at midnight Dec. 31. Breaking Defense reported Dec. 31 that Democrats taking control of Congress want a lower defense topline and restrictions on the Iran war. Federal News Network reported Dec. 30 that 2027 housing allowances rise 2.3 percent on average, including a 10.4 percent average increase for service members with dependents at Fort McCoy. The Dec. 23 unfinished-NDAA item was dropped to stay within the NDAA subsection count. No Jan. 1 Pentagon statement confirming which special pays stopped was opened. The signed stopgap through March 19 remains the funding vehicle. No new reconciliation vehicle was opened.",
   "subsections": [
     {
       "id": "approps",
@@ -25,13 +25,59 @@
   ],
   "items": [
     {
+      "id": "pay-raise-budget-2026-12-31",
+      "subsection": "approps",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Military.com: 2027 pay raise takes effect without official tables",
+      "summary": "Military.com reported Dec. 31 that the basic pay raise for U.S. troops takes effect Friday without official 2027 pay tables. The story said President Trump’s plan would raise basic pay by 7 percent for E-1 through E-5, 6 percent for E-6 through O-3, and 5 percent for O-4 and above, while the default legal raise is 3.6 percent. Military.com said Jan. 15 is the first active-duty payday expected to show the new rates. The story said Congress could still step in after the annual defense bill stalled, and that the new Congress gavels in Jan. 3.",
+      "sources": [
+        {
+          "name": "Military.com",
+          "url": "https://www.military.com/military-pay-raise-for-2027-set-to-take-effect-but-troops-still-dont-know-how-much"
+        }
+      ]
+    },
+    {
+      "id": "bah-2027-2026-12-30",
+      "subsection": "approps",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30",
+      "headline": "Federal News Network: 2027 housing allowances rise 2.3 percent on average",
+      "summary": "Federal News Network reported Dec. 30 that service members would see a 2.3 percent average increase in basic allowance for housing in 2027, smaller than the 4.2 percent increase in 2026. The story said service members with dependents at Fort McCoy will see, on average, a 10.4 percent bump starting Jan. 1. Federal News Network said 78 military housing areas will see BAH rates decline, including Fort Bragg, and that troops already receiving BAH at those locations generally keep their current rate. The story said the fiscal 2027 defense policy bill remains in limbo.",
+      "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/pay-benefits/2026/12/these-military-areas-will-see-the-biggest-housing-allowance-increases-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "democrats-budget-2026-12-31",
+      "subsection": "approps",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Breaking Defense: Democrats take the defense budget reins in 2027",
+      "summary": "Breaking Defense reported Dec. 31 that a Democratic sweep of both chambers of Congress has all but torpedoed the administration’s shot at landing a $1.5 trillion defense budget. The story said Democratic leaders want a lower topline for defense spending, additional nondefense spending, and restrictions on the war in Iran. Breaking Defense said Congress approved a continuing resolution on Dec. 11 that keeps the government running until mid-March. The story said President Trump has threatened to veto a defense policy bill that contains restrictions on offensive operations against Iran.",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/"
+        }
+      ]
+    },
+    {
       "id": "special-pay-lapse-2026-12-28",
       "subsection": "ndaa",
-      "date": "2026-12-28",
-      "dateLabel": "Dec 28",
-      "headline": "Military Times: more than 30 special pays are set to lapse Dec. 31 without the NDAA",
-      "summary": "Military Times reported Dec. 28 that the government’s authority to disperse more than 30 types of military special pay is set to end in the New Year because the 119th Congress adjourned without passing the fiscal 2027 NDAA. The story said the Pentagon requested $6.35 billion for military special and incentive pay in fiscal 2027, including $1.68 billion for the Army. Military Times said payments facing a Dec. 31 deadline include submarine duty pay, aviation incentive pay, hostile fire pay, imminent danger pay, and other hazardous-duty pays, according to DFAS. The story said the Pentagon had not specified which payments would be suspended or how many troops could be affected.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 28–31",
+      "headline": "Authority for more than 30 special pays was set to expire at midnight Dec. 31",
+      "summary": "MyBaseGuide reported Dec. 31 that the Defense Department’s ability to authorize more than 30 types of special and incentive military pay would expire at midnight on Dec. 31, 2026, because the 119th Congress adjourned without passing the fiscal 2027 NDAA or a standalone extension. The story said basic pay, Basic Allowance for Subsistence, and Basic Allowance for Housing are not affected. Military Times reported Dec. 28 that payments facing a Dec. 31 deadline include hostile fire pay, imminent danger pay, aviation incentive pay, and other hazardous-duty pays, according to DFAS. MyBaseGuide said the new Congress meets Jan. 3 and that it is not certain a later bill will restore the authorities retroactively.",
       "sources": [
+        {
+          "name": "MyBaseGuide",
+          "url": "https://mybaseguide.com/military-special-incentive-pay-deadline"
+        },
         {
           "name": "Military Times",
           "url": "https://www.militarytimes.com/pay-benefits/2026/12/28/troops-set-to-lose-military-special-pay-this-week/"
@@ -67,20 +113,6 @@
         {
           "name": "The Center Square",
           "url": "https://www.thecentersquare.com/national/article_78ca27c6-2027-480c-a965-8051f68018eb.html"
-        }
-      ]
-    },
-    {
-      "id": "ndaa-reset-2026-12-23",
-      "subsection": "ndaa",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23",
-      "headline": "Federal News Network: unfinished NDAA is headed for a 2027 reset",
-      "summary": "Federal News Network reported Dec. 23 that lawmakers are on track to fail to approve the yearly defense policy bill by the end of the 119th Congress, and that 2027 would be the first time in the modern NDAA’s history that unfinished negotiations carry into a new Congress. The story said Congress is trying to implement a tiered pay raise of up to 6 percent for most service members and 5 percent for officers at O-4 and above, and that a 3.6 percent bump would apply if neither Congress nor the White House moves a pay plan. House Armed Services Committee Republicans said the Pentagon would be free to close or reduce services at military hospitals if authorities expire. Federal News Network said incoming Senate Armed Services Chair Jack Reed plans January hearings on the Iran war, starting with Defense Secretary Pete Hegseth.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/congress/2026/12/an-unfinished-ndaa-faces-a-political-reset-in-2027/"
         }
       ]
     }

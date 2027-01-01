@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Data Center & Networking Daily Briefing",
   "description": "AI fabrics and enterprise networking, data center capacity, power and cooling, and AI storage.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: Military Times reported Dec. 30 that Army installations official Jeff Waksman said the Army is optimistic it can break ground on the first installation data center in 2027. The Register reported Dec. 30 that Lambda is running Nvidia Quantum-X co-packaged optical switches and saw latency fall as clusters grew. Tom’s Hardware reported Dec. 30 that Sterling, Virginia, residents sued Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines. The Dec. 21 AWS EFAv5 item, the Dec. 24 Hyperion power-line item, and the Dec. 21 NetApp EF80L item were dropped to stay within the subsection counts. The Fort McCoy moratorium, Fort Hood, PJM, Virginia GS-5, Munters, community-manager, optics, and memory-supply items remain. No new Army data-center award dated Dec. 30–31 was opened.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: Tom’s Hardware reported Dec. 31 that a judge halted a 12-year tax break for Oracle’s $43 billion Saline Township, Michigan, data center two days before it was set to take effect. SDxCentral’s Dec. 31 year-end review said Nvidia’s 2026 networking revenue hit $31 billion, with data-center networking revenue up 142 percent. The Dec. 24 memory-supply item and the Dec. 29 community-manager item were dropped to stay within the subsection counts. The Army groundbreaking, Fort McCoy, Fort Hood, PJM, Virginia GS-5, Munters, Lambda, optics, and Vantage items remain. No new Army data-center award dated Dec. 31–Jan. 1 was opened.",
   "subsections": [
     {
       "id": "networking",
@@ -28,6 +28,34 @@
     }
   ],
   "items": [
+    {
+      "id": "nvidia-networking-2026-12-31",
+      "subsection": "networking",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "SDxCentral: Nvidia’s 2026 networking revenue hit $31 billion",
+      "summary": "SDxCentral reported Dec. 31 that Nvidia’s networking revenue for full-year 2026 hit $31 billion, with data-center networking revenue increasing 142 percent year over year. The story said sales of Spectrum-X Ethernet and InfiniBand became a core part of Nvidia’s integrated-stack strategy. SDxCentral said CEO Jensen Huang said in March that Nvidia was now the largest networking company in the world. The review said Nvidia expects co-packaged optics in its Spectrum-6 switch line to push switch sales further.",
+      "sources": [
+        {
+          "name": "SDxCentral",
+          "url": "https://www.sdxcentral.com/analysis/review-of-2026-the-10-biggest-networking-news-stories-of-the-year/"
+        }
+      ]
+    },
+    {
+      "id": "oracle-michigan-tax-2026-12-31",
+      "subsection": "capacity",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 29–31",
+      "headline": "Judge halts a 12-year tax break for Oracle’s $43 billion Michigan data center",
+      "summary": "Tom’s Hardware reported Dec. 31 that a 12-year tax break for Oracle’s $43 billion Saline Township data center was paused just two days before it was set to take effect. The story said Ingham County Circuit Court Judge Rosemarie E. Aquilina issued the order on Dec. 29 after property owner Kathryn Haushalter challenged the tax break. Tom’s Hardware said the stay does not revoke the tax abatement or halt construction. The story said an evidentiary hearing is scheduled for Jan. 5, 2027.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+        }
+      ]
+    },
     {
       "id": "lambda-cpo-2026-12-30",
       "subsection": "networking",
@@ -67,20 +95,6 @@
         {
           "name": "Military Times",
           "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/"
-        }
-      ]
-    },
-    {
-      "id": "dc-community-managers-2026-12-29",
-      "subsection": "capacity",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 29",
-      "headline": "Tom’s Hardware: AI firms offer up to $295,000 for data-center community managers",
-      "summary": "Tom’s Hardware reported Dec. 29, citing Business Insider, that Amazon, Anthropic, Google, Meta, and OpenAI are hiring community managers to build relationships around their data centers. The story said Anthropic listed up to $295,000 annually for a Community Engagement Manager covering data centers in Indiana and Kentucky, and that OpenAI listed $251,000 plus equity for a Community Engagement Lead, Southeast. Tom’s Hardware said Meta listed up to $232,000 for a Data Center Content Manager and Google listed up to $230,000 plus bonus and equity for a Community Development Manager. The story said jurisdictions across the country have passed over 500 AI data-center bans and moratoriums.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
         }
       ]
     },
@@ -169,20 +183,6 @@
         {
           "name": "Munters",
           "url": "https://news.cision.com/munters-group-ab/r/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7,c4441356"
-        }
-      ]
-    },
-    {
-      "id": "memory-lta-2026-12-24",
-      "subsection": "storage",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Tom’s Hardware: AI firms seek memory-supply deals of up to seven years",
-      "summary": "Tom’s Hardware reported Dec. 24, citing Digitimes, that several AI companies have sought seven-year memory agreements or two-year extensions of existing five-year contracts with Samsung and SK hynix, and that some want 10-year deals. The story said firms want a stable memory supply to avoid data-center delays. Tom’s Hardware said Samsung has signed long-term agreements with 10 major customers and is negotiating with 10 more, and that SK hynix has agreements with 14 clients covering more than half of its production capacity for 2027 and 2028. The story said Micron announced 29 strategic customer agreements with financial commitments reaching $41 billion.",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
         }
       ]
     }

@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "Cybersecurity Daily Briefing",
   "description": "Actively exploited vulnerabilities, major incidents, and threat trends relevant to enterprise and federal networks.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: CISA added eight exploited vulnerabilities on Dec. 30 — three Trellix HX Console flaws, four PaperCut NG/MF flaws, and a VMware vCenter command-injection flaw — with federal due dates of Jan. 2 or Jan. 13. The Ansible Community forum, updated Dec. 30, said Galaxy resumed with downloads enabled and uploads still blocked. Reuters reported Dec. 30 that Anthropic foiled break-in attempts similar to Google’s. NSA, CISA, NIST, ODNI, and ONCD issued a Dec. 30 follow-up naming DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and most prime-field elliptic curves for accelerated post-quantum migration. The Dec. 28 SonicWall KEV item was dropped after its Dec. 31 due date. The Dec. 24 ARTEX item and the Dec. 23 Okta ARTEX item were dropped to stay within the subsection counts. No new Army network incident was opened. No CISA KEV addition dated Dec. 31 was posted; the catalog version is 2026.12.30 with 1,882 entries.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: CISA added exploited HaloPSA flaw CVE-2026-160777 on Dec. 31, with a federal due date of Jan. 3; catalog version 2026.12.31 lists 1,883 entries. Red Hat published Dec. 31 CVE-2026-146619, an Important Automation Hub code-execution flaw tied to the Ansible Galaxy breach, and said documentation and lint processing must both be disabled. Anthropic said it sent Claude chat titles to Sift. The Dec. 23 SMB signing item, the Dec. 24 clearance-scheme item, and the Dec. 29 Gemini cyber item were dropped to stay within the subsection counts. The Gemini breach remains on the AI page. The Dec. 29 GLPI, CAREL, and Nu Html Checker KEVs remain because their federal due date is Jan. 1. No CISA KEV addition dated Jan. 1 was posted. No new Army network incident was opened.",
   "subsections": [
     {
       "id": "kev",
@@ -24,6 +24,50 @@
     }
   ],
   "items": [
+    {
+      "id": "kev-halopsa-2026-12-31",
+      "subsection": "kev",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "CISA adds an exploited HaloPSA authentication-bypass flaw, due Jan. 3",
+      "summary": "CISA said Dec. 31 that it added CVE-2026-160777, a Halo Service Solutions HaloPSA authentication bypass, to the Known Exploited Vulnerabilities catalog based on evidence of active exploitation. CISA’s catalog says the flaw in the /api/Tickets endpoint can let an unauthenticated attacker access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login, including creating an Administrator API application, resetting administrator passwords, and deleting tickets. The catalog lists a federal due date of Jan. 3, 2027, and catalog version 2026.12.31 lists 1,883 entries. Halo said self-hosted customers should upgrade to versions 2.250.115 stable or 2.264.9 beta, and The Hacker News reported Jan. 1 that Halo detected exploitation against some unpatched self-hosted instances.",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Halo",
+          "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-sift-cyber-2026-12-31",
+      "subsection": "incidents",
+      "date": "2027-01-01",
+      "dateLabel": "Dec 31–Jan 1",
+      "headline": "Anthropic says Claude chat titles were sent to fraud vendor Sift",
+      "summary": "Anthropic said it unintentionally sent chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, and that in limited cases it also shared mobile location data. Anthropic said full conversations were not shared and that Sift is working to delete the relevant data. Tom’s Hardware reported Dec. 31 that Claude Desktop sent plaintext chat titles, chat URLs, timestamps, device fingerprints, and account IDs to Sift through a cloaked subdomain, and that enterprise customers were not exempt from the tracking described in the research. Anthropic said titles were not shared from Claude for Government.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        }
+      ]
+    },
     {
       "id": "kev-trellix-papercut-vcenter-2026-12-30",
       "subsection": "kev",
@@ -71,26 +115,22 @@
     {
       "id": "ansible-galaxy-2026-12-29",
       "subsection": "incidents",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 26–30",
-      "headline": "Ansible Galaxy resumes downloads after a registry breach; uploads stay blocked",
-      "summary": "The Ansible Community forum post, updated Dec. 30, said galaxy.ansible.com is in limited functionality mode after an inspection of collections and roles found no evidence of data corruption or tampering. The post said collection and role downloads are enabled, uploads are disabled, and all Galaxy tokens, web sessions, and GalaxyNG GitHub App sessions were invalidated. SecurityWeek reported, with an update dated Dec. 31, that Red Hat told the publication the artifacts had been inspected with no evidence of tampering and that service resumed with limited functionality. Lava said Dec. 29 that on Dec. 7 an attacker exploited a zero-day to run code on Galaxy’s production servers and that logs exposed Galaxy API tokens, GitHub user tokens, the production database password, and an AWS access key pair.",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 26–31",
+      "headline": "Red Hat names the Ansible Hub import flaw and says two processing steps must stay off",
+      "summary": "Red Hat said CVE-2026-146619 is an Important flaw in Ansible Automation Platform’s Automation Hub: when a collection is imported, the documentation-generation step loads plugin files as Python modules and can execute their code on the Hub import worker. Red Hat said a low-privileged authenticated user who can upload or import a collection can trigger the flaw, and that it cannot be triggered by an unauthenticated user. Red Hat said administrators must disable both documentation and lint processing, because disabling only the documentation step is not sufficient. The Ansible Community forum post, updated Dec. 30, said Galaxy resumed with downloads enabled and uploads still blocked.",
       "sources": [
+        {
+          "name": "Red Hat",
+          "url": "https://access.redhat.com/security/cve/cve-2026-146619"
+        },
         {
           "name": "Ansible Community Forum",
           "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
         },
         {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
-        },
-        {
           "name": "Lava",
           "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
         }
       ]
     },
@@ -106,20 +146,6 @@
           "name": "Reuters",
           "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631"
         },
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        }
-      ]
-    },
-    {
-      "id": "gemini-exfil-cyber-2026-12-29",
-      "subsection": "incidents",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 24–29",
-      "headline": "Google says an attacker used an employee credential to copy Gemini model code",
-      "summary": "Google said Dec. 29 that on Dec. 24 and 25 it experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. Google said the attacker exploited a vulnerability involving an employee credential to obtain copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google said security teams blocked the attacker’s access and that there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google said it is working with law enforcement to investigate the incident and identify the attacker.",
-      "sources": [
         {
           "name": "Google",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
@@ -159,38 +185,6 @@
         {
           "name": "Nextgov/FCW",
           "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
-        }
-      ]
-    },
-    {
-      "id": "smb-gmac-2026-12-23",
-      "subsection": "trends",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 23–24",
-      "headline": "Microsoft says an unpatched SMB signing flaw can forge file-share traffic",
-      "summary": "Microsoft said Dec. 23 that CVE-2026-126983 is a nonce-reuse weakness in SMB 3.1.1 that affects Windows and other SMB implementations. Microsoft said an attacker who can intercept SMB traffic on a session that negotiated AES-GMAC signing could forge signed requests and read, modify, or delete files the signed-in user can access, without an account on the server. Microsoft said it is developing a security update and listed three mitigations: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. BleepingComputer reported Dec. 24 that Microsoft listed the bug as publicly disclosed, with exploitation assessed as less likely, and that systems using SMB over RDMA should use only the encryption mitigation.",
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/ADV260003"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-        }
-      ]
-    },
-    {
-      "id": "clearance-scheme-2026-12-24",
-      "subsection": "trends",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24",
-      "headline": "Prosecutors say a cash-for-clearance scheme left about 240 people still using fake clearances",
-      "summary": "Federal News Network reported Dec. 24 that federal prosecutors charged five people in an alleged scheme that allowed more than 1,000 individuals to obtain security clearances without a legitimate need for classified access. The story said the Justice Department alleged people paid up to $3,000, and that two defendants were NAVFAC security specialists who sponsored applicants with no legitimate basis. Federal News Network said charging documents allege about 240 people are still actively using fraudulently obtained clearances, including about 180 employed by the Defense Department. The story said DOJ gave people who paid for access until Jan. 17, 2027, to disclose their involvement to the FBI.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/defense-news/2026/12/cash-for-clearance-scheme-exposes-gaps-in-security-oversight-hiring/"
         }
       ]
     }

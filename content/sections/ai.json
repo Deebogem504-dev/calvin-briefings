@@ -6,9 +6,9 @@
   "cadence": "Daily · weekdays",
   "title": "AI Daily Briefing",
   "description": "Anthropic, OpenAI, Google, Nvidia, open and local models, and AI in defense.",
-  "compiled": "2026-12-31",
-  "covers": "Dec 22–31, 2026",
-  "readFirst": "Covers Dec. 22–31. New: Reuters reported Dec. 30 that Anthropic detected and foiled break-in attempts similar to those Google disclosed, and that Dario Amodei said Anthropic’s security needs to get much stronger. Semafor reported Dec. 30 that OpenAI hardware VP Richard Ho said the company plans an Ohio data center in 2028 and would not rule out building its own fab. Tom’s Hardware reported Dec. 30 that a Chinese data-center firm accused of selling banned Nvidia B200 chips also runs a legitimate facility business. The Dec. 22 METR item, the Dec. 27 OpenAI math manuscripts, the Dec. 27 Nvidia frontier-model item, and the Dec. 28 safety-declarations item were dropped to stay within the section count. The open and local models subsection is empty. No new Anthropic or OpenAI newsroom post dated Dec. 31 was opened.",
+  "compiled": "2027-01-01",
+  "covers": "Dec 22, 2026–Jan 1, 2027",
+  "readFirst": "Covers Dec. 22–Jan. 1. New: Anthropic said it unintentionally sent Claude chat, project, and artifact titles to fraud-prevention vendor Sift, and Tom’s Hardware reported Dec. 31 that Claude Desktop sent plaintext chat titles through a cloaked subdomain. Broadband Breakfast reported Dec. 30 that new AI laws take effect Jan. 1 in about 17 states, including New York and Illinois incident-reporting rules for frontier developers. Tom’s Hardware reported Dec. 31 that smugglers allegedly moved Nvidia servers after a data-center fire, and that the chip-export bill was expected to become law Jan. 1. Congress.gov still listed S. 6088 as presented to the president as of this morning. The Dec. 29 Claude Desktop inspection item, the Dec. 29 OpenAI 3D-sound item, and the Dec. 27 Gemini cryptanalysis item were dropped to stay within the section count. The open and local models subsection is empty. No new Anthropic or OpenAI newsroom post dated Jan. 1 was opened.",
   "subsections": [
     {
       "id": "anthropic",
@@ -41,6 +41,52 @@
   ],
   "items": [
     {
+      "id": "anthropic-sift-2026-12-31",
+      "subsection": "anthropic",
+      "date": "2027-01-01",
+      "dateLabel": "Dec 31–Jan 1",
+      "headline": "Anthropic says it sent Claude chat titles to fraud-prevention vendor Sift",
+      "summary": "Anthropic’s Claude Help Center said it unintentionally sent chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, and that in some limited cases it also shared mobile location data. Anthropic said full conversations were not shared, and that titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode, or Claude for Government. The help page said affected surfaces include Claude on the web and Claude Desktop, all plans, from June 2024 to December 2026. Tom’s Hardware reported Dec. 31 that a researcher found Claude Desktop sent plaintext chat titles, chat URLs, device fingerprints, and account IDs to Sift through a cloaked anthropic.com subdomain.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-smuggle-fire-2026-12-31",
+      "subsection": "nvidia",
+      "date": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "headline": "Tom’s Hardware: smugglers allegedly moved Nvidia servers after a data-center fire",
+      "summary": "Tom’s Hardware reported Dec. 31, citing The Information, that a seller offered chip smugglers in China Nvidia servers located in South Korea and said the servers would be moved out of a data center that would then be set on fire to cover the tracks. The story said the smugglers later sold the servers at a 50 percent markup, and that The Information failed to independently verify the smugglers’ account of the fire. Tom’s Hardware said a South Korean government data center in Daejeon caught fire on Sept. 26, and that there is no definitive evidence the two events are related. The story said the U.S. chip-export bill was expected to become law on Jan. 1, 2027.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"
+        }
+      ]
+    },
+    {
+      "id": "state-ai-laws-2026-12-30",
+      "subsection": "policy",
+      "date": "2026-12-30",
+      "dateLabel": "Dec 30–Jan 1",
+      "headline": "New state AI laws take effect Jan. 1, including New York and Illinois incident reports",
+      "summary": "Broadband Breakfast reported Dec. 30 that new artificial intelligence laws take effect Jan. 1, 2027, in about 17 states. The story said New York and Illinois will require developers of powerful AI models to report certain safety incidents to state officials within 72 hours, and that both states use a frontier-model threshold of more than 10^26 floating-point operations. Broadband Breakfast said large developers operating in New York must register by Jan. 1, and that Illinois requires a disclosure filing before developing, deploying, or operating a frontier model in the state. The story said OpenAI, Anthropic, and Google DeepMind are among the developers likely to meet the large-developer thresholds, citing a Carnegie Endowment analysis.",
+      "sources": [
+        {
+          "name": "Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+        }
+      ]
+    },
+    {
       "id": "anthropic-hack-attempts-2026-12-30",
       "subsection": "anthropic",
       "date": "2026-12-30",
@@ -51,28 +97,6 @@
         {
           "name": "Reuters",
           "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631"
-        }
-      ]
-    },
-    {
-      "id": "claude-umber-finch-2026-12-28",
-      "subsection": "anthropic",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 27–29",
-      "headline": "Anthropic ends the Claude Desktop device-inspection test and says it is deleting the data",
-      "summary": "The Verge reported Dec. 29 that Anthropic removed an undisclosed Claude Desktop module called Umber Finch after backlash that described the inspection feature as spyware. The Verge said Anthropic’s updated support article described the module as a fraud-prevention test that ran from Dec. 15 through Dec. 27 on fewer than 10 percent of Free, Pro, Max, and Ultra accounts, and that the test did not read chats, documents, or anything users typed. Anthropic said it terminated the test, removed the code, and is deleting the data gathered, and that the code was broader than the test required. CNBC reported Dec. 29 that Anthropic also disclosed it had ended a similar test on its iOS and Android apps, and that some users said they canceled subscriptions.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
         }
       ]
     },
@@ -91,20 +115,6 @@
       ]
     },
     {
-      "id": "openai-3d-sound-2026-12-29",
-      "subsection": "openai",
-      "date": "2026-12-29",
-      "dateLabel": "Dec 29",
-      "headline": "OpenAI adds stereo sound generation for 3D worlds in ChatGPT and Codex",
-      "summary": "OpenAI’s developer blog said Dec. 29 that ChatGPT and Codex can now generate and layer sound effects, ambience, dialogue, and instrumental music for 3D worlds. The post said that when a user describes a scene to GPT-6.3 Astra, the model can write a prompt for each sound and send those prompts to a new audio model that generates clips in high-fidelity stereo. OpenAI said Astra can listen to each clip, refine the prompt, and ask for another take. The post walked through browser demos of an International Space Station recreation, a swimming-pool world, and a wingsuit flight.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
-        }
-      ]
-    },
-    {
       "id": "gemini-exfil-2026-12-29",
       "subsection": "google",
       "date": "2026-12-29",
@@ -115,20 +125,6 @@
         {
           "name": "Google",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        }
-      ]
-    },
-    {
-      "id": "gemini-crypto-2026-12-27",
-      "subsection": "google",
-      "date": "2026-12-27",
-      "dateLabel": "Dec 27",
-      "headline": "Google starts rolling out cryptanalysis safeguards on Gemini Carbon and Neon",
-      "summary": "Google DeepMind said Dec. 27 that it has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon, intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity gaps that affect cryptography. DeepMind said it will update its Generative AI Prohibited Use Policy to make explicit that using its models to reduce the security of widely used cryptography is prohibited. DeepMind said defenders can still use Gemini to port code to post-quantum cryptography and to secure software with cryptographic libraries. DeepMind said the guardrails can occasionally produce unnecessary refusals and that it is refining them to reduce false positives.",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
         }
       ]
     },

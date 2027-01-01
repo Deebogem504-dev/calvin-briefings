@@ -3,50 +3,50 @@
     {
       "section": "cyber",
       "label": "CYBER",
-      "dateLabel": "Dec 30",
-      "headline": "CISA adds eight exploited Trellix, PaperCut, and VMware vCenter flaws",
-      "item": "kev-trellix-papercut-vcenter-2026-12-30",
+      "dateLabel": "Dec 31",
+      "headline": "CISA adds an exploited HaloPSA authentication-bypass flaw, due Jan. 3",
+      "item": "kev-halopsa-2026-12-31",
       "href": "cyber.html#kev"
-    },
-    {
-      "section": "dow",
-      "label": "DOW",
-      "dateLabel": "Dec 28–30",
-      "headline": "Trump notifies Congress of the Cuba strikes as the Pentagon orders contingency plans",
-      "item": "cuba-strike-2026-12-28",
-      "href": "dow.html#ops"
-    },
-    {
-      "section": "datacenter",
-      "label": "DC/NET",
-      "dateLabel": "Dec 30",
-      "headline": "Army aims to break ground on its first base data center in 2027",
-      "item": "army-dc-groundbreak-2026-12-30",
-      "href": "datacenter.html#capacity"
-    },
-    {
-      "section": "ai",
-      "label": "AI",
-      "dateLabel": "Dec 30",
-      "headline": "Reuters: Anthropic says it foiled break-in attempts similar to Google’s",
-      "item": "anthropic-hack-attempts-2026-12-30",
-      "href": "ai.html#anthropic"
     },
     {
       "section": "army",
       "label": "ARMY",
-      "dateLabel": "Dec 31",
-      "headline": "Army uses Kinetic Reach to speed commercial tech into soldiers’ hands",
-      "item": "kinetic-reach-2026-12-31",
-      "href": "army.html#modernization"
+      "dateLabel": "Dec 28–31",
+      "headline": "Army plans a contract worth up to $1.6 billion for 3D mapping",
+      "item": "mapping-3d-2026-12-31",
+      "href": "army.html#contracts"
     },
     {
       "section": "budget",
       "label": "BUDGET",
-      "dateLabel": "Dec 28",
-      "headline": "More than 30 military special pays are set to lapse Dec. 31 without the NDAA",
-      "item": "special-pay-lapse-2026-12-28",
-      "href": "budget.html#ndaa"
+      "dateLabel": "Dec 31",
+      "headline": "2027 military pay raise takes effect without official pay tables",
+      "item": "pay-raise-budget-2026-12-31",
+      "href": "budget.html#approps"
+    },
+    {
+      "section": "dow",
+      "label": "DOW",
+      "dateLabel": "Dec 28–31",
+      "headline": "Pentagon directs SOUTHCOM to refine plans if Cuba retaliates",
+      "item": "cuba-strike-2026-12-28",
+      "href": "dow.html#ops"
+    },
+    {
+      "section": "ai",
+      "label": "AI",
+      "dateLabel": "Dec 31–Jan 1",
+      "headline": "Anthropic says it sent Claude chat titles to fraud-prevention vendor Sift",
+      "item": "anthropic-sift-2026-12-31",
+      "href": "ai.html#anthropic"
+    },
+    {
+      "section": "datacenter",
+      "label": "DC/NET",
+      "dateLabel": "Dec 29–31",
+      "headline": "Judge halts a 12-year tax break for Oracle’s $43 billion Michigan data center",
+      "item": "oracle-michigan-tax-2026-12-31",
+      "href": "datacenter.html#capacity"
     }
   ]
 }

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-31",
+  "title": "December 31, 2026",
+  "note": "Top signals from the edition replaced on the next weekday.",
+  "signals": [
+    {
+      "label": "CYBER",
+      "dateLabel": "Dec 30",
+      "headline": "CISA adds eight exploited Trellix, PaperCut, and VMware vCenter flaws",
+      "sources": [
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Trellix",
+          "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        }
+      ]
+    },
+    {
+      "label": "DOW",
+      "dateLabel": "Dec 28–30",
+      "headline": "Trump notifies Congress of the Cuba strikes as the Pentagon orders contingency plans",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+        },
+        {
+          "name": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
+        }
+      ]
+    },
+    {
+      "label": "DC/NET",
+      "dateLabel": "Dec 30",
+      "headline": "Army aims to break ground on its first base data center in 2027",
+      "sources": [
+        {
+          "name": "Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/"
+        }
+      ]
+    },
+    {
+      "label": "AI",
+      "dateLabel": "Dec 30",
+      "headline": "Reuters: Anthropic says it foiled break-in attempts similar to Google’s",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631"
+        }
+      ]
+    },
+    {
+      "label": "ARMY",
+      "dateLabel": "Dec 31",
+      "headline": "Army uses Kinetic Reach to speed commercial tech into soldiers’ hands",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-12-31/army-kinetic-reach-faster-tech-acquistion-23777275.html"
+        }
+      ]
+    },
+    {
+      "label": "BUDGET",
+      "dateLabel": "Dec 28",
+      "headline": "More than 30 military special pays are set to lapse Dec. 31 without the NDAA",
+      "sources": [
+        {
+          "name": "Military Times",
+          "url": "https://www.militarytimes.com/pay-benefits/2026/12/28/troops-set-to-lose-military-special-pay-this-week/"
+        }
+      ]
+    }
+  ]
+}
